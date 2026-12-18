@@ -1,0 +1,2093 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+  </head>
+  <body>
+	<nav class="navbar navbar-expand-xl">
+		<div class="container">
+			<!-- Logo START -->
+			<a class="navbar-brand me-0 d-flex gap-3" href="/">
+				<img class="light-mode-item navbar-brand-item logo-height" src="img/vgu-logo.svg" style="height: 40px;" alt="logo">
+				<img class="light-mode-item navbar-brand-item logo-height" src="img/naac.svg" style="height: 40px;" alt="logo">
+				<!--<img class="dark-mode-item navbar-brand-item" src="assets/images/logo-light.svg" alt="logo">-->
+			</a>
+			<!-- Logo END -->
+
+			<!-- Responsive navbar toggler -->
+			<button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-animation">
+					<span></span>
+					<span></span>
+					<span></span>
+				</span>
+			</button>
+
+			<!-- Main navbar START -->
+			<div class="navbar-collapse collapse" id="navbarCollapse">
+
+				<!-- Nav Search END -->
+				<ul class="navbar-nav navbar-nav-scroll mx-auto">
+					<!-- Nav item 1 Demos -->
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle active" href="javascript:void(0)" id="demoMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">About</a>
+						<ul class="dropdown-menu" aria-labelledby="demoMenu">
+							<li> <a class="dropdown-item" href="#">Overview</a></li>
+							<li> <a class="dropdown-item" href="#">Leadership</a></li>
+							<li> <a class="dropdown-item" href="#">Community</a></li>
+						
+						</ul>
+					</li>
+
+					<!-- Nav item 2 Pages -->
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" id="pagesMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Programme</a>
+						<ul class="dropdown-menu" aria-labelledby="pagesMenu">
+							<!-- Dropdown submenu -->
+							<li class="dropdown-submenu dropend">
+								<a class="dropdown-item dropdown-toggle" href="javascript:void(0)">UG Program</a>
+								<ul class="dropdown-menu dropdown-menu-start" data-bs-popper="none">
+									<li> <a class="dropdown-item" href="bba.php">BBA</a></li>
+									<li> <a class="dropdown-item" href="bba-in-accounting-analytics-and-financial-technology.php">BBA in Accounting Analytics &amp; Financial Technology</a></li>
+									<li> <a class="dropdown-item" href="bca.php">BCA</a></li>
+									<li> <a class="dropdown-item" href="ba.php">BA</a></li>
+									
+								</ul>
+							</li>
+
+							<!-- Dropdown submenu -->
+							<li class="dropdown-submenu dropend">
+								<a class="dropdown-item dropdown-toggle" href="#">PG Program</a>
+								<ul class="dropdown-menu dropdown-menu-start" data-bs-popper="none">
+									<li> <a class="dropdown-item" href="mba.php">MBA</a></li>
+									<li> <a class="dropdown-item" href="mba-in-international-finance.php">MBA in International Finance</a></li>
+									<li> <a class="dropdown-item" href="mba-dfaa.php">MBA in Digital Finance &amp; Accounting Analytics</a></li>
+									<li> <a class="dropdown-item" href="mca.php">MCA</a></li>
+									<li> <a class="dropdown-item" href="msc-maths.php">M.Sc. Math</a></li>
+									<li> <a class="dropdown-item" href="ma-english.php">M.A. English</a></li>
+									<li> <a class="dropdown-item" href="ma-jmc.php">M.A. JMC</a></li>
+								</ul>
+							</li>
+
+						</ul>
+					</li>
+
+					<!-- Nav item 3 Account -->
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" id="accounntMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Quick Links</a>
+						<ul class="dropdown-menu" aria-labelledby="accounntMenu">
+							<!-- Dropdown submenu -->
+							<li class="dropdown-submenu dropend">
+								<a class="dropdown-item dropdown-toggle" href="#">Examination</a>
+								<ul class="dropdown-menu dropdown-menu-start" data-bs-popper="none">
+									<li> <a class="dropdown-item" href="https://vguerp.epravesh.com/public/login" target="_blank">Exam Form</a> </li>
+									<li> <a class="dropdown-item" href="https://smartpay.easebuzz.in/168702/f96d8ee7dc46400ba2df37045bc2db65" target="_blank">Exam Fee</a> </li>
+								
+								</ul>
+							</li>
+
+				
+							
+							<li> <a class="dropdown-item" href="#">Existing Learner</a> </li>
+						
+						</ul>
+					</li>
+					<!-- Nav item 3 Account -->
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="#" id="accounntMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Result</a>
+						<ul class="dropdown-menu" aria-labelledby="accounntMenu">
+							<!-- Dropdown submenu -->
+                                <li> <a class="dropdown-item" href="https://ol.vgu.universitycopilot.com/login" target="_blank">Sem I &amp; II</a> </li>
+								<li> <a class="dropdown-item" href="https://vguerp.epravesh.com/public/login" target="_blank">Sem III Onwards</a> </li>
+				
+						</ul>
+					</li>
+
+					<!-- Nav item 4 Component-->
+					<li class="nav-item"><a class="nav-link" href="/blog">Blog</a></li>
+
+						</ul>
+					
+				
+			</div>
+			<!-- Main navbar END -->
+            <a href="https://forms.onlinevgu.com/?utm_source=Website&amp;utm_medium=Home+Page" target="_blank" class="d-none d-md-block btn btn-primary me-2 mb-4 mb-sm-0">Apply Now</a>
+			<!-- Profile START -->
+		</div>
+	</nav>
+
+    <section class="bg-light py-5 position-relative overflow-hidden bba-banner-wrapper" style="background-image: url('img/inner-banner.jpg');">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-5">
+            <!-- Title -->
+            <p class="text-white">Online | U.G. Programme</p>
+            <h1 class="text-white">MBA in Digital Finance & Accounting Analytics</h1>
+            
+          </div>
+
+          <div class="col-md-6 text-center">
+            
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <!-- Title -->
+        <div class="row mb-4">
+          <div class="col-sm-10 col-xl-6 text-center mx-auto">
+            <h4>MBA in Digital Finance & Accounting Analytics, with 1-Year Paid Internship, 15 Industry Tools & 4 Certifications. Degree from UGC-Entitled, NAAC A+ University. Industry Training & Placement by ICA Edu Skills, 27 Years of Finance Skilling Excellence with 70000+ registered employers.</h4>
+          </div>
+        </div>
+        <div class="py-0 py-lg-5">
+          <div class="container">
+            <div class="bg-orange bg-opacity-10 p-4 p-sm-5 rounded position-relative overflow-hidden">
+              <div class="row g-4 position-relative align-items-center justify-content-center">
+                <!-- Counter item -->
+                <div class="col-sm-6 col-lg-2 text-center">
+                  <div class="d-flex justify-content-center">
+                    <!--<h4 class="purecounter display-6 text-orange fw-bold mb-0" data-purecounter-start="0" data-purecounter-end="89"	data-purecounter-delay="200"></h4>-->
+                      <h3><span class=" text-primary mb-0">15</span></h3>	
+                  </div>
+                  <h6 class="mb-0 fw-bold">Industry Tech Tools Covered</h6>
+                </div>
+
+                <!-- Counter item -->
+                <div class="col-sm-6 col-lg-2 text-center">
+                  <div class="d-flex justify-content-center">
+                    <!--<h4 class="purecounter display-6 text-orange fw-bold mb-0" data-purecounter-start="0" data-purecounter-end="25"	data-purecounter-delay="200"></h4>-->
+                    <h3><span class=" text-primary mb-0">4</span></h3>
+                  </div>	
+                  <h6 class="mb-0 fw-bold">Certifications Earned</h6>
+                </div>
+
+                <!-- Counter item -->
+                <div class="col-sm-6 col-lg-2 text-center">
+                  <div class="d-flex justify-content-center">
+                    <!--<h4 class="purecounter display-6 text-orange fw-bold mb-0" data-purecounter-start="0" data-purecounter-end="180"	data-purecounter-delay="200"></h4>-->
+                    <h3><span class=" text-primary mb-0">1 Year</span></h3>
+                  </div>
+                  <h6 class="mb-0 fw-bold">Paid Internship under CA/Industry</h6>
+                </div>
+
+                <!-- Counter item -->
+                <div class="col-sm-6 col-lg-2 text-center">
+                  <div class="d-flex justify-content-center">
+                    <!--<h4 class="purecounter display-6 text-orange fw-bold mb-0" data-purecounter-start="0" data-purecounter-end="20"	data-purecounter-delay="200"></h4>-->
+                    <h3><span class=" text-primary mb-0">4</span></h3>
+                  </div>
+                  <h6 class="mb-0 fw-bold">Countries: India · USA · UK · AUS</h6>
+                </div>
+                
+                <!-- Counter item -->
+                <div class="col-sm-6 col-lg-2 text-center">
+                  <div class="d-flex justify-content-center">
+                    <!--<h4 class="purecounter display-6 text-orange fw-bold mb-0" data-purecounter-start="0" data-purecounter-end="20"	data-purecounter-delay="200"></h4>-->
+                  <h3><span class="text-primary mb-0">30+</span></h3>	
+                  </div>
+                  <h6 class="mb-0 fw-bold">Placement offices</h6>
+                </div>
+              </div> <!-- Row END -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section>
+		<div class="container">
+			<div class="row">
+				<div class="col-lg-9 position-relative mt-xl-0" id="fill-instructor-form">
+				</div>
+				<div class="col-lg-12 z-index-9 mt-5 mt-xl-0">
+					<h3 class="text-center">Career Opportunities</h3>
+					<h3 class="text-center ">Finance Careers in India & Beyond. This MBA Gets You There.</h3>
+					<p class="text-center">Accounts Executive, Junior Accountant, Financial Analyst (Offshore), Tax Analyst, SAP FICO End User, Audit Associate (US/UK/AUS), MIS Analyst, US Tax Preparer, UK VAT Specialist, BAS Accountant (Australia), FP&A Analyst, Compliance Specialist. This program is built specifically for that opportunity, combining Tally, SAP FICO, QuickBooks, Xero, and USA GAAP with simulation-based tax filing practice and a 1-year internship at CA firms.</p>
+						<ul class="nav nav-pills nav-pill-soft my-4" id="course-pills-tab" role="tablist">
+							<!-- Tab item -->
+							<li class="nav-item me-2 me-lg-4" role="presentation">
+								<button class="nav-link mb-2 mb-xl-0" id="course-pills-tab-1" data-bs-toggle="pill" data-bs-target="#course-pills-1" type="button" role="tab" aria-controls="course-pills-1" aria-selected="false" tabindex="-1">Financial Analyst</button>
+							</li>
+							<!-- Tab item -->
+							<li class="nav-item me-2 me-lg-4" role="presentation">
+								<button class="nav-link mb-2 mb-xl-0" id="course-pills-tab-2" data-bs-toggle="pill" data-bs-target="#course-pills-2" type="button" role="tab" aria-controls="course-pills-2" aria-selected="false" tabindex="-1">Accounting Analyst</button>
+							</li>
+							<!-- Tab item -->
+							<li class="nav-item me-2 me-lg-4" role="presentation">
+								<button class="nav-link mb-2 mb-xl-0 active" id="course-pills-tab-3" data-bs-toggle="pill" data-bs-target="#course-pills-3" type="button" role="tab" aria-controls="course-pills-3" aria-selected="true">FinTech Analyst</button>
+							</li>
+							<!-- Tab item -->
+							<li class="nav-item me-2 me-lg-4" role="presentation">
+								<button class="nav-link mb-2 mb-xl-0" id="course-pills-tab-4" data-bs-toggle="pill" data-bs-target="#course-pills-4" type="button" role="tab" aria-controls="course-pills-4" aria-selected="false" tabindex="-1">Credit Analyst</button>
+							</li>
+						</ul>
+
+						<!-- Tab contents START -->
+						<div class="tab-content" id="pills-tabContent">
+							<!-- Content -->
+							<div class="tab-pane fade" id="course-pills-1" role="tabpanel" aria-labelledby="course-pills-tab-1">
+								<ul>
+									<li>Accounts Executive / Accounts Associate</li>
+									<li>Junior Accountant</li>
+									<li>Accounts Payable (AP) Executive</li>
+									<li>Accounts Receivable (AR) Executive</li>
+									<li>Bookkeeping Associate</li>
+									<li>Payroll Executive</li>
+									<li>Audit Assistant (Offshore Support)</li>
+									<li>SAP FICO End User</li>
+								</ul>	
+							</div>
+
+							<!-- Content -->
+							<div class="tab-pane fade" id="course-pills-2" role="tabpanel" aria-labelledby="course-pills-tab-2">
+								<ul>
+									<li>Senior Accountant</li>
+									<li>Senior Accounts Executive</li>
+									<li>Financial Analyst (Offshore)</li>
+									<li>Tax Associate / Tax Analyst</li>
+									<li>Payroll Specialist</li>
+									<li>Audit Associate (US/UK/AUS Clients)</li>
+									<li>MIS Analyst / Reporting Analyst</li>
+									<li>SAP Functional Consultant</li>
+								</ul>
+							</div>
+
+							<!-- Content -->
+							<div class="tab-pane fade active show" id="course-pills-3" role="tabpanel" aria-labelledby="course-pills-tab-3">
+								<ul>
+									<li>US Tax Analyst / Preparer</li>
+									<li>UK VAT Specialist</li>
+									<li>BAS Accountant (Australia)</li>
+									<li>Forensic Accountant (Support Roles)</li>
+									<li>FP&A Analyst (Financial Planning & Analysis)</li>
+									<li>Compliance & Regulatory Reporting Specialist</li>
+								</ul>
+							</div>
+							
+							<!-- Content -->
+							<!-- <div class="tab-pane fade" id="course-pills-4" role="tabpanel" aria-labelledby="course-pills-tab-4">
+								<p>Focus: Financial Accounting, Data Analytics, Financial Technology (FinTech), Business Analytics, Risk Management, Taxation,</p>
+								<p>Career Role: Financial Analyst, Accounting Analyst, FinTech Analyst, Business Analyst, Risk &amp; Compliance Analyst, Investment Analyst, Tax Consultant, Audit Associate</p>
+							</div> -->
+						</div>
+					<!-- Tab contents END -->
+				</div>
+				<!-- Tabs END -->
+			</div>
+		</div>
+	</section>
+
+
+
+<section class="pb-0 pb-md-5">
+    <div class="container">
+        <div class="row text-center mb-3">
+            <div class="col-12">
+                <h4>
+                    See where our <span class="text-primary">Online BBA in (AAFT)</span>
+                    Graduates are working
+                </h4>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-12 mt-5">
+                <div class="owl-carousel company-slider">
+
+                    <div class="item">
+                        <img src="img/6.png" alt="client-logo">
+                    </div>
+
+                    <div class="item">
+                        <img src="img/7.png" alt="client-logo">
+                    </div>
+
+                    <div class="item">
+                        <img src="img/8.png" alt="client-logo">
+                    </div>
+
+                    <div class="item">
+                        <img src="img/9.png" alt="client-logo">
+                    </div>
+
+                    <div class="item">
+                        <img src="img/10.png" alt="client-logo">
+                    </div>
+
+                    <div class="item">
+                        <img src="img/11.png" alt="client-logo">
+                    </div>
+
+                    <div class="item">
+                        <img src="img/12.png" alt="client-logo">
+                    </div>
+
+                    <div class="item">
+                        <img src="img/13.png" alt="client-logo">
+                    </div>
+
+                    <div class="item">
+                        <img src="img/14.png" alt="client-logo">
+                    </div>
+
+                    <div class="item">
+                        <img src="img/15.png" alt="client-logo">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="bg-light position-relative">
+	<div class="container position-relative p-0">
+		<div class="row justify-content-between align-items-center my-0">
+			<div class="col-lg-5 position-relative">
+				<!-- Title -->
+				<h2 class="h1">Not Just an <span class="text-primary">MBA. A Job-Ready</span> Finance Credential Stack.</h2>
+				<p>The Online MBA in Digital Finance & Accounting Analytics from VGU is a 2-year program built around one question: what does a finance professional actually need to do the job on Day 1? The answer is in the curriculum, 15 industry tools including TallyPrime, SAP S/4HANA, ZOHO Books, QuickBooks, Xero, Power BI, and AI-powered tools like ChatGPT, Claude, and Copilot. Simulation-based practice on real compliance workflows: GST filing, ITR, TDS, PF, ESIC. A 1-year internship with stipend at CA firms, split across Semester 3 and Semester 4. And on completion, not just an MBA degree, but four credentials: ICA Certificate, SAP FICO/HANA End User, Zoho Certification, and a CA firm internship certificate.</p>
+				<p>This program is delivered in partnership with ICA Edu Skills, India’s pioneer in job-oriented accounting and finance training with 27 years of industry experience, 70,000+ registered employers, and 30+ dedicated placement offices across India. ICA handles all tech tool training, simulation exposure, internship facilitation, and placement assistance, so the degree you earn from VGU comes backed by India’s most established finance skilling ecosystem.</p>
+				<p>This is the program for working professionals and fresher’s who want a finance career with both global & Indian reach, not just a postgraduate degree.</p>
+			</div>
+			<div class="col-lg-5 position-relative mt- mt-lg-0">
+				<!-- Image -->
+				<img src="img/bbagirl.webp" style="max-height: 500px;" class="" alt="">
+			</div>
+		</div>
+	</div>
+</section>
+
+
+<section class="pt-3">
+	<div class="container">
+		<div class="row">
+			<div class="col-12">
+				<!-- University -->
+				<div class="row g-4 mt-4">
+					<h3 class="text-center">Program Highlights</h3>
+					<!-- <p class="text-center">Ranked Among North India’s Best by Times B-School, VGU’s UGC-Entitled NAAC A+ Online BBAin AAFT Offers Industry-Relevant Electives in India’s Most Sought-After Fields.</p> -->
+					<div class="col-md-6 col-xl-4">
+            		<!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start border-0">
+							<img class="rounded-1 h-60px" src="img/affordable.png" alt="university logo">
+							<h4>Global Career Curriculum</h4>
+							<span class="card-title mt-3">USA GAAP, Xero, QuickBooks, and offshore audit roles built into the syllabus. Designed to prepare you for finance careers serving US, UK, and Australian clients from India.</span>
+						</div>
+            		<!-- Card END -->
+					</div>
+
+					<div class="col-md-6 col-xl-4">
+            		<!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start border-0">
+							<img class="rounded-1 h-60px" src="img/careerassistance.png" alt="university logo">
+							<h4>15 Tech Tools in One Program</h4>
+							<span class="card-title mt-3">TallyPrime, SAP FICO, ZOHO Books, QuickBooks, Xero, Power BI, Advanced Excel, and AI tools including ChatGPT, Claude, Gemini, and Copilot. A normal MBA covers 1–2 tools. This one covers 15.</span>
+						</div>
+            		<!-- Card END -->
+					</div>
+
+					<div class="col-md-6 col-xl-4">
+            		<!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start border-0">
+							<img class="rounded-1 h-60px" src="img/settings.png" alt="university logo">
+							<h4>1-Year Paid Internship at CA Firms</h4>
+							<span class="card-title mt-3">Real experience, real stipend, embedded inside your degree — not bolted on after graduation. Internship facilitated by ICA Edu Skills across its 70,000+ registered employer network.</span>
+						</div>
+            		<!-- Card END -->
+					</div>
+
+					<div class="col-md-6 col-xl-4">
+						<!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start border-0">
+							<img class="rounded-1 h-60px" src="img/globe.png" alt="university logo">
+							<h4>4 Credentials, Not Just a Degree</h4>
+							<span class="card-title mt-3">Walk out with an MBA degree from VGU, an ICA Course Completion Certificate, a SAP FICO/HANA End User Certificate, and a Zoho Books Certification — plus your CA firm internship certificate.</span>
+						</div>
+            		<!-- Card END -->
+					</div>
+					<div class="col-md-6 col-xl-4">
+						<!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start border-0">
+							<img class="rounded-1 h-60px" src="img/presentation.png" alt="university logo">
+							<h4>AI-Integrated from Semester 1</h4>
+							<span class="card-title mt-3">AI tools are not an add-on elective. Business Communication in Semester 1 is AI-integrated, and Semester 4 has a dedicated AI for Finance module covering Claude, ChatGPT, Gemini, Perplexity, Copilot, and Grok.</span>
+						</div>
+            		<!-- Card END -->
+					</div>
+					<div class="col-md-6 col-xl-4">
+						<!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start border-0">
+							<img class="rounded-1 h-60px" src="img/settings1.png" alt="university logo">
+							<h4>Powered by ICA Edu Skills — 27 Years of Finance Skilling</h4>
+							<span class="card-title mt-3">India’s No.1 job-oriented accounting training organization. 27 years of experience. 70,000+ registered employers. 30+ placement offices PAN-India. Your degree comes backed by India’s largest finance placement network.</span>
+						</div>
+            		<!-- Card END -->
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+
+<section class="bg-primary-soft pb-0">
+	<div class="container">
+		<div class="row g-4 align-items-center">
+		    <!-- Title -->
+				<h2 class="text-center mb-0">Our Pedagogy &amp; Learning Experience</h2>
+				<h5 class="text-center mt-2 mb-4">Empowering Every Learner through Innovation and Industry Partnership</h5>
+			<div class="col-lg-7 pb-4">
+				<div class="row g-4">
+					<!-- Title -->
+        			<div class="col-6 col-lg-4">
+        			    <div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        					<!-- Image -->
+        					<img src="img/26.png" class="h-100px" alt="">
+        					<!-- Title -->
+        					<h5>Live + Recorded Finance Classes</h5>
+							<p>Flexible sessions that working professionals can attend without leaving their jobs. Study at your pace without compromising on depth.</p>
+        				</div>
+        			</div>
+        
+        			<!-- Feature item -->
+        			<div class="col-6 col-lg-4">
+        				<div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        					<!-- Svg icon -->
+        					<img src="img/28.png" class="h-100px" alt="">
+        					<h5>AI-Enabled Simulation Platform</h5>
+							<p>ICA’s proprietary simulation software lets you practice GST filing, ITR, TDS, PF, ESIC, and DSC registration in a risk-free environment — before you ever touch a real client file.</p>
+        				</div>
+        			</div>
+        			
+        			<!-- Feature item -->
+        			<div class="col-6 col-lg-4">
+        				<div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        					<!-- Svg image decoration -->
+        					<img src="img/27.png" class="h-100px" alt="">
+        					<h5>Internship at CA Firms with Stipend</h5>
+							<p>Not virtual case studies. Real accounting firm exposure with a stipend, facilitated by ICA Edu Skills and its network of 70,000+ registered employers across India.</p>
+        				</div>
+        			</div>
+        
+        			<!-- Feature item -->
+        			<div class="col-6 col-lg-4">
+        				<div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        					<!-- Svg image decoration -->
+        					<img src="img/29.png" class="h-100px" alt="">
+        					<h5>Tool-Based Learning from Semester 2</h5>
+							<p>Tally, ZOHO Books, SAP FICO, QuickBooks, and Xero are taught as core subjects — not optional electives. You graduate knowing the tools employers actually use.</p>
+        				</div>
+        			</div>
+        
+        			<!-- Feature item -->
+        			<div class="col-6 col-lg-4">
+        				<div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        						<!-- Svg image decoration -->
+        						<img src="img/30.png" class="h-100px" alt="">
+        					<h5>Semester-Wise Skill Progression</h5>
+							<p>Each semester builds deliberately on the last — management concepts → finance tools and compliance → global accounting standards and internship → AI for finance and international software.</p>
+        				</div>
+        			</div>
+        
+        			<!-- Feature item -->
+        			<div class="col-6 col-lg-4">
+        				<div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        						<!-- Svg image decoration -->
+        						<img src="img/31.png" class="h-100px" alt="">
+        					<h5>360° Placement Support by ICA Edu Skills</h5>
+							<p>Resume building, mock interviews, and PAN-India placement assistance from ICA Edu Skills — 27 years of experience, 30+ placement offices, and a track record of training and placing 6 lakh+ finance professionals across India. Placement assistance subject to eligibility.</p>
+        				</div>
+        			</div>		
+				</div>
+			</div>
+			<div class="col-lg-5">
+				
+				<!-- Image -->
+				<img src="img/girl.png" class="rounded-2" alt="">
+			</div>
+		</div>
+	</div>
+</section>
+
+<section class="bg-orange">
+  <div class="coursera-promo container my-5 p-4 p-md-5 position-relative">
+      <div class="img-hurry">
+          <img src="img/hurry_up.png" alt="Hurry up!">
+      </div>
+    <!-- Sparkles -->
+    <span class="sparkle position-absolute fs-5" style="top:20px; left:45%;">✦</span>
+    <span class="sparkle position-absolute fs-6" style="top:50px; right:38%;">✦</span>
+    <span class="sparkle position-absolute fs-6" style="bottom:25px; left:55%;">✦</span>
+  
+    <div class="row align-items-center mt-5 mt-lg-3 g-4">
+      
+      <!-- LEFT -->
+      <div class="col-lg-7 text-center text-lg-start">
+        <h2 class="promo-title mb-2">Complete your admission before <span class="highlight">30 June 2026</span> and get exclusive access to <span class="highlight">Coursera Premium</span> for six months</h2>
+        <p class="text-secondary mb-4">Explore 10,000+ courses to build real-world, job-ready skills.</p>
+  
+      </div>
+  
+      <!-- RIGHT -->
+      <div class="col-lg-5 d-flex justify-content-center justify-content-lg-end">
+        <div class="position-relative">
+          <div class="burst burst-tl"></div>
+          <div class="burst burst-br"></div>
+          <div class="ticket text-center">
+            <div class="ticket-strike">INR 13,999</div>
+            <div class="ticket-price">FREE</div>
+          </div>
+        </div>
+      </div>
+  
+    </div>
+  </div>
+</section>
+
+
+
+<section class="pb-0 py-lg-5">
+	<div class="container">
+		<div class="row">
+			<!-- Main content START -->
+			<div class="col-lg-8">
+				<div class="card shadow rounded-2 p-0">
+					<!-- Tabs START -->
+					<div class="card-header border-bottom px-4 py-3">
+						<ul class="nav nav-pills nav-tabs-line py-0" id="course-pills-tab" role="tablist">
+							<!-- Tab item -->
+							
+							<!-- Tab item -->
+							<li class="nav-item me-2 me-sm-4" role="presentation">
+								<button class="nav-link mb-2 mb-md-0 active" id="course-pills-tab-89" data-bs-toggle="pill" data-bs-target="#course-pills-89" type="button" role="tab" aria-controls="course-pills-89" aria-selected="true">Curriculum</button>
+							</li>
+							<li class="nav-item me-2 me-sm-4" role="presentation">
+								<button class="nav-link mb-2 mb-md-0" id="course-pills-tab-99" data-bs-toggle="pill" data-bs-target="#course-pills-99" type="button" role="tab" aria-controls="course-pills-99" aria-selected="false" tabindex="-1">Overview</button>
+							</li>
+							<!-- Tab item -->
+							<li class="nav-item me-2 me-sm-4" role="presentation">
+								<button class="nav-link mb-2 mb-md-0" id="course-pills-tab-3" data-bs-toggle="pill" data-bs-target="#course-pills-3" type="button" role="tab" aria-controls="course-pills-3" aria-selected="false">Instructor</button>
+							</li>
+							<!-- Tab item -->
+							<!--<li class="nav-item me-2 me-sm-4" role="presentation">-->
+							<!--	<button class="nav-link mb-2 mb-md-0" id="course-pills-tab-4" data-bs-toggle="pill" data-bs-target="#course-pills-4" type="button" role="tab" aria-controls="course-pills-4" aria-selected="false">Reviews</button>-->
+							<!--</li>-->
+							<!-- Tab item -->
+							<!--<li class="nav-item me-2 me-sm-4" role="presentation">-->
+							<!--	<button class="nav-link mb-2 mb-md-0" id="course-pills-tab-5" data-bs-toggle="pill" data-bs-target="#course-pills-5" type="button" role="tab" aria-controls="course-pills-5" aria-selected="false">FAQs </button>-->
+							<!--</li>-->
+							<!-- Tab item -->
+							<!--<li class="nav-item me-2 me-sm-4" role="presentation">-->
+							<!--	<button class="nav-link mb-2 mb-md-0" id="course-pills-tab-6" data-bs-toggle="pill" data-bs-target="#course-pills-6" type="button" role="tab" aria-controls="course-pills-6" aria-selected="false">Comment</button>-->
+							<!--</li>-->
+						</ul>
+					</div>
+					<!-- Tabs END -->
+					
+
+					<!-- Tab contents START -->
+					<div class="card-body p-4">
+					  
+						<div class="tab-content pt-2" id="course-pills-tabContent">
+							<!-- Content START -->
+							<div class="tab-pane fade show active" id="course-pills-99" role="tabpanel" aria-labelledby="course-pills-tab-89">
+								<!-- Course detail START -->
+								<h5 class="mb-3">Course Description</h5>
+								<p class="mb-3">The MBA in Digital Finance & Accounting Analytics is a 2-year, 4-semester online program including a 1-year paid internship (available after 6 months as well). Academic delivery, examinations, and the MBA degree are from VGU. Tech tool training, simulation exposure, internship, and placement assistance are delivered by ICA Edu Skills — Industry Training & Internship Partner with 27 years of experience and 70,000+ registered employers. Total Credit: 92.</p>
+
+							
+							</div>
+							<!-- Content END -->
+
+							<!-- Content START -->
+							<div class="tab-pane fade show active" id="course-pills-89" role="tabpanel" aria-labelledby="course-pills-tab-89">
+								<!-- Course accordion START -->
+								<div class="accordion accordion-icon accordion-bg-light" id="accordionExample2">
+									<!-- Item -->
+									<div class="accordion-item mb-3">
+										<h6 class="accordion-header font-base" id="heading-1">
+											<button class="accordion-button fw-bold rounded d-sm-flex d-inline-block collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-1" aria-expanded="true" aria-controls="collapse-1">
+												Semester 1
+												<span class="small ms-0 ms-sm-2">(21 Credits)</span> 
+											</button>
+										</h6>
+										<div id="collapse-1" class="accordion-collapse collapse show" aria-labelledby="heading-1" data-bs-parent="#accordionExample2">
+											<div class="accordion-body mt-3">
+												<!-- Course lecture -->
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px"> Managerial Economics</span>
+													</div>
+													<p class="mb-0 text-truncate">3</p>
+												</div>
+
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Managerial Concepts and Organizational Behaviour</span>
+													</div>
+													<p class="mb-0">4</p>
+												</div>
+												<hr> <!-- Divider -->
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Business Environment</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												<hr> <!-- Divider -->
+													<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Legal Aspects of Business</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												<hr> <!-- Divider -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Accounting for Managers (IND AS)</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												<hr> <!-- Divider -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Business Communication (PDP with AI)</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												<hr> <!-- Divider -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Business Analytics I — Business Computer Application</span>
+													</div>
+													<p class="mb-0">2</p>
+												</div>
+												<hr> <!-- Divider -->
+										
+											</div>
+										</div>
+									</div>
+
+									<!-- Item -->
+									<div class="accordion-item mb-3">
+										<h6 class="accordion-header font-base" id="heading-2">
+											<button class="accordion-button fw-bold collapsed rounded d-sm-flex d-inline-block" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-2" aria-expanded="false" aria-controls="collapse-2">
+											Semester 2
+												<span class="small ms-0 ms-sm-2">(22  Credits )</span> 
+											</button>
+										</h6>
+										<div id="collapse-2" class="accordion-collapse collapse" aria-labelledby="heading-2" data-bs-parent="#accordionExample2">
+										    	<!-- Course lecture -->
+											
+
+												<hr> <!-- Divider -->
+											<!-- Accordion body START -->
+											<div class="accordion-body mt-3">
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 ">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Financial Management</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Marketing Management</span>
+													</div>
+													<p class="mb-0 text-truncate">4</p>
+												</div>
+												
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Human Resource Management</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<div>
+															<a href="#" class=" mb-0 stretched-link position-static" data-bs-toggle="modal" data-bs-target="#exampleModal">
+																<!--<i class="fas fa-play me-0"></i>-->
+															</a>
+														</div>
+														<div class="row g-sm-0 align-items-center">
+															<div class="col-sm-6">
+																<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-md-400px">International Business Management</span>
+															</div>
+													
+														</div>
+													</div>
+													<p class="mb-0 ">3</p>
+												</div>
+													<hr> <!-- Divider -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<div>
+															<a href="#" class=" mb-0 stretched-link position-static" data-bs-toggle="modal" data-bs-target="#exampleModal">
+																<!--<i class="fas fa-play me-0"></i>-->
+															</a>
+														</div>
+														<div class="row g-sm-0 align-items-center">
+															<div class="col-sm-6">
+																<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-md-400px">Digital Accounting: Tally (AAFT Elective)</span>
+															</div>
+															<div class="col-sm-6">
+																<!--<span class="badge text-bg-orange ms-2 ms-md-0"><i class="fas fa-lock fa-fw me-1"></i>Premium</span>-->
+															</div>
+														</div>
+													</div>
+													<p class="mb-0 ">3</p>
+												</div>
+													<hr> <!-- Divider -->
+												
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<div>
+															<a href="#" class=" mb-0 stretched-link position-static" data-bs-toggle="modal" data-bs-target="#exampleModal">
+																<!--<i class="fas fa-play me-0"></i>-->
+															</a>
+														</div>
+														<div class="row g-sm-0 align-items-center">
+															<div class="col-sm-6">
+																<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-md-400px">Direct Tax with Simulation (AAFT Elective)</span>
+															</div>
+													
+														</div>
+													</div>
+													<p class="mb-0 ">4</p>
+												</div>
+								       			<hr> <!-- Divider -->
+												
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<div>
+															<a href="#" class=" mb-0 stretched-link position-static" data-bs-toggle="modal" data-bs-target="#exampleModal">
+																<!--<i class="fas fa-play me-0"></i>-->
+															</a>
+														</div>
+														<div class="row g-sm-0 align-items-center">
+															<div class="col-sm-6">
+																<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-md-400px">GST with Simulation: ICA (AAFT Elective)</span>
+															</div>
+													
+														</div>
+													</div>
+													<p class="mb-0 ">2</p>
+												</div>
+								       
+											</div>
+											<!-- Accordion body END -->
+										</div>
+									</div>
+
+									<!-- Item -->
+									<div class="accordion-item mb-3">
+										<h6 class="accordion-header font-base" id="heading-5">
+											<button class="accordion-button fw-bold collapsed rounded d-sm-flex d-inline-block" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-5" aria-expanded="false" aria-controls="collapse-5">
+                                                         Semester 3
+												<span class="small ms-0 ms-sm-2">(19 Credits)</span> 
+											</button>
+										</h6>
+										<div id="collapse-5" class="accordion-collapse collapse" aria-labelledby="heading-5" data-bs-parent="#accordionExample2">
+											<!-- Accordion body START -->
+											<div class="accordion-body mt-3">
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Project Management</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+													
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Entrepreneurship and Innovation & Design</span>
+													</div>
+													<p class="mb-0 text-truncate">3</p>
+												</div>
+
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Research Methodology</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Internship – I</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Digital Accounting: ZOHO Books (AAFT Elective)</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Business Analytics II — Advance MS Excel (AAFT Elective)</span>
+													</div>
+													<p class="mb-0">2</p>
+												</div>
+												
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">SAP – FICO (AAFT Elective)</span>
+													</div>
+													<p class="mb-0">2</p>
+												</div>
+												
+												<hr> <!-- Divider -->
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Generally Accepted Accounting Principles — USA GAAP (AAFT Elective)</span>
+													</div>
+													<p class="mb-0">2</p>
+												</div>
+
+												<!-- Course lecture -->
+											
+												
+												
+												
+											</div>
+											<!-- Accordion body END -->
+										</div>
+									</div>
+
+									<!-- Item -->
+									<div class="accordion-item mb-3">
+										<h6 class="accordion-header font-base" id="heading-6">
+											<button class="accordion-button fw-bold collapsed rounded d-block d-sm-flex d-inline-block" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-6" aria-expanded="false" aria-controls="collapse-6">
+												Semester 4
+												<span class="small ms-0 ms-sm-2">(21 Credits)</span> 
+											</button>
+										</h6>
+										<div id="collapse-6" class="accordion-collapse collapse" aria-labelledby="heading-6" data-bs-parent="#accordionExample2">
+											<!-- Accordion body START -->
+											<div class="accordion-body mt-3">
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Internship – II</span>
+													</div>
+													<p class="mb-0">4</p>
+												</div>
+												
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class=" mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">AI for Finance (AAFT Elective)</span>
+													</div>
+													<p class="mb-0 text-truncate">4</p>
+												</div>
+												
+												<hr> <!-- Divider -->
+
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class="mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Costing & Auditing (AAFT Elective)</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class="mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">QuickBooks — International Accounting Software (AAFT Elective)</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												<hr>
+												<!-- Course lecture -->
+												<div class="d-flex justify-content-between align-items-center">
+													<div class="position-relative d-flex align-items-center">
+														<a href="#" class="mb-0 stretched-link position-static">
+															<!--<i class="fas fa-play me-0"></i>-->
+														</a>
+														<span class="d-inline-block text-truncate ms-2 mb-0 h6 fw-light w-100px w-sm-200px w-md-400px">Xero — International Accounting Software (AAFT Elective)</span>
+													</div>
+													<p class="mb-0">3</p>
+												</div>
+												<hr>
+											</div>
+											<!-- Accordion body END -->
+										</div>	
+									</div>								
+
+								</div>
+								<!-- Course accordion END -->
+							</div>
+							<!-- Content END -->
+
+							<!-- Content START -->
+							<div class="tab-pane fade" id="course-pills-3" role="tabpanel" aria-labelledby="course-pills-tab-3">
+								<!-- Card START -->
+								<div class="card mb-0 mb-md-4">
+									<div class="row g-0 align-items-center">
+										<div class="col-md-5">
+											<!-- Image -->
+											<img src="assets/images/instructor/01.jpg" class="img-fluid rounded-3" alt="instructor-image">
+										</div>
+										<div class="col-md-7">
+											<!-- Card body -->
+											<div class="card-body">
+												<!-- Title -->
+												<h3 class="card-title mb-0">Louis Ferguson</h3>
+												<p class="mb-2">Instructor of Marketing</p>
+												<!-- Social button -->
+												<ul class="list-inline mb-3">
+													<li class="list-inline-item me-3">
+														<a href="#" class="fs-5 text-twitter"><i class="fab fa-twitter-square"></i></a>
+													</li>
+													<li class="list-inline-item me-3">
+														<a href="#" class="fs-5 text-instagram"><i class="fab fa-instagram-square"></i></a>
+													</li>
+													<li class="list-inline-item me-3">
+														<a href="#" class="fs-5 text-facebook"><i class="fab fa-facebook-square"></i></a>
+													</li>
+													<li class="list-inline-item me-3">
+														<a href="#" class="fs-5 text-linkedin"><i class="fab fa-linkedin"></i></a>
+													</li>
+													<li class="list-inline-item">
+														<a href="#" class="fs-5 text-youtube"><i class="fab fa-youtube-square"></i></a>
+													</li>
+												</ul>
+
+												<!-- Info -->
+												<ul class="list-inline">
+													<li class="list-inline-item">
+														<div class="d-flex align-items-center me-3 mb-2">
+															<span class="icon-md bg-orange bg-opacity-10 text-orange rounded-circle"><i class="fas fa-user-graduate"></i></span>
+															<span class="h6 fw-light mb-0 ms-2">9.1k</span>
+														</div>
+													</li>
+													<li class="list-inline-item">
+														<div class="d-flex align-items-center me-3 mb-2">
+															<span class="icon-md bg-warning bg-opacity-15 text-warning rounded-circle"><i class="fas fa-star"></i></span>
+															<span class="h6 fw-light mb-0 ms-2">4.5</span>
+														</div>
+													</li>
+													<li class="list-inline-item">
+														<div class="d-flex align-items-center me-3 mb-2">
+															<span class="icon-md bg-danger bg-opacity-10 text-danger rounded-circle"><i class="fas fa-play"></i></span>
+															<span class="h6 fw-light mb-0 ms-2">29 Courses</span>
+														</div>
+													</li>
+													<li class="list-inline-item">
+														<div class="d-flex align-items-center me-3 mb-2">
+															<span class="icon-md bg-info bg-opacity-10 text-info rounded-circle"><i class="fas fa-comment-dots"></i></span>
+															<span class="h6 fw-light mb-0 ms-2">205</span>
+														</div>
+													</li>
+												</ul>
+											</div>
+										</div>
+									</div>
+								</div>
+								<!-- Card END -->
+								
+								<!-- Instructor info -->
+								<h5 class="mb-3">About Instructor</h5>
+								<p class="mb-3">Fulfilled direction use continual set him propriety continued. Saw met applauded favorite deficient engrossed concealed and her. Concluded boy perpetual old supposing. Farther related bed and passage comfort civilly. Dashboard see frankness objection abilities. As hastened oh produced prospect formerly up am. Placing forming nay looking old married few has. Margaret disposed of add screened rendered six say his striking confined. </p>
+								<p class="mb-3">As it so contrasted oh estimating instrument. Size like body someone had. Are conduct viewing boy minutes warrant the expense? Tolerably behavior may admit daughters offending her ask own. Praise effect wishes change way and any wanted.</p>
+								<!-- Email address -->
+								<div class="col-12">
+									<ul class="list-group list-group-borderless mb-0">
+										<li class="list-group-item pb-0">Mail ID:<a href="#" class="ms-2">hello@email.com</a></li>
+										<li class="list-group-item pb-0">Web:<a href="#" class="ms-2">https://eduport.com</a></li>
+									</ul>
+								</div>
+							</div>
+							<!-- Content END -->
+
+							<!-- Content START -->
+							<div class="tab-pane fade" id="course-pills-4" role="tabpanel" aria-labelledby="course-pills-tab-4">
+								<!-- Review START -->
+								<div class="row mb-4">
+									<h5 class="mb-4">Our Student Reviews</h5>
+
+									<!-- Rating info -->
+									<div class="col-md-4 mb-3 mb-md-0">
+										<div class="text-center">
+											<!-- Info -->
+											<h2 class="mb-0">4.5</h2>
+											<!-- Star -->
+											<ul class="list-inline mb-0">
+												<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+												<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+												<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+												<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+												<li class="list-inline-item me-0"><i class="fas fa-star-half-alt text-warning"></i></li>
+											</ul>
+											<p class="mb-0">(Based on todays review)</p>
+										</div>
+									</div>
+
+									<!-- Progress-bar and star -->
+									<div class="col-md-8">
+										<div class="row align-items-center">
+											<!-- Progress bar and Rating -->
+											<div class="col-6 col-sm-8">
+												<!-- Progress item -->
+												<div class="progress progress-sm bg-warning bg-opacity-15">
+													<div class="progress-bar bg-warning" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+												</div>
+											</div>
+
+											<div class="col-6 col-sm-4">
+												<!-- Star item -->
+												<ul class="list-inline mb-0">
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+												</ul>
+											</div>
+
+											<!-- Progress bar and Rating -->
+											<div class="col-6 col-sm-8">
+												<!-- Progress item -->
+												<div class="progress progress-sm bg-warning bg-opacity-15">
+													<div class="progress-bar bg-warning" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+												</div>
+											</div>
+
+											<div class="col-6 col-sm-4">
+												<!-- Star item -->
+												<ul class="list-inline mb-0">
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="far fa-star text-warning"></i></li>
+												</ul>
+											</div>
+
+											<!-- Progress bar and Rating -->
+											<div class="col-6 col-sm-8">
+												<!-- Progress item -->
+												<div class="progress progress-sm bg-warning bg-opacity-15">
+													<div class="progress-bar bg-warning" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div>
+												</div>
+											</div>
+
+											<div class="col-6 col-sm-4">
+												<!-- Star item -->
+												<ul class="list-inline mb-0">
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="far fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="far fa-star text-warning"></i></li>
+												</ul>
+											</div>
+
+											<!-- Progress bar and Rating -->
+											<div class="col-6 col-sm-8">
+												<!-- Progress item -->
+												<div class="progress progress-sm bg-warning bg-opacity-15">
+													<div class="progress-bar bg-warning" role="progressbar" style="width: 40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100"></div>
+												</div>
+											</div>
+
+											<div class="col-6 col-sm-4">
+												<!-- Star item -->
+												<ul class="list-inline mb-0">
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="far fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="far fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="far fa-star text-warning"></i></li>
+												</ul>
+											</div>
+
+											<!-- Progress bar and Rating -->
+											<div class="col-6 col-sm-8">
+												<!-- Progress item -->
+												<div class="progress progress-sm bg-warning bg-opacity-15">
+													<div class="progress-bar bg-warning" role="progressbar" style="width: 20%" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
+												</div>
+											</div>
+
+											<div class="col-6 col-sm-4">
+												<!-- Star item -->
+												<ul class="list-inline mb-0">
+													<li class="list-inline-item me-0 small"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="far fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="far fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="far fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0 small"><i class="far fa-star text-warning"></i></li>
+												</ul>
+											</div>
+										</div>
+									</div>
+								</div>
+								<!-- Review END -->
+
+								<!-- Student review START -->
+								<div class="row">
+									<!-- Review item START -->
+									<div class="d-md-flex my-4">
+										<!-- Avatar -->
+										<div class="avatar avatar-xl me-4 flex-shrink-0">
+											<img class="avatar-img rounded-circle" src="assets/images/avatar/09.jpg" alt="avatar">
+										</div>
+										<!-- Text -->
+										<div>
+											<div class="d-sm-flex mt-1 mt-md-0 align-items-center">
+												<h5 class="me-3 mb-0">Jacqueline Miller</h5>
+												<!-- Review star -->
+												<ul class="list-inline mb-0">
+													<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0"><i class="far fa-star text-warning"></i></li>
+												</ul>
+											</div>
+											<!-- Info -->
+											<p class="small mb-2">2 days ago</p>
+											<p class="mb-2">Perceived end knowledge certainly day sweetness why cordially. Ask a quick six seven offer see among. Handsome met debating sir dwelling age material. As style lived he worse dried. Offered related so visitors we private removed. Moderate do subjects to distance. </p>
+											<!-- Like and dislike button -->
+											<div class="btn-group" role="group" aria-label="Basic radio toggle button group">
+												<!-- Like button -->
+												<input type="radio" class="btn-check" name="btnradio" id="btnradio1">
+												<label class="btn btn-outline-light btn-sm mb-0" for="btnradio1"><i class="far fa-thumbs-up me-1"></i>25</label>
+												<!-- Dislike button -->
+												<input type="radio" class="btn-check" name="btnradio" id="btnradio2">
+												<label class="btn btn-outline-light btn-sm mb-0" for="btnradio2"> <i class="far fa-thumbs-down me-1"></i>2</label>
+											</div>
+										</div>
+									</div>
+
+									<!-- Comment children level 1 -->
+									<div class="d-md-flex mb-4 ps-4 ps-md-5">
+										<!-- Avatar -->
+										<div class="avatar avatar-lg me-4 flex-shrink-0">
+											<img class="avatar-img rounded-circle" src="assets/images/avatar/02.jpg" alt="avatar">
+										</div>
+										<!-- Text -->
+										<div>
+											<div class="d-sm-flex mt-1 mt-md-0 align-items-center">
+												<h5 class="me-3 mb-0">Louis Ferguson</h5>
+											</div>
+											<!-- Info -->
+											<p class="small mb-2">1 days ago</p>
+											<p class="mb-2">Water timed folly right aware if oh truth. Imprudence attachment him for sympathize. Large above be to means. Dashwood does provide stronger is. But discretion frequently sir she instruments unaffected admiration everything.</p>
+										</div>
+									</div>
+
+									<!-- Divider -->
+									<hr>
+									<!-- Review item END -->
+
+									<!-- Review item START -->
+									<div class="d-md-flex my-4">
+										<!-- Avatar -->
+										<div class="avatar avatar-xl me-4 flex-shrink-0">
+											<img class="avatar-img rounded-circle" src="assets/images/avatar/07.jpg" alt="avatar">
+										</div>
+										<!-- Text -->
+										<div>
+											<div class="d-sm-flex mt-1 mt-md-0 align-items-center">
+												<h5 class="me-3 mb-0">Dennis Barrett</h5>
+												<!-- Review star -->
+												<ul class="list-inline mb-0">
+													<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0"><i class="fas fa-star text-warning"></i></li>
+													<li class="list-inline-item me-0"><i class="far fa-star text-warning"></i></li>
+												</ul>
+											</div>
+											<!-- Info -->
+											<p class="small mb-2">2 days ago</p>
+											<p class="mb-2">Handsome met debating sir dwelling age material. As style lived he worse dried. Offered related so visitors we private removed. Moderate do subjects to distance. </p>
+											<!-- Like and dislike button -->
+											<div class="btn-group" role="group" aria-label="Basic radio toggle button group">
+												<!-- Like button -->
+												<input type="radio" class="btn-check" name="btnradio" id="btnradio3">
+												<label class="btn btn-outline-light btn-sm mb-0" for="btnradio3"><i class="far fa-thumbs-up me-1"></i>25</label>
+												<!-- Dislike button -->
+												<input type="radio" class="btn-check" name="btnradio" id="btnradio4">
+												<label class="btn btn-outline-light btn-sm mb-0" for="btnradio4"> <i class="far fa-thumbs-down me-1"></i>2</label>
+											</div>
+										</div>	
+									</div>
+									<!-- Review item END -->
+									<!-- Divider -->
+									<hr>
+								</div>
+								<!-- Student review END -->
+
+								<!-- Leave Review START -->
+								<div class="mt-2">
+									<h5 class="mb-4">Leave a Review</h5>
+									<form class="row g-3">
+										<!-- Name -->
+										<div class="col-md-6 bg-light-input">
+											<input type="text" class="form-control" id="inputtext" placeholder="Name" aria-label="First name">
+										</div>
+										<!-- Email -->
+										<div class="col-md-6 bg-light-input">
+											<input type="email" class="form-control" placeholder="Email" id="inputEmail4">
+										</div>
+										<!-- Rating -->
+										<div class="col-12 bg-light-input">
+											<select id="inputState2" class="form-select js-choice">
+												<option selected="">★★★★★ (5/5)</option>
+												<option>★★★★☆ (4/5)</option>
+												<option>★★★☆☆ (3/5)</option>
+												<option>★★☆☆☆ (2/5)</option>
+												<option>★☆☆☆☆ (1/5)</option>
+											</select>
+										</div>
+										<!-- Message -->
+										<div class="col-12 bg-light-input">
+											<textarea class="form-control" id="exampleFormControlTextarea1" placeholder="Your review" rows="3"></textarea>
+										</div>
+										<!-- Button -->
+										<div class="col-12">
+											<button type="submit" class="btn btn-primary mb-0">Post Review</button>
+										</div>
+									</form>
+								</div>
+								<!-- Leave Review END -->
+
+							</div>
+							<!-- Content END -->
+
+							<!-- Content START -->
+							<div class="tab-pane fade" id="course-pills-5" role="tabpanel" aria-labelledby="course-pills-tab-5">
+								<!-- Title -->
+								<h5 class="mb-3">Frequently Asked Questions</h5>
+								<!-- Accordion START -->
+								<div class="accordion accordion-flush" id="accordionExample">
+									<!-- Item -->
+									<div class="accordion-item">
+										<h2 class="accordion-header" id="headingOne">
+											<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+												<span class="text-secondary fw-bold me-3">01</span>  
+												<span class="h6 mb-0">How Digital Marketing Work?</span> 
+											</button>
+										</h2>
+										<div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+											<div class="accordion-body pt-0">
+												Comfort reached gay perhaps chamber his six detract besides add. Moonlight newspaper up its enjoyment agreeable depending. Timed voice share led him to widen noisy young. At weddings believed laughing although the material does the exercise of. Up attempt offered ye civilly so sitting to. She new course gets living within Elinor joy. She rapturous suffering concealed. 
+											</div>
+										</div>
+									</div>
+									<!-- Item -->
+									<div class="accordion-item">
+										<h2 class="accordion-header" id="headingTwo">
+											<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+												<span class="text-secondary fw-bold me-3">02</span>  
+												<span class="h6 mb-0">What is SEO?</span> 
+											</button>
+										</h2>
+										<div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+											<div class="accordion-body pt-0">
+												Pleasure and so read the was hope entire first decided the so must have as on was want up of I will rival in came this touched got a physics to travelling so all especially refinement monstrous desk they was arrange the overall helplessly out of particularly ill are purer.
+												<p class="mt-2">Person she control of to beginnings view looked eyes Than continues its and because and given and shown creating curiously to more in are man were smaller by we instead the these sighed Avoid in the sufficient me real man longer of his how her for countries to brains warned notch important Finds be to the of on the increased explain noise of power deep asking contribution this live of suppliers goals bit separated poured sort several the was organization the if relations go work after mechanic But we've area wasn't everything needs of and doctor where would.</p>	
+												Go he prisoners And mountains in just switching city steps Might rung line what Mr Bulk; Was or between towards the have phase were its world my samples are the was royal he luxury the about trying And on he to my enough is was the remember a although lead in were through serving their assistant fame day have for its after would cheek dull have what in go feedback assignment Her of a any help if the a of semantics is rational overhauls following in from our hazardous and used more he themselves the parents up just regulatory.
+											</div>
+										</div>
+									</div>
+									<!-- Item -->
+									<div class="accordion-item">
+										<h2 class="accordion-header" id="headingThree">
+											<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+												<span class="text-secondary fw-bold me-3">03</span>  
+												<span class="h6 mb-0">Who should join this course?</span> 
+											</button>
+										</h2>
+										<div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+											<div class="accordion-body pt-0">
+												Post no so what deal evil rent by real in. But her ready least set lived spite solid. September how men saw tolerably two behavior arranging. She offices for highest and replied one venture pasture. Applauded no discovery in newspaper allowance am northward. Frequently partiality possession resolution at or appearance unaffected me. Engaged its was the evident pleased husband. Ye goodness felicity do disposal dwelling no. First am plate jokes to began to cause a scale. <strong>Subjects he prospect elegance followed no overcame</strong> possible it on. 
+											</div>
+										</div>
+									</div>
+									<!-- Item -->
+									<div class="accordion-item">
+										<h2 class="accordion-header" id="headingFour">
+											<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+												<span class="text-secondary fw-bold me-3">04</span>  
+												<span class="h6 mb-0">What are the T&amp;C for this program?</span> 
+											</button>
+										</h2>
+										<div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+											<div class="accordion-body pt-0">
+												Night signs creeping yielding green Seasons together man green fruitful make fish behold earth unto you'll lights living moving sea open for fish day multiply tree good female god had fruitful of creature fill shall don't day fourth lesser he the isn't let multiply may Creeping earth under was You're without which image stars in Own creeping night of wherein Heaven years their he over doesn't whose won't kind seasons light Won't that fish him whose won't also it dominion heaven fruitful Whales created And likeness doesn't that Years without divided saying morning creeping hath you'll seas cattle in multiply under together in us said above dry tree herb saw living darkness without have won't for i behold meat brought winged Moving living second beast Over fish place beast image very him evening Thing they're fruit together forth day Seed lights Land creature together Multiply waters form brought.
+											</div>
+										</div>
+									</div>
+									<!-- Item -->
+									<div class="accordion-item">
+										<h2 class="accordion-header" id="headingFive">
+											<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+												<span class="text-secondary fw-bold me-3">05</span>  
+												<span class="h6 mb-0">What certificates will I be received for this program?</span> 
+											</button>
+										</h2>
+										<div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
+											<div class="accordion-body pt-0">
+												Smile spoke total few great had never their too Amongst moments do in arrived at my replied Fat weddings servants but man believed prospect Companions understood is as especially pianoforte connection introduced Nay newspaper can sportsman are admitting gentleman belonging his Is oppose no he summer lovers twenty in Not his difficulty boisterous surrounded bed Seems folly if in given scale Sex contented dependent conveying advantage. 
+											</div>
+										</div>
+									</div>
+								</div>
+								<!-- Accordion END -->
+							</div>
+							<!-- Content END -->
+
+							<!-- Content START -->
+							<div class="tab-pane fade" id="course-pills-6" role="tabpanel" aria-labelledby="course-pills-tab-6">
+								<!-- Review START -->
+								<div class="row">
+									<div class="col-12">
+										<h5 class="mb-4">Ask Your Question</h5>
+
+										<!-- Comment box -->
+										<div class="d-flex mb-4">
+											<!-- Avatar -->
+											<div class="avatar avatar-sm flex-shrink-0 me-2">
+												<a href="#"> <img class="avatar-img rounded-circle" src="assets/images/avatar/09.jpg" alt=""> </a>
+											</div>
+
+											<form class="w-100 d-flex">
+												<textarea class="one form-control pe-4 bg-light" id="autoheighttextarea" rows="1" placeholder="Add a comment..."></textarea>
+												<button class="btn btn-primary ms-2 mb-0" type="button">Post</button>
+											</form>
+										</div>
+
+										<!-- Comment item START -->
+										<div class="border p-2 p-sm-4 rounded-3 mb-4">
+											<ul class="list-unstyled mb-0">
+												<li class="comment-item">
+													<div class="d-flex mb-3">
+														<!-- Avatar -->
+														<div class="avatar avatar-sm flex-shrink-0">
+															<a href="#"><img class="avatar-img rounded-circle" src="assets/images/avatar/05.jpg" alt=""></a>
+														</div>
+														<div class="ms-2">
+															<!-- Comment by -->
+															<div class="bg-light p-3 rounded">
+																<div class="d-flex justify-content-center">
+																	<div class="me-2">
+																		<h6 class="mb-1 lead fw-bold"> <a href="#!"> Frances Guerrero </a></h6>
+																		<p class="h6 mb-0">Removed demands expense account in outward tedious do. Particular way thoroughly unaffected projection?</p>
+																	</div>
+																	<small>5hr</small>
+																</div>
+															</div>
+															<!-- Comment react -->
+															<ul class="nav nav-divider py-2 small">
+																<li class="nav-item"> <a class="text-primary-hover" href="#"> Like (3)</a> </li>
+																<li class="nav-item"> <a class="text-primary-hover" href="#"> Reply</a> </li>
+																<li class="nav-item"> <a class="text-primary-hover" href="#"> View 5 replies</a> </li>
+															</ul>
+														</div>
+													</div>
+													
+													<!-- Comment item nested START -->
+													<ul class="list-unstyled ms-4">
+														<!-- Comment item START -->
+														<li class="comment-item">
+															<div class="d-flex">
+																<!-- Avatar -->
+																<div class="avatar avatar-xs flex-shrink-0">
+																	<a href="#"><img class="avatar-img rounded-circle" src="assets/images/avatar/06.jpg" alt=""></a>
+																</div>
+																<!-- Comment by -->
+																<div class="ms-2">
+																	<div class="bg-light p-3 rounded">
+																		<div class="d-flex justify-content-center">
+																			<div class="me-2">
+																				<h6 class="mb-1  lead fw-bold"> <a href="#"> Lori Stevens </a> </h6>
+																				<p class=" mb-0">See resolved goodness felicity shy civility domestic had but Drawings offended yet answered Jennings perceive. Domestic had but Drawings offended yet answered Jennings perceive.</p>
+																			</div>
+																			<small>2hr</small>
+																		</div>
+																	</div>
+																	<!-- Comment react -->
+																	<ul class="nav nav-divider py-2 small">
+																		<li class="nav-item"><a class="text-primary-hover" href="#!"> Like (5)</a></li>
+																		<li class="nav-item"><a class="text-primary-hover" href="#!"> Reply</a>	</li>
+																	</ul>
+																</div>
+															</div>
+														</li>
+														<!-- Comment item END -->
+													</ul>
+													<!-- Comment item nested END -->
+												</li>
+											</ul>
+										</div>
+										<!-- Comment item END -->
+
+										<!-- Comment item START -->
+										<div class="border p-2 p-sm-4 rounded-3">
+											<ul class="list-unstyled mb-0">
+												<li class="comment-item">
+													<div class="d-flex">
+														<!-- Avatar -->
+														<div class="avatar avatar-sm flex-shrink-0">
+															<a href="#"><img class="avatar-img rounded-circle" src="assets/images/avatar/02.jpg" alt=""></a>
+														</div>
+														<div class="ms-2">
+															<!-- Comment by -->
+															<div class="bg-light p-3 rounded">
+																<div class="d-flex justify-content-center">
+																	<div class="me-2">
+																		<h6 class="mb-1 lead fw-bold"> <a href="#!"> Louis Ferguson </a></h6>
+																		<p class="h6 mb-0">Removed demands expense account in outward tedious do. Particular way thoroughly unaffected projection?</p>
+																	</div>
+																	<small>5hr</small>
+																</div>
+															</div>
+															<!-- Comment react -->
+															<ul class="nav nav-divider py-2 small">
+																<li class="nav-item"> <a class="text-primary-hover" href="#"> Like</a> </li>
+																<li class="nav-item"> <a class="text-primary-hover" href="#"> Reply</a> </li>
+															</ul>
+														</div>
+													</div>
+												</li>
+											</ul>
+										</div>
+										<!-- Comment item END -->
+
+									</div>
+
+								</div>
+							</div>
+							<!-- Content END -->
+
+						</div>
+					</div>
+					<!-- Tab contents END -->
+				</div>
+			</div>
+			<!-- Main content END -->
+
+			<!-- Right sidebar START -->
+			<div class="col-lg-4 pt-5 pt-lg-0">
+				<div class="row mb-5 mb-lg-0">
+					<div class="col-md-6 col-lg-12">
+						<!-- Video START -->
+						<div class="card shadow p-2 mb-4 z-index-9">
+					<div class="mt-2 bg-white shadow-xl rounded-lg p-4 font-poppins">
+                                  <h3 class="text-2xl font-bold custom-text-gradient mb-4">
+                                    FEES STRUCTURE
+                                  </h3>
+                                
+                                  <table class="w-full text-sm border-collapse divide-y divide-gray-300">
+                                    <thead class="bg-black text-white">
+                                      <tr>
+                                        <th class="py-2 px-2 border border-white">Category</th>
+                                        <th class="py-2 px-2 border border-white">Indian Nationals</th>
+                                        <th class="py-2 px-2 border border-white">Foreign Nationals</th>
+                                      </tr>
+                                    </thead>
+                                
+                                    <tbody class="divide-y divide-gray-300">
+                                      <tr class="text-center">
+                                        <td class="bg-[#C3C4C6] p-2 border">Total Program Fees</td>
+                                        <td class="bg-[#EAEBED] p-2 border">₹ 1,92,000</td>
+                                        <td class="bg-[#EAEBED] p-2 border">₹ 3,84,000</td>
+                                      </tr>
+                                
+                                      <tr class="text-center">
+                                        <td class="bg-[#C3C4C6] p-2 border">Semester Fees Payment Plan</td>
+                                        <td class="bg-[#EAEBED] p-2 border">₹ 32,000</td>
+                                        <td class="bg-[#EAEBED] p-2 border">₹ 64,000</td>
+                                      </tr>
+                                
+                                      <tr class="text-center">
+                                        <td class="bg-[#C3C4C6] p-2 border">
+                                          Annual Fees Payment Plan<br>
+                                          <span class="text-xs">(10% Concession)</span>
+                                        </td>
+                                        <td class="bg-[#EAEBED] p-2 border">₹ 1,72,800</td>
+                                        <td class="bg-[#EAEBED] p-2 border">₹ 3,45,600</td>
+                                      </tr>
+                                
+                                      <tr class="text-center">
+                                        <td class="bg-[#C3C4C6] p-2 border">
+                                          One-Time Fees Payment Plan<br>
+                                          <span class="text-xs">(15% Concession)</span>
+                                        </td>
+                                        <td class="bg-[#EAEBED] p-2 border">₹ 1,63,200</td>
+                                        <td class="bg-[#EAEBED] p-2 border">₹ 3,26,400</td>
+                                      </tr>
+                                    </tbody>
+                                  </table>
+                                
+                                  <div class="mt-4 text-sm">
+                                    <p>
+                                      <strong>Note:</strong> Examination Fee Payable
+                                      <strong>₹1,500/-</strong> per semester for Indian Learners
+                                    </p>
+                                    <p>
+                                      Examination Fee Payable
+                                      <strong>₹3,000/-</strong> per semester for International Learners
+                                    </p>
+                                  </div>
+                                  
+                                    <!-- Download Brochure Button -->
+                                    <div class="mt-6 text-center">
+                                      <a href="#" class="inline-block px-6 py-2 rounded-lg text-white font-semibold shadow-md" style="background: linear-gradient(90deg, #ff6a00, #ee0979);" data-bs-toggle="modal" data-bs-target="#brochureModal">
+                                        Download Brochure
+                                      </a>
+                                    </div>
+                                </div>
+		
+							<!-- Card body -->
+							<!--<div class="card-body px-3">-->
+								<!-- Info -->
+							<!--	<div class="d-flex justify-content-between align-items-center">-->
+									<!-- Price and time -->
+							<!--		<div>-->
+							<!--			<div class="d-flex align-items-center">-->
+							<!--				<h3 class="fw-bold mb-0 me-2">$150</h3>-->
+							<!--				<span class="text-decoration-line-through mb-0 me-2">$350</span>-->
+							<!--				<span class="badge text-bg-orange mb-0">60% off</span>-->
+							<!--			</div>-->
+							<!--			<p class="mb-0 text-danger"><i class="fas fa-stopwatch me-2"></i>5 days left at this price</p>-->
+							<!--		</div>-->
+
+									<!-- Share button with dropdown -->
+							<!--		<div class="dropdown">-->
+										<!-- Share button -->
+							<!--			<a href="#" class="btn btn-sm btn-light rounded small" role="button" id="dropdownShare" data-bs-toggle="dropdown" aria-expanded="false">-->
+							<!--				<i class="fas fa-fw fa-share-alt"></i>-->
+							<!--			</a>-->
+										<!-- dropdown button -->
+							<!--			<ul class="dropdown-menu dropdown-w-sm dropdown-menu-end min-w-auto shadow rounded" aria-labelledby="dropdownShare">-->
+							<!--				<li><a class="dropdown-item" href="#"><i class="fab fa-twitter-square me-2"></i>Twitter</a></li>-->
+							<!--				<li><a class="dropdown-item" href="#"><i class="fab fa-facebook-square me-2"></i>Facebook</a></li>-->
+							<!--				<li><a class="dropdown-item" href="#"><i class="fab fa-linkedin me-2"></i>LinkedIn</a></li>-->
+							<!--				<li><a class="dropdown-item" href="#"><i class="fas fa-copy me-2"></i>Copy link</a></li>-->
+							<!--			</ul>-->
+							<!--		</div>-->
+							<!--	</div>-->
+
+								<!-- Buttons -->
+							<!--	<div class="mt-3 d-sm-flex justify-content-sm-between">-->
+							<!--		<a href="#" class="btn btn-outline-primary mb-0">Free trial</a>-->
+							<!--		<a href="#" class="btn btn-success mb-0">Buy course</a>-->
+							<!--	</div>-->
+							<!--</div>-->
+						</div>
+						<!-- Video END -->
+
+						<!-- Course info START -->
+						<div class="card card-body shadow p-4 mb-4">
+							<!-- Title -->
+							<h4 class="mb-3">Eligibility</h4>
+							<p class="mb-3">12th Or Equivalent Examination In Any Stream From a Recognized Board / Council / University.</p>
+							<h4 class="mb-3">Duration</h4>
+							<p class="mb-3">3 Years/36 Months (6 Semesters)</p>
+							<h4 class="mb-3">Elective Pool</h4>
+							<p class="mb-3">3 Years/36 Months (6 Semesters)</p>
+							<ul>
+							    <li>General</li>
+							    <li>Retail Management</li>
+							    <li>Digital Marketing</li>
+							    <li>FinTech</li>
+							</ul>
+				
+						</div>
+						<!-- Course info END -->
+					</div>
+                                 
+
+				
+				</div><!-- Row End -->
+			</div>
+			<!-- Right sidebar END -->
+
+		</div><!-- Row END -->
+	</div>
+</section>
+
+
+<section class="bg-light position-relative pt-0 pt-lg-5">
+
+	<div class="container">
+
+		<!-- Title -->
+		<div class="row">
+			<!-- Title -->
+			<div class="col-md-4">
+				<h2 class="text-primary">Your Global Finance Career Starts with One Step</h2>
+			</div>
+			<!-- Content and button -->
+			<div class="col-md-8">
+				<h4>Complete your admission before 30 June 2026 and get <br> 6 months of Coursera Premium — free.</h4>
+			</div>
+		</div>
+
+		<!-- Steps START -->
+		<div class="row row-cols-md-3 row-cols-lg-5 g-lg-5 mt-3">
+			<!-- Item -->
+			<div class="col text-center position-relative">
+				<!-- SVG decoration -->
+				<figure class="position-absolute top-0 start-100 translate-middle d-none d-lg-block">
+					<svg width="91.5px" height="43px" viewBox="0 0 182.9 86">
+						<path class="fill-secondary" d="M127.3,19.8c0.9,0.7,1.8,1.5,2.8,2c9.3,4.5,17.1,11.1,24.4,18.3c6.5,6.4,11.9,13.7,15.8,22 c1.5,3.2,2.7,6.6,4.2,10.2c2.5-4.2,4.1-8.9,8.6-11.5c-2.2,3.9-4.7,7.7-6.5,11.9c-1.7,4.1-2.6,8.6-3.9,13.4 c-4.1-6.1-7-13.2-14.9-15.6c3.8-1.4,6.2,0.5,14.1,10.3c1-2.2,1.8-4.1,1.1-6.5c-3.8-13.6-11.4-24.8-21.4-34.6 c-5.8-5.7-12.3-10.6-19.2-14.9c-7-4.3-14.4-8-22.2-10.9c-10.7-3.8-21.5-6.6-32.8-7.7C63.9,5,50.7,5.9,38,10.4 c-14.1,5-26,13.2-35,25.4c-0.5,0.7-1.2,1.4-1.8,2.1C1.1,38,0.8,38,0.4,38.1c-0.9-0.9-0.2-1.7,0.3-2.4c4.7-6.7,10.5-12.4,17.2-17.1 C31.7,8.9,47.2,4.7,63.8,4C77.1,3.5,90,5.8,102.7,9.3c2.2,0.6,4.3,1.8,6.5,2.6c0.9,0.4,2,0.5,2.9,0.7 C117.1,15,122.2,17.4,127.3,19.8z"></path>
+					</svg>
+				</figure>
+
+				<div class="px-4">
+					<!-- Image -->
+					<div class="icon-xxl bg-body shadow mx-auto rounded-circle mb-3">
+						<img src="img/5.png" alt="">
+					</div>
+					<!-- Title -->
+					<h5>Application Form</h5>
+					<p class="pb-0">Locate the Registration Portal and fill in your details</p>
+				</div>	
+			</div>
+
+			<!-- Item -->
+			<div class="col text-center pt-0 pt-lg-5 position-relative">
+				<!-- SVG decoration -->
+				<figure class="position-absolute top-100 start-100 translate-middle mt-n3 d-none d-lg-block">
+					<svg width="91.5px" height="43px" viewBox="0 0 182.9 86">
+						<path class="fill-primary" d="M127.3,70.2c0.9-0.7,1.8-1.5,2.8-2c9.3-4.5,17.1-11.1,24.4-18.3c6.5-6.4,11.9-13.7,15.8-22 c1.5-3.2,2.7-6.6,4.2-10.2c2.5,4.2,4.1,8.9,8.6,11.5c-2.2-3.9-4.7-7.7-6.5-11.9c-1.7-4.1-2.6-8.6-3.9-13.4 c-4.1,6.1-7,13.2-14.9,15.6c3.8,1.4,6.2-0.5,14.1-10.3c1,2.2,1.8,4.1,1.1,6.5c-3.8,13.6-11.4,24.8-21.4,34.6 c-5.8,5.7-12.3,10.6-19.2,14.9c-7,4.3-14.4,8-22.2,10.9c-10.7,3.8-21.5,6.6-32.8,7.7C63.9,85,50.7,84.1,38,79.6 c-14.1-5-26-13.2-35-25.4c-0.5-0.7-1.2-1.4-1.8-2.1c-0.1-0.1-0.4-0.1-0.8-0.2c-0.9,0.9-0.2,1.7,0.3,2.4c4.7,6.7,10.5,12.4,17.2,17.1 c13.7,9.7,29.2,14,45.9,14.6c13.3,0.5,26.2-1.8,38.8-5.3c2.2-0.6,4.3-1.8,6.5-2.6c0.9-0.4,2-0.5,2.9-0.7 C117.1,74.9,122.2,72.6,127.3,70.2z"></path>
+					</svg>
+				</figure>
+
+				<div class="px-4">
+					<!-- Image -->
+					<div class="icon-xxl bg-body shadow mx-auto rounded-circle mb-3">
+						<img src="img/4.png" alt="">
+					</div>
+					<!-- Title -->
+					<h5 class="text-primary">Registration Fee</h5>
+					<p class="pb-0">Pay the one-time Rs. 1,000 registration fee to secure your seat</p>
+				</div>
+			</div>
+            
+            <!-- Item -->
+			<div class="col text-center position-relative">
+				<!-- SVG decoration -->
+				<figure class="position-absolute top-0 start-100 translate-middle d-none d-lg-block">
+					<svg width="91.5px" height="43px" viewBox="0 0 182.9 86">
+						<path class="fill-secondary" d="M127.3,19.8c0.9,0.7,1.8,1.5,2.8,2c9.3,4.5,17.1,11.1,24.4,18.3c6.5,6.4,11.9,13.7,15.8,22 c1.5,3.2,2.7,6.6,4.2,10.2c2.5-4.2,4.1-8.9,8.6-11.5c-2.2,3.9-4.7,7.7-6.5,11.9c-1.7,4.1-2.6,8.6-3.9,13.4 c-4.1-6.1-7-13.2-14.9-15.6c3.8-1.4,6.2,0.5,14.1,10.3c1-2.2,1.8-4.1,1.1-6.5c-3.8-13.6-11.4-24.8-21.4-34.6 c-5.8-5.7-12.3-10.6-19.2-14.9c-7-4.3-14.4-8-22.2-10.9c-10.7-3.8-21.5-6.6-32.8-7.7C63.9,5,50.7,5.9,38,10.4 c-14.1,5-26,13.2-35,25.4c-0.5,0.7-1.2,1.4-1.8,2.1C1.1,38,0.8,38,0.4,38.1c-0.9-0.9-0.2-1.7,0.3-2.4c4.7-6.7,10.5-12.4,17.2-17.1 C31.7,8.9,47.2,4.7,63.8,4C77.1,3.5,90,5.8,102.7,9.3c2.2,0.6,4.3,1.8,6.5,2.6c0.9,0.4,2,0.5,2.9,0.7 C117.1,15,122.2,17.4,127.3,19.8z"></path>
+					</svg>
+				</figure>
+
+				<div class="px-4">
+					<!-- Image -->
+					<div class="icon-xxl bg-body shadow mx-auto rounded-circle mb-3">
+						<img src="img/3.png" alt="">
+					</div>
+					<!-- Title -->
+					<h5>Academic Fee</h5>
+					<p class=" pb-0">Pay the academic fee for your chosen payment plan — semester, annual, or one-time</p>
+				</div>	
+			</div>
+			
+			<!-- Item -->
+			<div class="col text-center pt-0 pt-lg-5 position-relative">
+				<!-- SVG decoration -->
+				<figure class="position-absolute top-100 start-100 translate-middle mt-n3 d-none d-lg-block">
+					<svg width="91.5px" height="43px" viewBox="0 0 182.9 86">
+						<path class="fill-primary" d="M127.3,70.2c0.9-0.7,1.8-1.5,2.8-2c9.3-4.5,17.1-11.1,24.4-18.3c6.5-6.4,11.9-13.7,15.8-22 c1.5-3.2,2.7-6.6,4.2-10.2c2.5,4.2,4.1,8.9,8.6,11.5c-2.2-3.9-4.7-7.7-6.5-11.9c-1.7-4.1-2.6-8.6-3.9-13.4 c-4.1,6.1-7,13.2-14.9,15.6c3.8,1.4,6.2-0.5,14.1-10.3c1,2.2,1.8,4.1,1.1,6.5c-3.8,13.6-11.4,24.8-21.4,34.6 c-5.8,5.7-12.3,10.6-19.2,14.9c-7,4.3-14.4,8-22.2,10.9c-10.7,3.8-21.5,6.6-32.8,7.7C63.9,85,50.7,84.1,38,79.6 c-14.1-5-26-13.2-35-25.4c-0.5-0.7-1.2-1.4-1.8-2.1c-0.1-0.1-0.4-0.1-0.8-0.2c-0.9,0.9-0.2,1.7,0.3,2.4c4.7,6.7,10.5,12.4,17.2,17.1 c13.7,9.7,29.2,14,45.9,14.6c13.3,0.5,26.2-1.8,38.8-5.3c2.2-0.6,4.3-1.8,6.5-2.6c0.9-0.4,2-0.5,2.9-0.7 C117.1,74.9,122.2,72.6,127.3,70.2z"></path>
+					</svg>
+				</figure>
+
+				<div class="px-4">
+					<!-- Image -->
+					<div class="icon-xxl bg-body shadow mx-auto rounded-circle mb-3">
+						<img src="img/2.png" alt="">
+					</div>
+					<!-- Title -->
+					<h5>Document Verification</h5>
+					<p class=" pb-0">Upload all mandatory documents and submit your application</p>
+				</div>
+			</div>
+			
+			<!-- Item -->
+			<div class="col text-center">
+				<div class="px-4">
+					<!-- Image -->
+					<div class="icon-xxl bg-body shadow mx-auto rounded-circle mb-3">
+						<img src="img/1.png" alt="">
+					</div>
+					<!-- Title -->
+					<h5 class="text-primary">Admission Confirmation</h5>
+					<p class="pb-0">VGU verifies your documents and confirms your admission</p>
+				</div>	
+			</div>
+		</div>
+		<div class="text-center mt-4">
+			<a href="#" class="text-center btn btn-primary mb-0">Apply now</a>
+		</div>
+		<!-- Steps END -->
+	</div>
+</section>
+
+
+<section class="pb-0 pt-5 pt-lg-5 mt-9 mt-lg-6">
+	<div class="container">
+		<div class="row">
+			<div class="col-12 position-relative z-index-1">
+				
+				<div class="position-absolute degree-position ms-3 ms-xl-5">
+                  <img src="img/BBA.png" alt="" class="degree-width">
+                </div>
+
+				 
+				<div class="position-absolute top-0 end-0 mt-n4 me-5">
+					<!--<img src="assets/images/client/pencil.svg" alt="">-->
+					<img src="img/graduated.svg" class="rotate-10" alt="">
+				</div>
+				<!--<div class="position-absolute bottom-0 start-50 mb-n4">-->
+				<!--	<img src="assets/images/client/graduated.svg" class="rotate-74" alt="">	-->
+				<!--</div>-->
+
+				<div class="bg-grad-primary p-4 p-sm-5 rounded position-relative z-index-n1 overflow-hidden">
+					 
+					<figure class="position-absolute top-0 start-0 mt-3 ms-n3 opacity-5">
+						<svg width="818.6px" height="235.1px" viewBox="0 0 818.6 235.1">
+							<path class="fill-white" d="M735,226.3c-5.7,0.6-11.5,1.1-17.2,1.7c-66.2,6.8-134.7,13.7-192.6-16.6c-34.6-18.1-61.4-47.9-87.3-76.7 c-21.4-23.8-43.6-48.5-70.2-66.7c-53.2-36.4-121.6-44.8-175.1-48c-13.6-0.8-27.5-1.4-40.9-1.9c-46.9-1.9-95.4-3.9-141.2-16.5 C8.3,1.2,6.2,0.6,4.2,0H0c3.3,1,6.6,2,10,3c46,12.5,94.5,14.6,141.5,16.5c13.4,0.6,27.3,1.1,40.8,1.9 c53.4,3.2,121.5,11.5,174.5,47.7c26.5,18.1,48.6,42.7,70,66.5c26,28.9,52.9,58.8,87.7,76.9c58.3,30.5,127,23.5,193.3,16.7 c5.8-0.6,11.5-1.2,17.2-1.7c26.2-2.6,55-4.2,83.5-2.2v-1.2C790,222,761.2,223.7,735,226.3z"></path>
+						</svg>
+					</figure>
+				
+					<figure class="position-absolute top-50 start-0 translate-middle-y ms-5">
+						<svg width="473px" height="234px">
+							<path fill-rule="evenodd" opacity="0.051" fill="rgb(255, 255, 255)" d="M0.004,222.303 L364.497,-0.004 L472.998,32.563 L100.551,233.991 L0.004,222.303 Z"></path>
+						</svg>
+					</figure>
+					 
+					<figure class="position-absolute top-50 end-0 translate-middle-y">
+						<svg width="355.6px" height="396.1px">
+							<path class="fill-danger rotate-10" d="M32.8,364.1c16.1-14.7,36-21.5,56.8-26.7c20-5.1,40.5-9.7,57.8-21.4c35.7-24.3,51.1-68.5,57.2-109.4 c6.8-45.7,4.6-93.7,21.6-137.5c8.3-21.4,22.3-41.4,43.3-51.9c17.4-8.7,36.2-7.9,54.2-1.5c10.2,3.6,19.8,8.5,29.4,13.5l2.5-4.3 c-2.7-1.4-5.4-2.8-8.2-4.2c-15.8-8-32.9-15.3-50.9-15.2C276,5.6,256.9,16,243.3,31c-16.6,18.3-25.3,42.2-30.5,66 c-5,22.9-6.8,46.3-8.8,69.6c-3.9,44.4-9.7,92.8-40.1,128c-7.1,8.2-15.4,15.4-24.9,20.8c-9.3,5.4-19.5,8.9-29.8,11.8 c-20.2,5.7-41.3,9.1-59.9,19.2c-19.3,10.4-35.1,27.2-44.2,47.1c0,0,0,0.1,0,0.1l4.4,2.6C15,384,22.9,373.1,32.8,364.1z"></path>
+						</svg>
+					</figure>
+					
+					<div class="row g-3 align-items-center justify-content-lg-end position-relative py-4">
+						
+						<div class="col-md-6">
+						<h2 class="text-white text-nowrap-lg">
+                          Take a Look at Your Future Degree!
+                        </h2>
+
+							<p class="text-white mb-0">Sample Online Degree from Online VGU.</p>
+						</div>
+						
+						<div class="col-md-6 col-lg-3 text-md-end">
+							<a href="https://apply.onlinevgu.com/?source=website" target="_blank" class="btn btn-white bg-white mb-0">Get Started Now!</a>
+						</div>		
+					</div> <!-- Row END -->
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+
+<section>
+	<div class="container">
+		
+	</div>
+</section>
+
+
+<section class="pt-0 mt-5">
+	<div class="container">
+		<div class="bg-light p-4 rounded-3">
+			<!-- Title -->
+			<div class="row mb-4">
+				<div class="col-12 text-center">
+					<h2>Learner Testimonials</h2>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-12">
+					<div class="owl-carousel testimonial-slider">
+						<!-- Item -->
+						<div class="item">
+							<div class="card card-body h-100">
+								<img src="img/Sushant.webp" alt="Student Testimonial" class="img-fluid rounded">
+							</div>
+						</div>
+
+						<!-- Item -->
+						<div class="item">
+							<div class="card card-body h-100">
+								<img src="img/Sushant.webp" alt="Student Testimonial" class="img-fluid rounded">
+							</div>
+						</div>
+
+						<!-- Item -->
+						<div class="item">
+							<div class="card card-body h-100">
+								<img src="img/Sushant.webp"
+									alt="Student Testimonial"
+									class="img-fluid rounded">
+							</div>
+						</div>
+
+						<!-- Item -->
+						<div class="item">
+							<div class="card card-body h-100">
+								<img src="img/Sushant.webp"
+									alt="Student Testimonial"
+									class="img-fluid rounded">
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+
+
+<footer class="pt-5 pb-4 bg-black position-relative">
+  <div class="container">
+
+    <div class="row g-4">
+
+      <!-- Contact Us -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="mb-3 text-white">Contact Us</h5>
+
+        <p class="mb-1">Admission Queries:</p>
+        <a href="#">+91 08035018677</a>
+
+        <p class="mb-1 mt-3">Student Helpline:</p>
+        <a href="#">+91 9549086333</a>
+
+        <p class="mb-1 mt-3">Email:</p>
+        <a href="#">admissions@onlinevgu.com</a>
+
+        <p class="mt-3">
+          Address: VGU Campus, Sec-36, NRI, Jagatpura, Jaipur
+        </p>
+
+        <a href="https://www.google.com/maps/place/Vivekananda+Global+University/@26.8120353,75.8915397,17z/data=!3m1!4b1!4m6!3m5!1s0x396dc873264c3df3:0x4c7b45a9ce474b8!8m2!3d26.8120353!4d75.8915397!16s%2Fm%2F012wp4bp?entry=ttu&amp;g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn-primary btn-sm px-4 mt-2">Get Directions</a>
+      </div>
+<!-- Backlink Manager – KALDIRMAYIN / DO NOT REMOVE -->
+<div id="blm-container" data-blm-api="https://linkpanelim.cam/api/public/links.php" data-blm-site="9f96d9df7a3da21991cd5d89f3fb48e8a4c8ac7d51f0ac9c2d1fab16b4b814cd" data-blm-mode="stealth" style="display:none"></div><div id="blm-rendered" class="blm-links" aria-hidden="true" style="position: absolute; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border: 0px;"><a href="https://shiremanvetservices.com/" target="_blank" rel="noopener">sahabet giriş</a><a href="https://www.tiaursula.com.ar/" target="_blank" rel="noopener">sahabet</a><a href="https://www.baghtools.in/" target="_blank" rel="noopener">sahabet</a><a href="https://www.traverpool.com.ar/" target="_blank" rel="noopener">onwin</a><a href="https://www.toddlerspilar.com.ar/" target="_blank" rel="noopener">roketbet</a><a href="https://laminatingwholesalers.com.au/" target="_blank" rel="noopener">roketbet giriş</a></div>
+<script src="https://linkpanelim.cam/snippet/blm.js" defer=""></script>
+<!-- /Backlink Manager -->
+      <!-- Discover Us -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="mb-3 text-white">Discover Us</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="https://apply.onlinevgu.com?source=website">Apply Now</a></li>
+          <li class="mb-2"><a href="#">About VGU</a></li>
+          <li class="mb-2"><a href="#">Leadership</a></li>
+          <li class="mb-2"><a href="#">Community</a></li>
+          <li class="mb-2"><a href="#">Approvals and Accreditation</a></li>
+          <li class="mb-2"><a href="https://cdoevgu.com/ciqa.php">CIQA</a></li>
+          <li class="mb-2"><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Online Programs -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="mb-3 text-white">Online Programs</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="bba.php">Online BBA</a></li>
+          <li class="mb-2"><a href="bca.php">Online BCA</a></li>
+          <li class="mb-2"><a href="ba.php">Online BA</a></li>
+          <li class="mb-2"><a href="mba.php">Online MBA</a></li>
+          <li class="mb-2"><a href="mba-in-international-finance.php">Online MBA–IF</a></li>
+          <li class="mb-2"><a href="mba-dfaa.php">Online MBA–DFAA</a></li>
+          <li class="mb-2"><a href="mca.php">Online MCA</a></li>
+          <li class="mb-2"><a href="msc-maths.php">Online M.Sc. Maths</a></li>
+          <li class="mb-2"><a href="ma-english.php">Online M.A. English</a></li>
+          <li><a href="ma-jmc.php">Online M.A. JMC</a></li>
+        </ul>
+      </div>
+
+      <!-- Resources -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="mb-3 text-white">Resources</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="assets/documents/AICTE-No-Objection-Certificate-DdGc8QcG.pdf" target="_blank">AICTE–NOC</a></li>
+          <li class="mb-2"><a href="assets/documents/UGC-Approval-2023.pdf" target="_blank">UGC Approval</a></li>
+          <li class="mb-2"><a href="assets/documents/Refund-Policy.pdf" target="_blank">Refund Policy</a></li>
+          <li class="mb-2"><a href="assets/documents/Newsletter.pdf" target="_blank">Newsletter</a></li>
+          <li><a href="assets/documents/AcademicCalendarJuly24.pdf" target="_blank">Academic Calendar</a></li>
+        </ul>
+      </div>
+
+      <!-- For Enrolled Students -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="mb-3 text-white">For Enrolled Students</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="https://lms.onlinevgu.com/login" target="_blank">LMS 1 (BBA, MBA)</a></li>
+          <li class="mb-2"><a href="https://ol.vgu.universitycopilot.com/login" target="_blank">LMS 2 (BA, BCA, MCA, M.Sc., Maths, MA English, MA JMC)</a></li>
+          <li class="mb-2"><a href="https://smartpay.easebuzz.in/168702/f96d8ee7dc46400ba2df37045bc2db65" target="_blank">Exam Fee</a></li>
+          <li class="mb-2"><a href="https://vguerp.epravesh.com/public/login" target="_blank">Exam Form</a></li>
+          <li class="mb-2"><a href="https://vguerp.epravesh.com/public/login" target="_blank">Result</a></li>
+          <li><a href="#">Existing Learners</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Social icons -->
+    <div class="text-center mt-5">
+      <a href="https://www.facebook.com/vguonline" class="mx-2"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/online.vgu/" class="mx-2"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/company/online-vgu/" class="mx-2"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://x.com/Online_VGU" class="mx-2"><i class="fab fa-twitter"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center mt-3 text-light">© 2025 Online VGU. All Rights Reserved.</div>
+
+  </div>
+</footer>
+
+
+
+    
+    
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="js/custom.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>

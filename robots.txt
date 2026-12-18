@@ -1,0 +1,31 @@
+# Allow all web crawlers to crawl the site
+User-agent: *
+
+# Custom Blocking
+Disallow: /gallery
+Disallow: /blog/tag/
+Disallow: /category/
+
+# Block access to core Laravel system and configuration paths
+Disallow: /vendor/
+Disallow: /storage/
+Disallow: /bootstrap/
+Disallow: /config/
+Disallow: /database/
+Disallow: /resources/
+Disallow: /routes/
+Disallow: /tests/
+
+# Block access to authentication, administration, and sensitive URLs
+Disallow: /login
+Disallow: /register
+Disallow: /password/
+Disallow: /admin/
+Disallow: /api/
+
+# Allow search engines to index your public assets (CSS, JS, Images)
+Allow: /assets/
+Allow: /build/
+
+# Host and Sitemap
+Sitemap: https://www.skillvarsity.in/sitemap.xml

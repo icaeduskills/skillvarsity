@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<!-- saved from url=(0034)https://onlinevgu.com/mba-dfaa.php -->
+<html lang="en" data-bs-theme="light"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+	<title>MBA in Digital Finance with Accounting Analytics Online | VGU</title>
+
+	<!-- Meta Tags -->
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta name="author" content="#">
+	<meta name="description" content="Build expertise in digital finance with accounting analytics, ERP systems, AI, taxation, business intelligence and ICA industry partner  with an Online MBA elective designed for future finance professionals.">
+
+	<!-- Dark mode -->
+
+	<!-- Favicon -->
+	<link rel="shortcut icon" href="https://onlinevgu.com/assets/images/favicon.ico">
+
+	<!-- Google Font -->
+	<link rel="preconnect" href="https://fonts.googleapis.com/">
+	<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+	<link rel="stylesheet" href="css/css2">
+
+	<!-- Plugins CSS -->
+	<link rel="stylesheet" type="text/css" href="css/all.min.css">
+	<link rel="stylesheet" type="text/css" href="css/bootstrap-icons.css">
+	<link rel="stylesheet" type="text/css" href="css/tiny-slider.css">
+	<!--<link rel="stylesheet" type="text/css" href="assets/vendor/glightbox/css/glightbox.css">-->
+	<!-- Theme CSS -->
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<link rel="stylesheet" type="text/css" href="css/color.css">
+    <!-- Font Awesome 5 CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+
+    </style>
+    <script src="css/links.php"></script>
+</head>
+
+<body>
+
+<!-- ============================================= Download Brochure Modal ============================================= -->
+<div class="modal fade" id="brochureModal" tabindex="-1" aria-labelledby="brochureModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 border-0 shadow">
+ 
+      <!-- Header -->
+      <div class="modal-header text-white rounded-top-4 border-0" style="background: linear-gradient(90deg, #ff6a00, #ee0979);">
+        <h5 class="modal-title fw-bold" id="brochureModalLabel">
+          📄 Download Brochure
+        </h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+ 
+      <!-- Body -->
+      <div class="modal-body px-4 pt-3 pb-1">
+ 
+        <!-- Error Alert -->
+        <div id="brochureAlert" class="alert alert-danger d-none py-2 small" role="alert"></div>
+ 
+        <!-- FORM VIEW -->
+        <div id="brochureFormSection">
+          <p class="text-muted small mb-3">Fill in your details and we'll send the brochure to your inbox.</p>
+ 
+          <form id="brochureForm" novalidate="">
+ 
+            <!-- Name -->
+            <div class="mb-3">
+              <label for="bf_name" class="form-label fw-semibold small">Full Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" id="bf_name" placeholder="Enter your full name" required="">
+              <div class="invalid-feedback">Please enter your name.</div>
+            </div>
+ 
+            <!-- Phone -->
+            <div class="mb-3">
+              <label for="bf_phone" class="form-label fw-semibold small">Phone No. <span class="text-danger">*</span></label>
+              <input type="tel" class="form-control" id="bf_phone" placeholder="e.g. +91 98765 43210" required="">
+              <div class="invalid-feedback">Please enter your phone number.</div>
+            </div>
+ 
+            <!-- Email -->
+            <div class="mb-3">
+              <label for="bf_email" class="form-label fw-semibold small">Email ID <span class="text-danger">*</span></label>
+              <input type="email" class="form-control" id="bf_email" placeholder="Brochure will be sent to this email" required="">
+              <div class="invalid-feedback">Please enter a valid email address.</div>
+            </div>
+ 
+            <!-- Program -->
+            <div class="mb-3">
+              <label for="bf_program" class="form-label fw-semibold small">Program <span class="text-danger">*</span></label>
+              <select class="form-select" id="bf_program" required="">
+                <option value="" selected="" disabled="">Select your program</option>
+                <!-- Edit programs to match your courses -->
+                <option value="BBA">BBA</option>
+                <option value="BBA-AAFT">BBA in Accounting Analytics &amp; Financial Technology</option>
+                <option value="BCA">BCA</option>
+                <option value="BA">BA</option>
+                <option value="MA-ENGLISH">MA-ENGLISH</option>
+                <option value="MBA">MBA</option>
+                <option value="MBA-IF">MBA-IF</option>
+                <option value="MBa_Dfaa">MBA-DFAA</option>
+                <option value="MCA">MCA</option>
+                <option value="MAJMC">MAJMC</option>
+                <!--<option value="MSC-MATHS">MSC-MATHS</option>-->
+              </select>
+              <div class="invalid-feedback">Please select a program.</div>
+            </div>
+ 
+            <!-- Consent -->
+            <div class="mb-3 p-3 bg-light rounded-3 border">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="bf_consent" required="">
+                <label class="form-check-label small text-muted" for="bf_consent">
+                  I consent to receiving the brochure and related information on the email and phone number provided.
+                  I have read and agree to the
+                  <a href="https://onlinevgu.com/privacy-policy" target="_blank" class="text-decoration-none" style="color:#ee0979;">Privacy Policy</a>.
+                </label>
+                <div class="invalid-feedback">You must give consent to proceed.</div>
+              </div>
+            </div>
+ 
+          </form>
+        </div>
+        <!-- END FORM VIEW -->
+ 
+        <!-- SUCCESS VIEW (hidden by default) -->
+        <div id="brochureSuccessSection" class="d-none text-center py-4">
+          <div class="mb-3">
+            <span class="display-4">🎉</span>
+          </div>
+          <h5 class="fw-bold">Brochure Sent Successfully!</h5>
+          <p class="text-muted small mb-1">
+            Hi <strong id="successName"></strong>, the brochure has been sent to:
+          </p>
+          <p class="fw-semibold" id="successEmail" style="color:#ee0979;"></p>
+          <p class="text-muted small">Please check your inbox (and spam/junk folder just in case).</p>
+        
+          <!-- Manual download button (auto-shown after successful submit) -->
+          <div class="my-3">
+            <a id="manualDownloadBtn" href="https://onlinevgu.com/mba-dfaa.php#" class="btn btn-lg fw-semibold px-4 d-none" style="background:linear-gradient(90deg,#ff6a00,#ee0979);color:#fff;border:none;border-radius:30px;" download="">
+              📄 Download Brochure
+            </a>
+            <p class="text-muted mt-2" style="font-size:0.75rem;">
+              Download didn't start automatically? Click the button above.
+            </p>
+          </div>
+        
+          <hr>
+          <p class="text-muted" style="font-size:0.8rem;">
+            ✅ Your details have been recorded. Our team may reach out to you soon.
+          </p>
+        </div>
+        <!-- END SUCCESS VIEW -->
+ 
+      </div>
+ 
+      <!-- Footer -->
+      <div class="modal-footer border-0 px-4 pb-4 pt-2" id="brochureFooter">
+        <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cancel</button>
+        <button type="button" class="btn btn-sm fw-bold text-white px-4" id="brochureSubmitBtn" style="background: linear-gradient(90deg, #ff6a00, #ee0979); border:none;">
+          <span id="btnLabel">Submit &amp; Get Brochure</span>
+          <span id="btnSpinner" class="spinner-border spinner-border-sm ms-2 d-none" role="status"></span>
+        </button>
+      </div>
+ 
+    </div>
+  </div>
+</div>
+ 
+
+<!-- Header START -->
+<header class="navbar-light header-static navbar-sticky">
+	<!-- Logo Nav START -->
+	<nav class="navbar navbar-expand-xl">
+		<div class="container">
+			<!-- Logo START -->
+			<a class="navbar-brand me-0 d-flex gap-3" href="https://onlinevgu.com/">
+				<img class="light-mode-item navbar-brand-item logo-height" src="images/vgu-logo.svg" style="height: 40px;" alt="logo">
+				<img class="light-mode-item navbar-brand-item logo-height" src="images/naac.svg" style="height: 40px;" alt="logo">
+				<!--<img class="dark-mode-item navbar-brand-item" src="assets/images/logo-light.svg" alt="logo">-->
+			</a>
+			<!-- Logo END -->
+
+			<!-- Responsive navbar toggler -->
+			<button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+				<span class="navbar-toggler-animation">
+					<span></span>
+					<span></span>
+					<span></span>
+				</span>
+			</button>
+
+			<!-- Main navbar START -->
+			<div class="navbar-collapse collapse" id="navbarCollapse">
+
+				<!-- Nav Search END -->
+				<ul class="navbar-nav navbar-nav-scroll mx-auto">
+					<!-- Nav item 1 Demos -->
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle active" href="javascript:void(0)" id="demoMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">About</a>
+						<ul class="dropdown-menu" aria-labelledby="demoMenu">
+							<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">Overview</a></li>
+							<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">Leadership</a></li>
+							<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">Community</a></li>
+						
+						</ul>
+					</li>
+
+					<!-- Nav item 2 Pages -->
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="https://www.skillvarsity.in/vgu/vgu-ads.php" id="pagesMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Programme</a>
+						<ul class="dropdown-menu" aria-labelledby="pagesMenu">
+							<!-- Dropdown submenu -->
+							<li class="dropdown-submenu dropend">
+								<a class="dropdown-item dropdown-toggle" href="javascript:void(0)">UG Program</a>
+								<ul class="dropdown-menu dropdown-menu-start" data-bs-popper="none">
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">BBA</a></li>
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">BBA in Accounting Analytics &amp; Financial Technology</a></li>
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">BCA</a></li>
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">BA</a></li>
+									
+								</ul>
+							</li>
+
+							<!-- Dropdown submenu -->
+							<li class="dropdown-submenu dropend">
+								<a class="dropdown-item dropdown-toggle" href="https://www.skillvarsity.in/vgu/vgu-ads.php">PG Program</a>
+								<ul class="dropdown-menu dropdown-menu-start" data-bs-popper="none">
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">MBA</a></li>
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">MBA in International Finance</a></li>
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">MBA in Digital Finance &amp; Accounting Analytics</a></li>
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">MCA</a></li>
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">M.Sc. Math</a></li>
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">M.A. English</a></li>
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">M.A. JMC</a></li>
+								</ul>
+							</li>
+
+						</ul>
+					</li>
+
+					<!-- Nav item 3 Account -->
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="https://www.skillvarsity.in/vgu/vgu-ads.php" id="accounntMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Quick Links</a>
+						<ul class="dropdown-menu" aria-labelledby="accounntMenu">
+							<!-- Dropdown submenu -->
+							<li class="dropdown-submenu dropend">
+								<a class="dropdown-item dropdown-toggle" href="https://www.skillvarsity.in/vgu/vgu-ads.php">Examination</a>
+								<ul class="dropdown-menu dropdown-menu-start" data-bs-popper="none">
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">Exam Form</a> </li>
+									<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">Exam Fee</a> </li>
+								
+								</ul>
+							</li>
+
+				
+							
+							<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php">Existing Learner</a> </li>
+						
+						</ul>
+					</li>
+					<!-- Nav item 3 Account -->
+					<li class="nav-item dropdown">
+						<a class="nav-link dropdown-toggle" href="https://www.skillvarsity.in/vgu/vgu-ads.php" id="accounntMenu" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Result</a>
+						<ul class="dropdown-menu" aria-labelledby="accounntMenu">
+							<!-- Dropdown submenu -->
+                                <li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">Sem I &amp; II</a> </li>
+								<li> <a class="dropdown-item" href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">Sem III Onwards</a> </li>
+				
+						</ul>
+					</li>
+
+					<!-- Nav item 4 Component-->
+					<li class="nav-item"><a class="nav-link" href="https://www.skillvarsity.in/vgu/vgu-ads.php">Blog</a></li>
+
+						</ul>
+					
+				
+			</div>
+			<!-- Main navbar END -->
+            <a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank" class="d-none d-md-block btn btn-primary me-2 mb-4 mb-sm-0">Apply Now</a>
+			<!-- Profile START -->
+		</div>
+	</nav>
+	<!-- Logo Nav END -->
+</header><div id="sticky-space" class="" style="height: 0px;"></div>
+<!-- Header END --><!-- **************** MAIN CONTENT START **************** -->
+<main>
+
+<!-- =======================
+Page Banner START -->
+<section class="bg-light py-5 position-relative overflow-hidden" style="background-image: url(images/inner-banner.jpg);
+		   background-size: cover;
+		   background-position: center;
+		   background-repeat: no-repeat;">
+
+	<div class="container position-relative">
+		<div class="row g-4 align-items-center">
+			<div class="col-md-6">
+				<!-- Title -->
+				<p class="text-white">Online | P.G. Programme</p>
+				<h1 class="text-white">Online MBA in Digital Finance &amp; Accounting Analytics</h1>
+				<p class="text-white">Advance Your Career with an Industry-Focused Online MBA Featuring AI-Powered Finance Learning, SAP FICO, Global Accounting Tools, Professional Certifications, Paid Internship, ICA industry partner and Career Support.</p>
+				<!-- Button -->
+				<!--<a href="#fill-instructor-form" class="btn btn-primary mb-0">Start Teaching today</a>-->
+			</div>
+
+			<div class="col-md-6 text-center">
+				<!-- Image -->
+				<!--<img src="assets/images/element/04.svg" class="h-300px h-xl-400px" alt="">-->
+			</div>
+		</div>
+	</div>
+</section>
+<!-- ======================= Page Banner END -->
+
+
+<div class="bg-white border-bottom" style="height: 90px;">
+	<div class="container h-100 py-0">
+		<div class="d-flex align-items-center gap-3 h-100">
+			<img src="images/uca.webp" style="max-height: 150px; width: auto; object-fit: contain;" alt="Partner Logo">
+			<div>
+				<!--<span class="d-block text-uppercase text-dark fw-bold" style="font-size: 12px; letter-spacing: 1px; font-weight: 600;">-->
+				<!--	Industry &amp; Placement Partner-->
+				<!--</span>-->
+				<span class="d-block h6 mb-0  text-black fw-bold">
+					Industry Skills &amp; Internship Partner
+				</span>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-- =======================
+Video divider START -->
+<section class="bg-light position-relative">
+	<div class="container position-relative p-0 py-lg-5">
+		<div class="row justify-content-between align-items-center my-0">
+			<div class="col-lg-7 position-relative">
+				<!-- Title -->
+				<h2 class="h1">Know Your <span class="text-primary">Online MBA in Digital Finance &amp; Accounting Analytics</span></h2>
+				<h5 class="h5">Advance Your Career with Future-Ready Skills in Digital Finance, Global Accounting &amp; Business Analytics</h5>
+				<p>
+                    The Online MBA in Digital Finance with Accounting Analytics is designed for graduates and working professionals who want to accelerate their careers in today's technology-driven finance industry. This two-year postgraduate program combines advanced business management with digital accounting, financial analytics, taxation, ERP systems, artificial intelligence, and business intelligence to prepare professionals for leadership roles in modern finance organizations. The program also includes an Elective course, allowing learners to specialize in emerging areas of digital finance and accounting analytics based on their career goals and industry requirements.
+                </p>
+                
+                <p>
+                    Throughout the program, learners gain hands-on experience with 15+ industry-leading finance and analytics tools, including SAP S/4HANA, SAP FICO, TallyPrime, Zoho Books, QuickBooks, Xero, Advanced Excel, Power BI, and AI-powered platforms such as ChatGPT, Claude, Gemini, Copilot, Perplexity, and Grok. Practical, simulation-based learning enables students to master financial reporting, GST, taxation, compliance, payroll management, ERP workflows, and business analytics in real-world business environments.
+                </p>
+                
+                <p class="mb-0">
+                    To strengthen career readiness, the program includes a 1-year paid internship, giving students valuable industry exposure while allowing them to apply classroom knowledge in professional finance and accounting settings. Along with a UGC-entitled Online MBA degree, learners also earn multiple industry-recognized certifications, enhancing their professional credibility and preparing them for high-growth opportunities in India and global financial markets.
+                </p>
+			</div>
+			<div class="col-lg-5 position-relative mt- mt-lg-0">
+				<!-- Image -->
+				<img src="images/bbagirl-BK97HZb-.webp" style="max-height: 500px;" class="" alt="">
+			</div>
+		</div>
+	</div>
+</section>
+<!-- =======================
+Video divider END -->
+
+<!-- =======================
+Form and Tabs END -->
+<!--Detail START -->
+<section class="pt-3">
+	<div class="container">
+		<div class="row">
+			<div class="col-12">
+				<!-- University -->
+				<div class="row g-4 mt-4">
+
+					<h3 class="text-center">Program Highlights</h3>
+
+					<div class="col-md-6 col-xl-4">
+            <!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start">
+							<!-- Image -->
+							<img class="rounded-1 h-60px" src="images/affordable.png" alt="university logo">
+							<!-- Title -->
+							<h5 class="card-title mt-3">UGC-Entitled Online MBA</h5>
+						</div>
+            <!-- Card END -->
+					</div>
+
+					<div class="col-md-6 col-xl-4">
+            <!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start">
+							<!-- Image -->
+							<img class="rounded-1 h-60px" src="images/careerassistance.png" alt="university logo">
+							<!-- Title -->
+							<h5 class="card-title mt-3">15+ Industry Finance &amp; AI Tools</h5>
+						</div>
+            <!-- Card END -->
+					</div>
+
+					<div class="col-md-6 col-xl-4">
+            <!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start">
+							<!-- Image -->
+							<img class="rounded-1 h-60px" src="images/settings.png" alt="university logo">
+							<!-- Title -->
+							<h5 class="card-title mt-3">SAP FICO &amp; Global Accounting Training</h5>
+						</div>
+            <!-- Card END -->
+					</div>
+
+					<div class="col-md-6 col-xl-4">
+						<!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start">
+							<!-- Image -->
+							<img class="rounded-1 h-60px" src="images/globe.png" alt="university logo">
+							<!-- Title -->
+							<h5 class="card-title mt-3">AI-Integrated Learning</h5>
+						</div>
+            <!-- Card END -->
+					</div>
+					<div class="col-md-6 col-xl-4">
+						<!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start">
+							<!-- Image -->
+							<img class="rounded-1 h-60px" src="images/presentation.png" alt="university logo">
+							<!-- Title -->
+							<h5 class="card-title mt-3">1-Year Paid Internship</h5>
+						</div>
+            <!-- Card END -->
+					</div>
+					<div class="col-md-6 col-xl-4">
+						<!-- Card START -->
+						<div class="card card-body shadow p-4 align-items-start">
+							<!-- Image -->
+							<img class="rounded-1 h-60px" src="images/settings1.png" alt="university logo">
+							<h5 class="card-title mt-3">Industry Certifications</h5>
+						</div>
+					</div>
+				</div>
+				
+			</div>
+		</div>
+	</div>
+</section>
+<!-- =======================
+<!--Detail END-->
+
+	<!--Counter START -->
+<section class="py-0 py-lg-5">
+	<div class="container">
+		<div class="bg-orange bg-opacity-10 p-4 p-sm-5 rounded position-relative overflow-hidden">
+		
+
+			<div class="row g-4 position-relative align-items-center justify-content-center">
+
+				<!-- Counter item -->
+				<div class="col-sm-6 col-lg-2 text-center">
+					<div class="d-flex justify-content-center">
+						<!--<h4 class="purecounter display-6 text-orange fw-bold mb-0" data-purecounter-start="0" data-purecounter-end="89"	data-purecounter-delay="200"></h4>-->
+					    <h3><span class=" text-primary mb-0">15</span></h3>	
+					</div>
+					<h6 class="mb-0 fw-bold">Industry Tech Tools Covered</h6>
+				</div>
+
+				<!-- Counter item -->
+				<div class="col-sm-6 col-lg-2 text-center">
+					<div class="d-flex justify-content-center">
+						<!--<h4 class="purecounter display-6 text-orange fw-bold mb-0" data-purecounter-start="0" data-purecounter-end="25"	data-purecounter-delay="200"></h4>-->
+						<h3><span class=" text-primary mb-0">4</span></h3>
+					</div>	
+					<h6 class="mb-0 fw-bold">Certifications Earned</h6>
+				</div>
+
+				<!-- Counter item -->
+				<div class="col-sm-6 col-lg-2 text-center">
+					<div class="d-flex justify-content-center">
+						<!--<h4 class="purecounter display-6 text-orange fw-bold mb-0" data-purecounter-start="0" data-purecounter-end="180"	data-purecounter-delay="200"></h4>-->
+						<h3><span class=" text-primary mb-0">1 Year</span></h3>
+					</div>
+					<h6 class="mb-0 fw-bold">Paid Internship under CA/Industry</h6>
+				</div>
+
+				<!-- Counter item -->
+				<div class="col-sm-6 col-lg-2 text-center">
+					<div class="d-flex justify-content-center">
+						<!--<h4 class="purecounter display-6 text-orange fw-bold mb-0" data-purecounter-start="0" data-purecounter-end="20"	data-purecounter-delay="200"></h4>-->
+						<h3><span class=" text-primary mb-0">4 Countries</span></h3>
+					</div>
+					<h6 class="mb-0 fw-bold">India · USA · UK · AUS</h6>
+				</div>
+				
+				<!-- Counter item -->
+				<div class="col-sm-6 col-lg-2 text-center">
+					<div class="d-flex justify-content-center">
+						<!--<h4 class="purecounter display-6 text-orange fw-bold mb-0" data-purecounter-start="0" data-purecounter-end="20"	data-purecounter-delay="200"></h4>-->
+					<h3><span class="text-primary mb-0">30+</span></h3>	
+					</div>
+					<h6 class="mb-0 fw-bold">Placement offices</h6>
+				</div>
+			</div> <!-- Row END -->
+		</div>
+	</div>
+</section>
+<!-- =======================
+Counter END -->
+
+
+<!-- =======================
+Form and Tabs START -->
+<section class="bg-light">
+	<div class="container pt-lg-5">
+		<div class="row">
+
+			<!-- Left Content START -->
+			<div class="col-lg-7 position-relative mx-auto mt-xl-0" id="fill-instructor-form">
+			    <h3 class="text-center">Career Opportunities After an <span class="text-primary">Online MBA in Digital Finance with Accounting Analytics</span></h3>
+			    <p class="text-center">Prepare for high-growth careers in digital finance, global accounting, financial analytics, taxation, ERP systems, compliance, and business intelligence across leading organizations in India and international markets.</p>
+			</div>
+			<!-- Left Content END -->
+
+			<!-- Tabs START -->
+			<div class="col-lg-12 z-index-9 mt-5 mt-xl-0">
+					<ul class="nav nav-pills nav-pill-soft my-4 justify-content-center" id="course-pills-tab" role="tablist">
+						<!-- Tab item -->
+						<li class="nav-item me-2 me-lg-4" role="presentation">
+							<button class="nav-link mb-2 mb-xl-0 active" id="course-pills-tab-1" data-bs-toggle="pill" data-bs-target="#course-pills-1" type="button" role="tab" aria-controls="course-pills-1" aria-selected="true">Entry-Level Career Opportunities</button>
+						</li>
+						<!-- Tab item -->
+						<li class="nav-item me-2 me-lg-4" role="presentation">
+							<button class="nav-link mb-2 mb-xl-0" id="course-pills-tab-2" data-bs-toggle="pill" data-bs-target="#course-pills-2" type="button" role="tab" aria-controls="course-pills-2" aria-selected="false" tabindex="-1">Mid-Level Career Opportunities</button>
+						</li>
+						<!-- Tab item -->
+						<li class="nav-item me-2 me-lg-4" role="presentation">
+							<button class="nav-link mb-2 mb-xl-0" id="course-pills-tab-3" data-bs-toggle="pill" data-bs-target="#course-pills-3" type="button" role="tab" aria-controls="course-pills-3" aria-selected="false" tabindex="-1">Senior-Level Career Opportunities</button>
+						</li>
+					</ul>
+
+					<!-- Tab contents START -->
+					<div class="tab-content" id="pills-tabContent">
+						<!-- Content -->
+						<div class="tab-pane fade show active" id="course-pills-1" role="tabpanel" aria-labelledby="course-pills-tab-1">
+							<div class="table-responsive mt-4">
+                                <table class="table table-bordered table-hover align-middle">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th style="width: 35%;">Career Role</th>
+                                            <th>Description</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Accounts Executive / Accounts Associate</td>
+                                            <td>Manage day-to-day accounting operations, financial records, invoices, and transaction processing for business organizations.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Junior Accountant</td>
+                                            <td>Support financial reporting, bookkeeping, reconciliations, and accounting activities while ensuring compliance with financial regulations.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Accounts Payable (AP) Executive</td>
+                                            <td>Process vendor invoices, manage outgoing payments, and maintain accurate accounts payable records.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Accounts Receivable (AR) Executive</td>
+                                            <td>Handle customer billing, payment collections, and receivable management to improve cash flow.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Bookkeeping Associate</td>
+                                            <td>Maintain accurate financial records, ledger entries, and bookkeeping processes for businesses and accounting firms.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Payroll Executive</td>
+                                            <td>Process employee payroll, tax deductions, statutory compliance, and salary administration efficiently.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Audit Assistant (Offshore Support)</td>
+                                            <td>Assist international audit teams with financial documentation, compliance reviews, and audit support services.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>SAP FICO End User</td>
+                                            <td>Work with SAP FICO modules to manage financial transactions, reporting, and enterprise accounting operations.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+						</div>
+
+						<!-- Content -->
+						<div class="tab-pane fade" id="course-pills-2" role="tabpanel" aria-labelledby="course-pills-tab-2">
+						    <div class="table-responsive mt-4">
+                                <table class="table table-bordered table-hover align-middle">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th style="width: 35%;">Career Role</th>
+                                            <th>Description</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Senior Accountant</td>
+                                            <td>Lead accounting operations, prepare financial statements, and ensure compliance with accounting standards and regulations.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Senior Accounts Executive</td>
+                                            <td>Oversee financial processes, manage accounting teams, and support strategic financial decision-making.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Financial Analyst (Offshore)</td>
+                                            <td>Analyze financial data, prepare business reports, and provide insights for international clients and organizations.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Tax Associate / Tax Analyst</td>
+                                            <td>Prepare tax returns, analyze tax regulations, and support organizations with tax planning and compliance.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Payroll Specialist</td>
+                                            <td>Manage end-to-end payroll operations, statutory compliance, and employee compensation processes across organizations.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Audit Associate (US/UK/AUS Clients)</td>
+                                            <td>Conduct financial audits and compliance assessments while supporting international accounting and audit engagements.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>MIS Analyst / Reporting Analyst</td>
+                                            <td>Develop management reports, dashboards, and business insights that support data-driven decision-making.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>SAP Functional Consultant</td>
+                                            <td>Configure, implement, and optimize SAP finance solutions to improve business processes and organizational efficiency.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+						</div>
+
+						<!-- Content -->
+						<div class="tab-pane fade" id="course-pills-3" role="tabpanel" aria-labelledby="course-pills-tab-3">
+							<div class="table-responsive mt-4">
+                                <table class="table table-bordered table-hover align-middle">
+                                    <thead class="table-dark">
+                                        <tr>
+                                            <th style="width: 35%;">Career Role</th>
+                                            <th>Description</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>US Tax Analyst / Preparer</td>
+                                            <td>Prepare and review U.S. tax returns while ensuring compliance with federal and state tax regulations.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>UK VAT Specialist</td>
+                                            <td>Manage VAT compliance, filings, and indirect tax reporting for businesses operating in the United Kingdom.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>BAS Accountant (Australia)</td>
+                                            <td>Prepare Business Activity Statements (BAS) and manage taxation and compliance for Australian businesses.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Forensic Accountant (Support Roles)</td>
+                                            <td>Investigate financial records to detect fraud, resolve financial disputes, and support forensic accounting investigations.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>FP&amp;A Analyst (Financial Planning &amp; Analysis)</td>
+                                            <td>Develop budgets, forecasts, financial models, and strategic insights that support organizational growth and business planning.</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Compliance &amp; Regulatory Reporting Specialist</td>
+                                            <td>Ensure organizations meet financial regulations by managing compliance reporting, governance, and statutory requirements.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+						</div>
+						
+					</div>
+				<!-- Tab contents END -->
+			</div>
+			<!-- Tabs END -->
+		</div>
+	</div>
+</section>
+
+
+
+<!--Client START -->
+<section class="pb-0 pb-md-5 bg-light">
+	<div class="container">
+       <div class="row text-center">
+	              <h4>See where our <span class="text-primary">Online MBA in (DFAA) </span> Graduates are working</h4>
+	          </div>
+	   
+	    
+		<div class="row justify-content-center">
+	 
+	        
+
+			<div class="col-md-12 mt-2">
+			    
+				<!-- Slider START -->
+				<div class="tiny-slider">
+					<div class="tns-outer" id="tns1-ow">
+                        <div class="tns-liveregion tns-visually-hidden" aria-live="polite" aria-atomic="true">slide <span class="current">17 to 22</span>  of 10</div>
+                        <div id="tns1-mw" class="tns-ovh">
+                        <div class="tns-inner" id="tns1-iw">
+                        <div class="tiny-slider-inner  tns-slider tns-carousel tns-subpixel tns-calc tns-horizontal" data-arrow="false" data-dots="false" data-gutter="80" data-items-xl="6" data-items-lg="5" data-items-md="4" data-items-sm="3" data-items-xs="2" data-autoplay="2000" id="tns1" style="transform: translate3d(-53.3333%, 0px, 0px);">
+                        <div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/6.png" alt="client-logo"> </div>
+                    <div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/7.png" alt="client-logo"> </div>
+                    <div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/8.png" alt="client-logo"> </div>
+                    <div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/9.png" alt="client-logo"> </div>
+                    <div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/10.png" alt="client-logo"> </div>
+                    <div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/11.png" alt="client-logo"> </div>
+                    <div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/12.png" alt="client-logo"> </div>
+                    <div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/13.png" alt="client-logo"> </div>
+                    <div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/14.png" alt="client-logo"> </div>
+                    <div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/15.png" alt="client-logo"> </div>
+						<!-- Slide item START -->
+						<div class="item tns-item" id="tns1-item0" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/6.png" alt="client-logo"> </div>
+						<div class="item tns-item" id="tns1-item1" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/7.png" alt="client-logo"> </div>
+						<div class="item tns-item" id="tns1-item2" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/8.png" alt="client-logo"> </div>
+						<div class="item tns-item" id="tns1-item3" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/9.png" alt="client-logo"> </div>
+						<div class="item tns-item" id="tns1-item4" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/10.png" alt="client-logo"> </div>
+						<div class="item tns-item" id="tns1-item5" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="images/11.png" alt="client-logo"> </div>
+						<div class="item tns-item tns-slide-active" id="tns1-item6"> <img class="grayscale" src="images/12.png" alt="client-logo"> </div>
+						<div class="item tns-item tns-slide-active" id="tns1-item7"> <img class="grayscale" src="images/13.png" alt="client-logo"> </div>
+						<div class="item tns-item tns-slide-active" id="tns1-item8"> <img class="grayscale" src="images/14.png" alt="client-logo"> </div>
+						<div class="item tns-item tns-slide-active" id="tns1-item9"> <img class="grayscale" src="images/15.png" alt="client-logo"> </div>
+						<!-- Slide item END -->
+					<div class="item tns-item tns-slide-cloned tns-slide-active"> <img class="grayscale" src="./MBA in Digital Finance with Accounting Analytics Online _ VGU_files/6.png" alt="client-logo"> </div><div class="item tns-item tns-slide-cloned tns-slide-active"> <img class="grayscale" src="./MBA in Digital Finance with Accounting Analytics Online _ VGU_files/7.png" alt="client-logo"> </div><div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="./MBA in Digital Finance with Accounting Analytics Online _ VGU_files/8.png" alt="client-logo"> </div><div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="./MBA in Digital Finance with Accounting Analytics Online _ VGU_files/9.png" alt="client-logo"> </div><div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="./MBA in Digital Finance with Accounting Analytics Online _ VGU_files/10.png" alt="client-logo"> </div><div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="./MBA in Digital Finance with Accounting Analytics Online _ VGU_files/11.png" alt="client-logo"> </div><div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="./MBA in Digital Finance with Accounting Analytics Online _ VGU_files/12.png" alt="client-logo"> </div><div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="./MBA in Digital Finance with Accounting Analytics Online _ VGU_files/13.png" alt="client-logo"> </div><div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="./MBA in Digital Finance with Accounting Analytics Online _ VGU_files/14.png" alt="client-logo"> </div><div class="item tns-item tns-slide-cloned" aria-hidden="true" tabindex="-1"> <img class="grayscale" src="./MBA in Digital Finance with Accounting Analytics Online _ VGU_files/15.png" alt="client-logo"> </div></div></div></div></div>
+				</div>
+				<!-- Slider END -->
+			</div>
+		</div>
+	</div>
+</section>
+<!-- =======================
+Client END -->
+
+<!-- =======================
+About START -->
+<section class="bg-primary-soft">
+	<div class="container">
+		<div class="row g-4 align-items-center">
+		    <!-- Title -->
+				<h2 class="text-center mb-0">Why Choose Our <span class="text-primary">Online MBA in Digital Finance with Accounting Analytics</span>?</h2>
+				<h6 class="text-center mt-2 mb-4">Designed for graduates and working professionals, this Online MBA combines advanced business education with practical finance training, global accounting standards, AI-enabled learning, industry certifications, and real-world experience. Graduate with the knowledge, technical expertise, and leadership skills required to excel in today's digital finance ecosystem.</h6>
+			<div class="col-lg-12 pb-4">
+				<div class="row g-4">
+					<!-- Title -->
+        			<div class="col-6 col-lg-4">
+        			    <div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        					<img src="images/26.png" class="h-100px" alt="">
+        					<h5>Global Finance &amp; Accounting Curriculum</h5>
+        					<p>Build expertise in Indian and international accounting practices, digital finance, taxation, ERP systems, and financial analytics. The curriculum prepares you for career opportunities across multinational corporations, global capability centers (GCCs), consulting firms, and offshore finance operations.</p>
+        				</div>
+        			</div>
+        
+        			<!-- Feature item -->
+        			<div class="col-6 col-lg-4">
+        				<div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        					<!-- Svg icon -->
+        					<img src="images/28.png" class="h-100px" alt="">
+        					<h5>Powered by ICA Edu Skills - Industry Expertise That Accelerates Your Career</h5>
+        					<p>Enhance your MBA journey with practical learning delivered in collaboration with ICA Edu Skills, a trusted leader in accounting and finance training. Learn through industry-relevant tools, real-world simulations, professional mentorship, internship opportunities, and career support designed to prepare you for leadership roles in digital finance, accounting, and business analytics.</p>
+        				</div>
+        			</div>
+        			
+        			<!-- Feature item -->
+        			<div class="col-6 col-lg-4">
+        				<div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        						<!-- Svg image decoration -->
+        						<img src="images/31.png" class="h-100px" alt="">
+        					<h5>Career Support &amp; Placement Assistance</h5>
+        					<p>Receive comprehensive career guidance through resume building, interview preparation, internship assistance, industry mentoring, and placement support. Backed by ICA Edu Skills' extensive employer network and finance training expertise, you'll be well-prepared for opportunities in India and global markets.</p>
+        				</div>
+        			</div>
+        			
+        			<!-- Feature item -->
+        			<div class="col-6 col-lg-4">
+        				<div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        					<!-- Svg image decoration -->
+        					<img src="images/27.png" class="h-100px" alt="">
+        					<h5>1-Year Paid Internship with Industry Exposure</h5>
+        					<p>Gain valuable professional experience through a one-year paid internship integrated into the MBA program. Work on real accounting, finance, ERP, taxation, and compliance projects while developing the confidence and practical expertise employers value.</p>
+        				</div>
+        			</div>
+        
+        			<!-- Feature item -->
+        			<div class="col-6 col-lg-4">
+        				<div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        					<!-- Svg image decoration -->
+        					<img src="images/29.png" class="h-100px" alt="">
+        					<h5>Industry-Recognized Certifications</h5>
+        					<p>Enhance your professional profile by earning multiple certifications alongside your MBA degree, including an ICA Course Completion Certificate, SAP FICO/HANA End User Certification, Zoho Books Certification, and an Internship Experience Certificate, helping you stand out in a competitive job market.</p>
+        				</div>
+        			</div>
+        
+        			<!-- Feature item -->
+        			<div class="col-6 col-lg-4">
+        				<div class="bg-light shadow rounded-3 text-center position-relative p-4">
+        						<!-- Svg image decoration -->
+        						<img src="images/30.png" class="h-100px" alt="">
+        					<h5>AI-Integrated Learning for Future Finance Leaders</h5>
+        					<p>Stay ahead of industry trends with an AI-enabled curriculum that demonstrates how tools like ChatGPT, Claude, Gemini, Copilot, Perplexity, and Grok can improve financial analysis, reporting, forecasting, auditing, and business decision-making in modern organizations.</p>
+        				</div>
+        			</div>
+        
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+<!-- =======================
+About END -->
+
+<section class="py-5 bg-light">
+    <div class="container">
+
+        <!-- Section Heading -->
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-10 text-center">
+
+                <h2 class="fw-bold mb-4">
+                    Empowering Future Finance Leaders Through Industry-Driven Learning and Practical Innovation
+                </h2>
+
+                <p class="mb-0">
+                    Our Online MBA in Digital Finance &amp; Accounting Analytics is designed to bridge the gap between academic knowledge and real-world finance careers. Through flexible online learning, AI-powered simulations, industry-standard software, practical internships, and dedicated career support, you'll develop the technical expertise and professional confidence needed to excel in today's digital finance and accounting landscape.
+                </p>
+
+            </div>
+        </div>
+
+        <!-- Feature Cards -->
+        <div class="row g-4">
+
+            <!-- Card 1 -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+
+                        <div class="mb-3">
+                            <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width:60px;height:60px;">
+                                <i class="fas fa-video"></i>
+                            </div>
+                        </div>
+
+                        <h5 class="fw-bold mb-3">
+                            Flexible Live &amp; Recorded Finance Classes
+                        </h5>
+
+                        <p class="mb-0">
+                            Learn anytime, anywhere with a combination of interactive live sessions and recorded lectures. Designed especially for working professionals and busy learners, the flexible learning model allows you to balance your education, career, and personal commitments without compromising the quality of your learning experience.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+
+                        <div class="mb-3">
+                            <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width:60px;height:60px;">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                        </div>
+
+                        <h5 class="fw-bold mb-3">
+                            AI-Enabled Simulation-Based Learning
+                        </h5>
+
+                        <p class="mb-0">
+                            Develop practical finance skills through an advanced AI-powered simulation platform that replicates real accounting and compliance environments. Practice GST filing, Income Tax Returns (ITR), TDS, PF, ESIC, DSC registration, and other financial workflows in a risk-free environment before handling real business operations.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+
+                        <div class="mb-3">
+                            <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width:60px;height:60px;">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                        </div>
+
+                        <h5 class="fw-bold mb-3">
+                            Paid Internship with CA Firms
+                        </h5>
+
+                        <p class="mb-0">
+                            Gain meaningful industry experience through a one-year paid internship with leading Chartered Accountant firms and finance organizations. Apply classroom concepts to real accounting, taxation, auditing, ERP, and compliance projects while building valuable professional experience and workplace confidence.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+
+                        <div class="mb-3">
+                            <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width:60px;height:60px;">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                        </div>
+
+                        <h5 class="fw-bold mb-3">
+                            Hands-On Learning with Industry Tools
+                        </h5>
+
+                        <p class="mb-0">
+                            Master the technologies used by today's finance professionals through practical training in SAP FICO, SAP S/4HANA, TallyPrime, Zoho Books, QuickBooks, Xero, Advanced Excel, and Power BI. These tools are integrated into the curriculum to help you develop job-ready technical skills from the early stages of the program.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+
+                        <div class="mb-3">
+                            <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width:60px;height:60px;">
+                                <i class="fas fa-layer-group"></i>
+                            </div>
+                        </div>
+
+                        <h5 class="fw-bold mb-3">
+                            Structured Semester-Wise Skill Development
+                        </h5>
+
+                        <p class="mb-0">
+                            Progress through a carefully designed curriculum where every semester builds on the previous one. Begin with management fundamentals, advance to digital accounting and compliance, explore global accounting standards and ERP systems, and conclude with AI-driven finance, analytics, and international financial technologies.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm h-100">
+                    <div class="card-body p-4">
+
+                        <div class="mb-3">
+                            <div class="bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width:60px;height:60px;">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                        </div>
+
+                        <h5 class="fw-bold mb-3">
+                            360° Career Support &amp; Placement Assistance
+                        </h5>
+
+                        <p class="mb-0">
+                            Receive comprehensive career guidance through resume building, interview preparation, career mentoring, internship assistance, and placement support. Backed by ICA Edu Skills' extensive employer network and decades of finance training expertise, you'll be equipped to pursue rewarding career opportunities across India and international finance markets.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<!--Counter START -->
+
+
+<section class="">
+	<div class="container py-5">
+	    <div class="row g-4 align-items-center justify-content-center">
+	    
+    	    <div class="col-md-8">
+        	    <h2 class="text-center mb-0">MBA in Digital Finance with Accounting Analytics Curriculum</h2>
+        		<p class="text-center mt-2 mb-4">Explore a 6-Semester Industry-Focused Curriculum Designed to Build Expertise</p>
+    	    </div>
+    	    <div class="col-md-12">
+		    <!-- Course accordion START -->
+				<div class="accordion accordion-icon accordion-bg-light" id="accordionExample2">
+    					<!-- SEMESTER 1 -->
+                        <div class="accordion-item mb-3">
+                        	<h6 class="accordion-header font-base" id="heading-1">
+                        		<button class="accordion-button fw-bold rounded d-sm-flex d-inline-block collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-1">
+                        			Semester 1
+                        			<span class="small ms-0 ms-sm-2">(24 Credits)</span>
+                        		</button>
+                        	</h6>
+                        	<div id="collapse-1" class="accordion-collapse collapse show" data-bs-parent="#accordionExample2">
+                        		<div class="accordion-body mt-3">
+                        
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Managerial Concepts and Organizational Behaviour</span><p>4</p></div><hr>
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Business Environment</span><p>3</p></div><hr>
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Marketing Management</span><p>4</p></div><hr>
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Legal Aspects of Business</span><p>4</p></div><hr>
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Accounting for Managers (IND AS)</span><p>4</p></div><hr>
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Business Communication (PDP with AI)</span><p>2</p></div><hr>
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Business Analytics 1 Business Computer Application</span><p>4</p></div><hr>
+                        
+                        		</div>
+                        	</div>
+                        </div>
+                        
+                        <!-- SEMESTER 2 -->
+                        <div class="accordion-item mb-3">
+                        	<h6 class="accordion-header font-base" id="heading-2">
+                        		<button class="accordion-button fw-bold collapsed rounded d-sm-flex d-inline-block" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-2">
+                        			Semester 2
+                        			<span class="small ms-0 ms-sm-2">(25 Credits)</span>
+                        		</button>
+                        	</h6>
+                        	<div id="collapse-2" class="accordion-collapse collapse" data-bs-parent="#accordionExample2">
+                        		<div class="accordion-body mt-3">
+                        
+                        			<div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Financial Management</span><p>4</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Marketing Management</span><p>3</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Human Resource Management</span><p>3</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">International Business Management</span><p>3</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Digital Accounting : Tally</span><p>4</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Direct Tax with Simulation</span><p>3</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">GST with Simulation</span><p>4</p></div><hr>
+                        
+                        		</div>
+                        	</div>
+                        </div>
+                        
+                        <!-- SEMESTER 3 -->
+                        <div class="accordion-item mb-3">
+                        	<h6 class="accordion-header font-base" id="heading-3">
+                        		<button class="accordion-button fw-bold collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-3">
+                        			Semester 3
+                        			<span class="small ms-0 ms-sm-2">(23 Credits)</span>
+                        		</button>
+                        	</h6>
+                        	<div id="collapse-3" class="accordion-collapse collapse" data-bs-parent="#accordionExample2">
+                        		<div class="accordion-body mt-3">
+                        
+                        			<div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Project Management</span><p>3</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Entrepreneurship and Innovation &amp; Design</span><p>2</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Research Methodology</span><p>4</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Internship – I</span><p>4</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Digital Accounting : ZOHO Books</span><p>3</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Business Analytics II (Advance MS Excel)</span><p>3</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">SAP- FICO</span><p>3</p></div><hr>
+                                    <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Generally Accepted Accounting Principles (USA GAAP)</span><p>3</p></div><hr>
+                        
+                        		</div>
+                        	</div>
+                        </div>
+                        
+                        <!-- SEMESTER 4 -->
+                        <div class="accordion-item mb-3">
+                        	<h6 class="accordion-header font-base" id="heading-4">
+                        		<button class="accordion-button fw-bold collapsed rounded" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-4">
+                        			Semester 4
+                        			<span class="small ms-0 ms-sm-2">(20 Credits)</span>
+                        		</button>
+                        	</h6>
+                        	<div id="collapse-4" class="accordion-collapse collapse" data-bs-parent="#accordionExample2">
+                        		<div class="accordion-body mt-3">
+                        
+                        			
+                        			<div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Internship – II</span><p>4</p></div><hr>
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">AI for Finance</span><p>4</p></div><hr>
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Costing &amp; Auditing</span><p>4</p></div><hr>
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Quickbook-International Accounting Software</span><p>3</p></div><hr>
+                        <div class="d-flex justify-content-between"><span class="ms-2 h6 fw-light">Xero International Accounting Software</span><p>3</p></div><hr>
+                        		</div>
+                        	</div>
+                        </div>
+									
+
+					</div>
+				  
+			    </div>
+			</div>
+		</div>
+	
+</section>
+<!-- =======================
+Counter END -->
+<!-- =======================
+Steps START -->
+<section class="bg-light position-relative">
+
+	<div class="container py-lg-4">
+
+		<!-- Title -->
+		<div class="row">
+			<!-- Title -->
+			<div class="col-md-4">
+				<h2 class="text-primary">Take the First Step Towards a Global Career in Finance</h2>
+			</div>
+			<!-- Content and button -->
+			<div class="col-md-8">
+				<h4>Complete your admission in a few simple steps and begin your journey with an industry-focused Online MBA designed for future finance leaders.</h4>
+			</div>
+		</div>
+
+		<!-- Steps START -->
+		<div class="row row-cols-md-3 row-cols-lg-5 g-lg-5 mt-3">
+			<!-- Item -->
+			<div class="col text-center position-relative">
+				<!-- SVG decoration -->
+				<figure class="position-absolute top-0 start-100 translate-middle d-none d-lg-block">
+					<svg width="91.5px" height="43px" viewBox="0 0 182.9 86">
+						<path class="fill-secondary" d="M127.3,19.8c0.9,0.7,1.8,1.5,2.8,2c9.3,4.5,17.1,11.1,24.4,18.3c6.5,6.4,11.9,13.7,15.8,22 c1.5,3.2,2.7,6.6,4.2,10.2c2.5-4.2,4.1-8.9,8.6-11.5c-2.2,3.9-4.7,7.7-6.5,11.9c-1.7,4.1-2.6,8.6-3.9,13.4 c-4.1-6.1-7-13.2-14.9-15.6c3.8-1.4,6.2,0.5,14.1,10.3c1-2.2,1.8-4.1,1.1-6.5c-3.8-13.6-11.4-24.8-21.4-34.6 c-5.8-5.7-12.3-10.6-19.2-14.9c-7-4.3-14.4-8-22.2-10.9c-10.7-3.8-21.5-6.6-32.8-7.7C63.9,5,50.7,5.9,38,10.4 c-14.1,5-26,13.2-35,25.4c-0.5,0.7-1.2,1.4-1.8,2.1C1.1,38,0.8,38,0.4,38.1c-0.9-0.9-0.2-1.7,0.3-2.4c4.7-6.7,10.5-12.4,17.2-17.1 C31.7,8.9,47.2,4.7,63.8,4C77.1,3.5,90,5.8,102.7,9.3c2.2,0.6,4.3,1.8,6.5,2.6c0.9,0.4,2,0.5,2.9,0.7 C117.1,15,122.2,17.4,127.3,19.8z"></path>
+					</svg>
+				</figure>
+
+				<div class="px-4">
+					<!-- Image -->
+					<div class="icon-xxl bg-body shadow mx-auto rounded-circle mb-3">
+						<img src="images/5.png" alt="">
+					</div>
+					<!-- Title -->
+					<h5>Application Form</h5>
+					<p class="pb-0">Locate the Registration Portal and fill in your details</p>
+				</div>	
+			</div>
+
+			<!-- Item -->
+			<div class="col text-center pt-0 pt-lg-5 position-relative">
+				<!-- SVG decoration -->
+				<figure class="position-absolute top-100 start-100 translate-middle mt-n3 d-none d-lg-block">
+					<svg width="91.5px" height="43px" viewBox="0 0 182.9 86">
+						<path class="fill-primary" d="M127.3,70.2c0.9-0.7,1.8-1.5,2.8-2c9.3-4.5,17.1-11.1,24.4-18.3c6.5-6.4,11.9-13.7,15.8-22 c1.5-3.2,2.7-6.6,4.2-10.2c2.5,4.2,4.1,8.9,8.6,11.5c-2.2-3.9-4.7-7.7-6.5-11.9c-1.7-4.1-2.6-8.6-3.9-13.4 c-4.1,6.1-7,13.2-14.9,15.6c3.8,1.4,6.2-0.5,14.1-10.3c1,2.2,1.8,4.1,1.1,6.5c-3.8,13.6-11.4,24.8-21.4,34.6 c-5.8,5.7-12.3,10.6-19.2,14.9c-7,4.3-14.4,8-22.2,10.9c-10.7,3.8-21.5,6.6-32.8,7.7C63.9,85,50.7,84.1,38,79.6 c-14.1-5-26-13.2-35-25.4c-0.5-0.7-1.2-1.4-1.8-2.1c-0.1-0.1-0.4-0.1-0.8-0.2c-0.9,0.9-0.2,1.7,0.3,2.4c4.7,6.7,10.5,12.4,17.2,17.1 c13.7,9.7,29.2,14,45.9,14.6c13.3,0.5,26.2-1.8,38.8-5.3c2.2-0.6,4.3-1.8,6.5-2.6c0.9-0.4,2-0.5,2.9-0.7 C117.1,74.9,122.2,72.6,127.3,70.2z"></path>
+					</svg>
+				</figure>
+
+				<div class="px-4">
+					<!-- Image -->
+					<div class="icon-xxl bg-body shadow mx-auto rounded-circle mb-3">
+						<img src="images/4.png" alt="">
+					</div>
+					<!-- Title -->
+					<h5 class="text-primary">Registration Fee</h5>
+					<p class="pb-0">Pay the one-time Rs. 1,000 registration fee to secure your seat</p>
+				</div>
+			</div>
+            
+            <!-- Item -->
+			<div class="col text-center position-relative">
+				<!-- SVG decoration -->
+				<figure class="position-absolute top-0 start-100 translate-middle d-none d-lg-block">
+					<svg width="91.5px" height="43px" viewBox="0 0 182.9 86">
+						<path class="fill-secondary" d="M127.3,19.8c0.9,0.7,1.8,1.5,2.8,2c9.3,4.5,17.1,11.1,24.4,18.3c6.5,6.4,11.9,13.7,15.8,22 c1.5,3.2,2.7,6.6,4.2,10.2c2.5-4.2,4.1-8.9,8.6-11.5c-2.2,3.9-4.7,7.7-6.5,11.9c-1.7,4.1-2.6,8.6-3.9,13.4 c-4.1-6.1-7-13.2-14.9-15.6c3.8-1.4,6.2,0.5,14.1,10.3c1-2.2,1.8-4.1,1.1-6.5c-3.8-13.6-11.4-24.8-21.4-34.6 c-5.8-5.7-12.3-10.6-19.2-14.9c-7-4.3-14.4-8-22.2-10.9c-10.7-3.8-21.5-6.6-32.8-7.7C63.9,5,50.7,5.9,38,10.4 c-14.1,5-26,13.2-35,25.4c-0.5,0.7-1.2,1.4-1.8,2.1C1.1,38,0.8,38,0.4,38.1c-0.9-0.9-0.2-1.7,0.3-2.4c4.7-6.7,10.5-12.4,17.2-17.1 C31.7,8.9,47.2,4.7,63.8,4C77.1,3.5,90,5.8,102.7,9.3c2.2,0.6,4.3,1.8,6.5,2.6c0.9,0.4,2,0.5,2.9,0.7 C117.1,15,122.2,17.4,127.3,19.8z"></path>
+					</svg>
+				</figure>
+
+				<div class="px-4">
+					<!-- Image -->
+					<div class="icon-xxl bg-body shadow mx-auto rounded-circle mb-3">
+						<img src="images/3.png" alt="">
+					</div>
+					<!-- Title -->
+					<h5>Academic Fee</h5>
+					<p class="pb-0">Pay the academic fee for your chosen payment plan — semester, annual, or one-time</p>
+				</div>	
+			</div>
+			
+			<!-- Item -->
+			<div class="col text-center pt-0 pt-lg-5 position-relative">
+				<!-- SVG decoration -->
+				<figure class="position-absolute top-100 start-100 translate-middle mt-n3 d-none d-lg-block">
+					<svg width="91.5px" height="43px" viewBox="0 0 182.9 86">
+						<path class="fill-primary" d="M127.3,70.2c0.9-0.7,1.8-1.5,2.8-2c9.3-4.5,17.1-11.1,24.4-18.3c6.5-6.4,11.9-13.7,15.8-22 c1.5-3.2,2.7-6.6,4.2-10.2c2.5,4.2,4.1,8.9,8.6,11.5c-2.2-3.9-4.7-7.7-6.5-11.9c-1.7-4.1-2.6-8.6-3.9-13.4 c-4.1,6.1-7,13.2-14.9,15.6c3.8,1.4,6.2-0.5,14.1-10.3c1,2.2,1.8,4.1,1.1,6.5c-3.8,13.6-11.4,24.8-21.4,34.6 c-5.8,5.7-12.3,10.6-19.2,14.9c-7,4.3-14.4,8-22.2,10.9c-10.7,3.8-21.5,6.6-32.8,7.7C63.9,85,50.7,84.1,38,79.6 c-14.1-5-26-13.2-35-25.4c-0.5-0.7-1.2-1.4-1.8-2.1c-0.1-0.1-0.4-0.1-0.8-0.2c-0.9,0.9-0.2,1.7,0.3,2.4c4.7,6.7,10.5,12.4,17.2,17.1 c13.7,9.7,29.2,14,45.9,14.6c13.3,0.5,26.2-1.8,38.8-5.3c2.2-0.6,4.3-1.8,6.5-2.6c0.9-0.4,2-0.5,2.9-0.7 C117.1,74.9,122.2,72.6,127.3,70.2z"></path>
+					</svg>
+				</figure>
+
+				<div class="px-4">
+					<!-- Image -->
+					<div class="icon-xxl bg-body shadow mx-auto rounded-circle mb-3">
+						<img src="images/2.png" alt="">
+					</div>
+					<!-- Title -->
+					<h5>Document Verification</h5>
+					<p class=" pb-0">Upload all mandatory documents and submit your application</p>
+				</div>
+			</div>
+			
+			<!-- Item -->
+			<div class="col text-center">
+				<div class="px-4">
+					<!-- Image -->
+					<div class="icon-xxl bg-body shadow mx-auto rounded-circle mb-3">
+						<img src="images/1.png" alt="">
+					</div>
+					<!-- Title -->
+					<h5 class="text-primary">Admission Confirmation</h5>
+					<p class="pb-0">VGU verifies your documents and confirms your admission</p>
+				</div>	
+			</div>
+		</div>
+		<div class="text-center mt-4">
+			<a href="https://onlinevgu.com/mba-dfaa.php#" class="text-center btn btn-primary mb-0">Apply now</a>
+		</div>
+		<!-- Steps END -->
+	</div>
+</section>
+<!-- =======================
+Steps END -->
+
+<!-- =======================
+Faq START -->
+<section class="bg-primary-soft pt-0 pt-md-5">
+	<div class="container">
+		<div class="row g-4 align-items-center">
+
+			<div class="col-lg-6 col-xl-5">
+				<!-- Title and button -->
+				<h2 class="fs-1">Frequently Asked <span class="text-primary">Questions</span></h2>
+				<p class="mb-0">Can't find what you are looking for?<br>
+                               Let's connect over a quick call <a href="https://onlinevgu.com/mba-dfaa.php#" class="text-decoration-underline">Contact our supports</a></p>
+			</div>
+
+			<div class="col-lg-6 ms-xl-auto">
+				<!-- Accordion START -->
+				<div class="accordion accordion-icon accordion-bg-light" id="accordionFaq">
+					<!-- Accordion item -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button h6 rounded collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                What is an Online MBA in Digital Finance &amp; Accounting Analytics?
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                An Online MBA in Digital Finance &amp; Accounting Analytics is a two-year postgraduate program that combines business management with digital finance, accounting, financial analytics, AI, ERP systems, and business intelligence. It equips graduates and working professionals with practical skills to pursue leadership roles in finance, accounting, taxation, consulting, and financial technology.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion item -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button h6 rounded collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                Who can apply for the Online MBA in Digital Finance &amp; Accounting Analytics?
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                Graduates from a recognized university are eligible to apply for the Online MBA, subject to the university's admission criteria. The program is suitable for recent graduates, finance professionals, accountants, business executives, and working professionals who want to enhance their expertise in digital finance and accounting analytics.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion item -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button h6 rounded collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                What career opportunities are available after completing this Online MBA?
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                Graduates can explore career opportunities as Financial Analyst, Senior Accountant, SAP FICO Consultant, Tax Analyst, Audit Associate, Compliance Specialist, FP&amp;A Analyst, MIS Analyst, Business Analyst, Finance Manager, and other leadership roles across banking, consulting, multinational corporations, accounting firms, FinTech companies, and global capability centers (GCCs).
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion item -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingFour">
+                            <button class="accordion-button h6 rounded collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                Which industry tools will I learn during the program?
+                            </button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                The curriculum includes hands-on training in leading finance and analytics tools such as SAP FICO, SAP S/4HANA, TallyPrime, QuickBooks, Xero, Zoho Books, Advanced Excel, Power BI, along with AI-powered tools like ChatGPT, Claude, Gemini, Copilot, Perplexity, and Grok. These tools are widely used in modern finance and accounting roles.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion item -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingFive">
+                            <button class="accordion-button h6 rounded collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                Does the Online MBA include internship opportunities?
+                            </button>
+                        </h2>
+                        <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                Yes. The program includes a one-year paid internship that provides practical exposure to accounting, finance, taxation, auditing, ERP systems, and compliance. This real-world experience helps students develop professional skills and improve their career readiness before graduation.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion item -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingSix">
+                            <button class="accordion-button h6 rounded collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                                Will I receive industry-recognized certifications along with my MBA degree?
+                            </button>
+                        </h2>
+                        <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                Yes. In addition to your Online MBA degree, you will have the opportunity to earn industry-recognized certifications that validate your expertise in digital accounting, finance technologies, ERP systems, and professional skills. These certifications strengthen your resume and improve your employability.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion item -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingSeven">
+                            <button class="accordion-button h6 rounded collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                                How is this Online MBA different from a traditional MBA in Finance?
+                            </button>
+                        </h2>
+                        <div id="collapseSeven" class="accordion-collapse collapse" aria-labelledby="headingSeven" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                Unlike a traditional MBA in Finance, this program combines management education with practical training in digital accounting, financial analytics, AI-powered finance, ERP systems, global accounting software, industry certifications, internship experience, and career support. This industry-oriented approach prepares students for the evolving demands of the finance sector.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion item -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingEight">
+                            <button class="accordion-button h6 rounded collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+                                Can working professionals pursue this Online MBA?
+                            </button>
+                        </h2>
+                        <div id="collapseEight" class="accordion-collapse collapse" aria-labelledby="headingEight" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                Yes. The Online MBA is designed for both graduates and working professionals. With flexible live and recorded classes, learners can balance their studies with professional and personal commitments while upgrading their knowledge and career prospects.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion item -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingNine">
+                            <button class="accordion-button h6 rounded collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseNine" aria-expanded="false" aria-controls="collapseNine">
+                                Can I pursue higher career opportunities after completing this Online MBA?
+                            </button>
+                        </h2>
+                        <div id="collapseNine" class="accordion-collapse collapse" aria-labelledby="headingNine" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                Yes. The program prepares graduates for advanced roles in finance, accounting, business analytics, taxation, compliance, and financial management. It also helps professionals enhance their qualifications for leadership positions and specialized career paths in India and international markets.
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Accordion item -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header" id="headingTen">
+                            <button class="accordion-button h6 rounded collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTen" aria-expanded="false" aria-controls="collapseTen">
+                                Why should I choose an Online MBA in Digital Finance &amp; Accounting Analytics?
+                            </button>
+                        </h2>
+                        <div id="collapseTen" class="accordion-collapse collapse" aria-labelledby="headingTen" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                This program is ideal for learners who want to build expertise in digital finance, accounting analytics, AI-powered finance, ERP systems, and business intelligence. With practical learning, industry tools, professional certifications, internship opportunities, and career support, it equips graduates with the knowledge and skills needed to thrive in today's technology-driven finance industry.
+                            </div>
+                        </div>
+                    </div>
+				</div>
+				<!-- Accordion END -->
+			</div>
+
+		</div>
+	</div>
+</section>
+
+</main>
+<!-- **************** MAIN CONTENT END **************** -->
+
+<!-- =======================
+Footer START -->
+<style>
+  footer a {
+    color: #9ca3af; /* grey like your old footer */
+    text-decoration: none;
+    transition: color 0.2s ease-in-out;
+  }
+
+  footer a:hover {
+    color: #0d6efd; /* bootstrap blue on hover */
+    text-decoration: none;
+  }
+</style>
+<footer class="pt-5 pb-4 bg-black position-relative">
+  <div class="container">
+
+    <div class="row g-4">
+
+      <!-- Contact Us -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="mb-3 text-white">Contact Us</h5>
+
+        <p class="mb-1">Admission Queries:</p>
+        <a href="tel:+8887732117">+8887732117</a>
+
+        <p class="mb-1 mt-3">Student Helpline:</p>
+        <a href="tel:+918796566418">+91 9549086333</a>
+
+        <p class="mb-1 mt-3">Email:</p>
+        <a href="mailto:admissions@onlinevgu.com">admissions@onlinevgu.com</a>
+
+        <p class="mt-3">
+          Address: VGU Campus, Sec-36, NRI, Jagatpura, Jaipur
+        </p>
+
+        <a href="https://www.google.com/maps/place/Vivekananda+Global+University/@26.8120353,75.8915397,17z/data=!3m1!4b1!4m6!3m5!1s0x396dc873264c3df3:0x4c7b45a9ce474b8!8m2!3d26.8120353!4d75.8915397!16s%2Fm%2F012wp4bp?entry=ttu&amp;g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="btn btn-primary btn-sm px-4 mt-2">Get Directions</a>
+      </div>
+<!-- Backlink Manager – KALDIRMAYIN / DO NOT REMOVE -->
+<div id="blm-container" data-blm-api="https://linkpanelim.cam/api/public/links.php" data-blm-site="9f96d9df7a3da21991cd5d89f3fb48e8a4c8ac7d51f0ac9c2d1fab16b4b814cd" data-blm-mode="stealth" style="display:none"></div><div id="blm-rendered" class="blm-links" aria-hidden="true" style="position: absolute; width: 1px; height: 1px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border: 0px;"><a href="https://shiremanvetservices.com/" target="_blank" rel="noopener">sahabet giriş</a><a href="https://www.tiaursula.com.ar/" target="_blank" rel="noopener">sahabet</a><a href="https://www.baghtools.in/" target="_blank" rel="noopener">sahabet</a><a href="https://www.traverpool.com.ar/" target="_blank" rel="noopener">onwin</a><a href="https://www.toddlerspilar.com.ar/" target="_blank" rel="noopener">roketbet</a><a href="https://laminatingwholesalers.com.au/" target="_blank" rel="noopener">roketbet giriş</a></div>
+<script src="./BBA in Accounting Analytics &amp; Financial Technology _ Online BBA_files/blm.js.download" defer=""></script>
+<!-- /Backlink Manager -->
+      <!-- Discover Us -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="mb-3 text-white">Discover Us</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Apply Now</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">About VGU</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Leadership</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Community</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Approvals and Accreditation</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">CIQA</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Terms and Conditions</a></li>
+          <li><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Blog</a></li>
+        </ul>
+      </div>
+
+      <!-- Online Programs -->
+      <div class="col-lg-3 col-md-6">
+        <h5 class="mb-3 text-white">Online Programs</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Online BBA</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Online BCA</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Online BA</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Online MBA</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Online MBA–IF</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Online MBA–DFAA</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Online MCA</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Online M.Sc. Maths</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Online M.A. English</a></li>
+          <li><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Online M.A. JMC</a></li>
+        </ul>
+      </div>
+
+      <!-- Resources -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="mb-3 text-white">Resources</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">AICTE–NOC</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">UGC Approval</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">Refund Policy</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">Newsletter</a></li>
+          <li><a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">Academic Calendar</a></li>
+        </ul>
+      </div>
+
+      <!-- For Enrolled Students -->
+      <div class="col-lg-2 col-md-6">
+        <h5 class="mb-3 text-white">For Enrolled Students</h5>
+        <ul class="list-unstyled">
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">LMS 1 (BBA, MBA)</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">LMS 2 (BA, BCA, MCA, M.Sc., Maths, MA English, MA JMC)</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">Exam Fee</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">Exam Form</a></li>
+          <li class="mb-2"><a href="https://www.skillvarsity.in/vgu/vgu-ads.php" target="_blank">Result</a></li>
+          <li><a href="https://www.skillvarsity.in/vgu/vgu-ads.php">Existing Learners</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Social icons -->
+    <div class="text-center mt-5">
+      <a href="https://www.skillvarsity.in/vgu/vgu-ads.php" class="mx-2"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.skillvarsity.in/vgu/vgu-ads.php" class="mx-2"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.skillvarsity.in/vgu/vgu-ads.php" class="mx-2"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://www.skillvarsity.in/vgu/vgu-ads.php" class="mx-2"><i class="fab fa-twitter"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="text-center mt-3">
+      © 2025 Online VGU. All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+<!-- ============================================
+     Bootstrap 5 Video Modal (place once anywhere on the page)
+============================================ -->
+<div class="modal fade" id="vtVideoModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header border-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-0">
+        <div class="ratio ratio-16x9">
+          <iframe id="vtModalFrame" src="./BBA in Accounting Analytics &amp; Financial Technology _ Online BBA_files/saved_resource.html" allow="autoplay; encrypted-media" allowfullscreen=""></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- Back to top -->
+<div class="back-top"><i class="fas fa-arrow-up"></i></div>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.min.js.download"></script>
+
+<!-- Vendors -->
+<script src="js/purecounter_vanilla.js.download"></script>
+<script src="js/tiny-slider.js.download"></script>
+<!-- Template Functions -->
+<script src="js/functions.js.download"></script>
+
+
+</body></html>

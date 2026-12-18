@@ -1,0 +1,212 @@
+
+// ─── Programme data ───
+const programmes = [
+  { abbr:'BA',      name:'Bachelor of Arts',                      level:'UG', duration:'3 Years', fullFee:72000,  semFee:12000 },
+  { abbr:'BBA',     name:'Bachelor of Business Administration',   level:'UG', duration:'3 Years', fullFee:132000, semFee:22000 },
+  { abbr:'BCA',     name:'Bachelor of Computer Applications',     level:'UG', duration:'3 Years', fullFee:132000, semFee:22000 },
+  { abbr:'MA',      name:'Master of Arts (English)',              level:'PG', duration:'2 Years', fullFee:72000,  semFee:18000 },
+  { abbr:'MA',      name:'Master of Arts (JMC)',                  level:'PG', duration:'2 Years', fullFee:72000,  semFee:18000 },
+  { abbr:'MBA',     name:'Master of Business Administration',     level:'PG', duration:'2 Years', fullFee:150000, semFee:37500 },
+  { abbr:'MBA-IF',  name:'Master of Business Administration - IF',level:'PG', duration:'2 Years', fullFee:240000, semFee:60000 },
+  { abbr:'MCA',     name:'Master of Computer Applications',       level:'PG', duration:'2 Years', fullFee:150000, semFee:37500 },
+  { abbr:'MSc',     name:'Master of Science (Mathematics)',       level:'PG', duration:'2 Years', fullFee:72000,  semFee:18000 },
+];
+
+function inr(n) {
+  return n.toLocaleString('en-IN');
+}
+
+function renderCards(filter) {
+  const grid = document.getElementById('programs-grid');
+  const list = filter === 'All' ? programmes : programmes.filter(p => p.level === filter);
+
+  document.getElementById('count-all').textContent = programmes.length;
+  document.getElementById('count-ug').textContent  = programmes.filter(p => p.level==='UG').length;
+  document.getElementById('count-pg').textContent  = programmes.filter(p => p.level==='PG').length;
+
+  if (list.length === 0) {
+    grid.innerHTML = `<p style="grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--gray-500);font-size:1rem;">No programmes found for this filter.</p>`;
+    return;
+  }
+
+  grid.innerHTML = list.map((p, i) => `
+    <div class="prog-card" style="animation-delay:${i * 0.07}s">
+      <div class="prog-card-deco"></div>
+      <div class="prog-card-top">
+        <div class="prog-abbr">${p.abbr}</div>
+        <span class="prog-level-badge ${p.level === 'UG' ? 'ug' : 'pg'}">${p.level === 'UG' ? 'Undergraduate' : 'Postgraduate'}</span>
+      </div>
+      <p class="prog-name">${p.name}</p>
+      <div class="prog-fees">
+        <div class="fee-box full">
+          <p class="fee-label">Full Fees</p>
+          <p class="fee-val"><span class="rupee">₹</span>${inr(p.fullFee)}</p>
+        </div>
+        <div class="fee-box sem">
+          <p class="fee-label">Per Semester</p>
+          <p class="fee-val"><span class="rupee">₹</span>${inr(p.semFee)}</p>
+        </div>
+      </div>
+      <div class="prog-footer">
+        <div class="prog-meta">
+          <span>
+            <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            ${p.duration}
+          </span>
+        </div>
+        <a href="#hero" class="prog-apply">
+          Apply Now
+          <svg width="12" height="12" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"/></svg>
+        </a>
+      </div>
+    </div>
+  `).join('');
+}
+
+// ─── Filter buttons ───
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', function() {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    this.classList.add('active');
+    renderCards(this.dataset.filter);
+  });
+});
+renderCards('All');
+
+// ─── Mobile hamburger ───
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobile-menu');
+const iconOpen   = document.getElementById('icon-open');
+const iconClose  = document.getElementById('icon-close');
+
+hamburger.addEventListener('click', () => {
+  const open = mobileMenu.classList.toggle('open');
+  hamburger.setAttribute('aria-expanded', open);
+  iconOpen.classList.toggle('hidden', open);
+  iconClose.classList.toggle('hidden', !open);
+});
+mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  mobileMenu.classList.remove('open');
+  iconOpen.classList.remove('hidden');
+  iconClose.classList.add('hidden');
+  hamburger.setAttribute('aria-expanded', 'false');
+}));
+
+// ─── Scroll-trigger animations ───
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('animated'); observer.unobserve(e.target); } });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.scroll-fade').forEach((el, i) => {
+  // Stagger siblings within same parent
+  const siblings = Array.from(el.parentElement.querySelectorAll(':scope > .scroll-fade'));
+  const idx = siblings.indexOf(el);
+  if (idx > 0) el.style.transitionDelay = (idx * 0.08) + 's';
+  observer.observe(el);
+});
+
+// ─── Back to top ───
+const backTop = document.getElementById('back-top');
+window.addEventListener('scroll', () => {
+  backTop.classList.toggle('show', window.scrollY > 400);
+});
+backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+
+// ─── Smooth scroll (delegated — works for dynamically rendered cards too) ───
+document.addEventListener('click', function(e) {
+  const a = e.target.closest('a[href^="#"]');
+  if (!a) return;
+  const href = a.getAttribute('href');
+  if (!href || href === '#') return;
+  const t = document.querySelector(href);
+  if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+});
+
+// ─── Form submit ───
+document.getElementById('apply-form').addEventListener('submit', function(e) {
+  e.preventDefault();
+  this.style.display = 'none';
+  document.getElementById('form-success').style.display = 'block';
+});
+
+// ─── Floating apply widget ───
+(function() {
+  const toggle  = document.getElementById('apply-widget-toggle');
+  const panel   = document.getElementById('apply-widget-panel');
+  const overlay = document.getElementById('apply-widget-overlay');
+  const close   = document.getElementById('aw-close');
+  const form    = document.getElementById('aw-form');
+  const success = document.getElementById('aw-success');
+
+  function openPanel() {
+    panel.classList.add('open');
+    overlay.classList.add('open');
+    toggle.style.display = 'none';
+    document.body.style.overflow = 'hidden';
+    panel.querySelector('.aw-input, .aw-submit')?.focus();
+  }
+
+  function closePanel() {
+    panel.classList.remove('open');
+    overlay.classList.remove('open');
+    toggle.style.display = '';
+    document.body.style.overflow = '';
+  }
+
+  toggle.addEventListener('click', openPanel);
+  close.addEventListener('click', closePanel);
+  overlay.addEventListener('click', closePanel);
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && panel.classList.contains('open')) closePanel();
+  });
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    document.getElementById('aw-form-wrap').style.display = 'none';
+    success.style.display = 'flex';
+  });
+})();
+
+// ─── Testimonials slider ───
+(function() {
+  const track   = document.getElementById('ts-track');
+  const dotsWrap = document.getElementById('ts-dots');
+  const prevBtn  = document.getElementById('ts-prev');
+  const nextBtn  = document.getElementById('ts-next');
+  if (!track) return;
+
+  const slides = track.querySelectorAll('.ts-slide');
+  const total  = slides.length;
+  let current  = 0, timer;
+
+  function buildDots() {
+    dotsWrap.innerHTML = '';
+    for (let i = 0; i < total; i++) {
+      const btn = document.createElement('button');
+      btn.className = 'ts-dot' + (i === 0 ? ' active' : '');
+      btn.setAttribute('aria-label', 'Testimonial ' + (i + 1));
+      btn.addEventListener('click', () => { clearInterval(timer); goTo(i); startTimer(); });
+      dotsWrap.appendChild(btn);
+    }
+  }
+
+  function goTo(n) {
+    current = (n + total) % total;
+    track.style.transform = `translateX(-${current * 100}%)`;
+    dotsWrap.querySelectorAll('.ts-dot').forEach((d, i) => d.classList.toggle('active', i === current));
+  }
+
+  function startTimer() { timer = setInterval(() => goTo(current + 1), 7000); }
+
+  prevBtn.addEventListener('click', () => { clearInterval(timer); goTo(current - 1); startTimer(); });
+  nextBtn.addEventListener('click', () => { clearInterval(timer); goTo(current + 1); startTimer(); });
+
+  const vp = track.closest('.ts-viewport');
+  vp.addEventListener('mouseenter', () => clearInterval(timer));
+  vp.addEventListener('mouseleave', startTimer);
+
+  buildDots();
+  startTimer();
+})();

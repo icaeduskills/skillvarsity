@@ -1,0 +1,7302 @@
+[
+    {
+        "id": "754",
+        "name": "Jammu",
+        "slug": "jammu",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:25"
+    },
+    {
+        "id": "876",
+        "name": "Pathankot",
+        "slug": "pathankot",
+        "state_id": "28",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:25"
+    },
+    {
+        "id": "887",
+        "name": "Jalandhar",
+        "slug": "jalandhar",
+        "state_id": "28",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:25"
+    },
+    {
+        "id": "920",
+        "name": "Bhatinda",
+        "slug": "bathinda",
+        "state_id": "28",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "952",
+        "name": "Chandigarh",
+        "slug": "chandigarh",
+        "state_id": "28",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "979",
+        "name": "Dehradun",
+        "slug": "dehradun",
+        "state_id": "34",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "980",
+        "name": "Rishikesh",
+        "slug": "rishikesh",
+        "state_id": "34",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "1021",
+        "name": "Kashipur",
+        "slug": "kashipur",
+        "state_id": "34",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "1092",
+        "name": "Gurgaon",
+        "slug": "gurgaon",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "1100",
+        "name": "Faridabad",
+        "slug": "faridabad",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "1107",
+        "name": "Delhi",
+        "slug": "delhi",
+        "state_id": "10",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "1167",
+        "name": "Udaipur",
+        "slug": "udaipur",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "1174",
+        "name": "Alwar",
+        "slug": "alwar",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "1496",
+        "name": "Lucknow",
+        "slug": "lucknow",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:27"
+    },
+    {
+        "id": "1551",
+        "name": "Mau",
+        "slug": "mau",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:27"
+    },
+    {
+        "id": "1565",
+        "name": "Allahabad",
+        "slug": "allahabad",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2022-12-20 02:31:51"
+    },
+    {
+        "id": "1625",
+        "name": "Gorakhpur",
+        "slug": "gorakhpur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:27"
+    },
+    {
+        "id": "1653",
+        "name": "Ballia",
+        "slug": "ballia",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:27"
+    },
+    {
+        "id": "1953",
+        "name": "Hajipur",
+        "slug": "hajipur",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:28"
+    },
+    {
+        "id": "2033",
+        "name": "Bhagalpur\r\n",
+        "slug": "bhagalpur",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:28"
+    },
+    {
+        "id": "2075",
+        "name": "Patna",
+        "slug": "patna",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:28"
+    },
+    {
+        "id": "2753",
+        "name": "Jorhat",
+        "slug": "jorhat",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:29"
+    },
+    {
+        "id": "2805",
+        "name": "Guwahati",
+        "slug": "guwahati",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:29"
+    },
+    {
+        "id": "2829",
+        "name": "Siliguri",
+        "slug": "siliguri",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:29"
+    },
+    {
+        "id": "2848",
+        "name": "Asansol",
+        "slug": "asansol",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:29"
+    },
+    {
+        "id": "2858",
+        "name": "Cooch Behar",
+        "slug": "cooch-behar",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:29"
+    },
+    {
+        "id": "2964",
+        "name": "Burdwan",
+        "slug": "burdwan",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:29"
+    },
+    {
+        "id": "3128",
+        "name": "Midnapore",
+        "slug": "midnapore",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:30"
+    },
+    {
+        "id": "3259",
+        "name": "Dhanbad",
+        "slug": "dhanbad",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:30"
+    },
+    {
+        "id": "3328",
+        "name": "Hazaribagh",
+        "slug": "hazaribagh",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:30"
+    },
+    {
+        "id": "3385",
+        "name": "Jamshedpur",
+        "slug": "jamshedpur",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:30"
+    },
+    {
+        "id": "3637",
+        "name": "Cuttack",
+        "slug": "cuttack",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:31"
+    },
+    {
+        "id": "3730",
+        "name": "Bhubaneshwar",
+        "slug": "bhubaneswar",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:31"
+    },
+    {
+        "id": "4450",
+        "name": "Gandhinagar",
+        "slug": "gandhinagar",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:32"
+    },
+    {
+        "id": "4456",
+        "name": "Ahmedabad",
+        "slug": "ahmedabad",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:32"
+    },
+    {
+        "id": "4554",
+        "name": "Khanpur",
+        "slug": "khanpur",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:33"
+    },
+    {
+        "id": "4869",
+        "name": "Ahmednagar",
+        "slug": "ahmednagar",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:33"
+    },
+    {
+        "id": "6116",
+        "name": "Palakkad",
+        "slug": "palakkad",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:36"
+    },
+    {
+        "id": "6222",
+        "name": "Purulia",
+        "slug": "purulia",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:36"
+    },
+    {
+        "id": "6335",
+        "name": "Cochin",
+        "slug": "cochin",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:36"
+    },
+    {
+        "id": "6426",
+        "name": "Gandhipuram",
+        "slug": "gandhipuram",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:36"
+    },
+    {
+        "id": "6600",
+        "name": "Kolkata",
+        "slug": "kolkata",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2022-12-20 02:31:51"
+    },
+    {
+        "id": "6601",
+        "name": "Ranchi",
+        "slug": "ranchi",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:37"
+    },
+    {
+        "id": "6607",
+        "name": "Howrah",
+        "slug": "howrah",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:37"
+    },
+    {
+        "id": "6608",
+        "name": "Mumbai",
+        "slug": "mumbai",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:37"
+    },
+    {
+        "id": "6610",
+        "name": "Noida",
+        "slug": "noida",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:37"
+    },
+    {
+        "id": "6611",
+        "name": "Hyderabad",
+        "slug": "hyderabad",
+        "state_id": "36",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:37"
+    },
+    {
+        "id": "6613",
+        "name": "Bengaluru",
+        "slug": "bengaluru",
+        "state_id": "17",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2022-12-20 02:31:51"
+    },
+    {
+        "id": "6614",
+        "name": "Kolhapur",
+        "slug": "kolhapur",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:37"
+    },
+    {
+        "id": "6615",
+        "name": "Malappuram",
+        "slug": "malappuram",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:36"
+    },
+    {
+        "id": "6616",
+        "name": "City",
+        "slug": "city",
+        "state_id": "0",
+        "description": "description",
+        "status": "status",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6618",
+        "name": "Faridkot",
+        "slug": "faridkot",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6619",
+        "name": "Fatehgarh Sahib",
+        "slug": "fatehgarh-sahib",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6620",
+        "name": "Firozpur",
+        "slug": "firozpur",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6621",
+        "name": "Garhshankar",
+        "slug": "garhshankar",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6622",
+        "name": "Gurdaspur",
+        "slug": "gurdaspur",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6623",
+        "name": "Hakuwala",
+        "slug": "hakuwala",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6624",
+        "name": "Haryana",
+        "slug": "haryana",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6625",
+        "name": "Hoshiarpur",
+        "slug": "hoshiarpur",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6626",
+        "name": "Kapurthala",
+        "slug": "kapurthala",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6627",
+        "name": "Khanna",
+        "slug": "khanna",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6628",
+        "name": "Kotkapura",
+        "slug": "kotkapura",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6630",
+        "name": "Mansa",
+        "slug": "mansa",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6632",
+        "name": "Mohali",
+        "slug": "mohali",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6633",
+        "name": "Muktsar",
+        "slug": "muktsar",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6634",
+        "name": "Nawan Shehar",
+        "slug": "nawan-shehar",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6636",
+        "name": "Rupnagar",
+        "slug": "rupnagar",
+        "state_id": "6",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6638",
+        "name": "Andaman Islands",
+        "slug": "andaman-islands",
+        "state_id": "1",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6639",
+        "name": "Nicobar Islands",
+        "slug": "nicobar-islands",
+        "state_id": "1",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6640",
+        "name": "Anantapur",
+        "slug": "anantapur",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6641",
+        "name": "Chittoor",
+        "slug": "chittoor",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6642",
+        "name": "Cuddapah",
+        "slug": "cuddapah",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6643",
+        "name": "East Godavari",
+        "slug": "east-godavari",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6644",
+        "name": "Eluru",
+        "slug": "eluru",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6645",
+        "name": "Gajuwaka",
+        "slug": "gajuwaka",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6646",
+        "name": "Guntur",
+        "slug": "guntur",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6647",
+        "name": "Kadapa",
+        "slug": "kadapa",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6648",
+        "name": "Kakinada",
+        "slug": "kakinada",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6649",
+        "name": "Khammam",
+        "slug": "khammam",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6650",
+        "name": "Krishna",
+        "slug": "krishna",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6651",
+        "name": "Kurnool",
+        "slug": "kurnool",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6652",
+        "name": "Mahbubnagar",
+        "slug": "mahbubnagar",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6653",
+        "name": "Medak",
+        "slug": "medak",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6654",
+        "name": "Mehdipatnam",
+        "slug": "mehdipatnam",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6655",
+        "name": "Nalgonda",
+        "slug": "nalgonda",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6656",
+        "name": "Nellore",
+        "slug": "nellore",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6657",
+        "name": "Nizamabad",
+        "slug": "nizamabad",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6658",
+        "name": "Prakasam",
+        "slug": "prakasam",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6659",
+        "name": "Rajahmundry",
+        "slug": "rajahmundry",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6661",
+        "name": "Secunderabad",
+        "slug": "secunderabad",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6662",
+        "name": "Srikakulam",
+        "slug": "srikakulam",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6663",
+        "name": "Tirupathi",
+        "slug": "tirupathi",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6664",
+        "name": "Vijayawada",
+        "slug": "vijayawada",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6665",
+        "name": "Vishakhapatnam",
+        "slug": "vishakhapatnam",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6666",
+        "name": "Vizag",
+        "slug": "vizag",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6667",
+        "name": "Vizianagaram",
+        "slug": "vizianagaram",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6668",
+        "name": "Warangal",
+        "slug": "warangal",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6669",
+        "name": "West Godavari",
+        "slug": "west-godavari",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6670",
+        "name": "Changlang",
+        "slug": "changlang",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6671",
+        "name": "Dibang Valley",
+        "slug": "dibang-valley",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6672",
+        "name": "East Kameng",
+        "slug": "east-kameng",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6673",
+        "name": "East Siang",
+        "slug": "east-siang",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6674",
+        "name": "Lohit",
+        "slug": "lohit",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6675",
+        "name": "Lower Subansiri",
+        "slug": "lower-subansiri",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6676",
+        "name": "Papum Pare",
+        "slug": "papum-pare",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6677",
+        "name": "Tawang",
+        "slug": "tawang",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6678",
+        "name": "Tirap",
+        "slug": "tirap",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6679",
+        "name": "Upper Siang",
+        "slug": "upper-siang",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6680",
+        "name": "Upper Subansiri",
+        "slug": "upper-subansiri",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6681",
+        "name": "West Siang",
+        "slug": "west-siang",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6682",
+        "name": "West Kameng",
+        "slug": "west-kameng",
+        "state_id": "3",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6683",
+        "name": "Barpeta",
+        "slug": "barpeta",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6684",
+        "name": "Bhangagarh",
+        "slug": "bhangagarh",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6685",
+        "name": "Bishwanath",
+        "slug": "bishwanath",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6686",
+        "name": "Bongaigaon",
+        "slug": "bongaigaon",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6687",
+        "name": "Cachar",
+        "slug": "cachar",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6688",
+        "name": "Charaideo",
+        "slug": "charaideo",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6689",
+        "name": "Darrang",
+        "slug": "darrang",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6690",
+        "name": "Dhemaji",
+        "slug": "dhemaji",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6691",
+        "name": "Dhubri",
+        "slug": "dhubri",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6692",
+        "name": "Dibrugarh",
+        "slug": "dibrugarh",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6693",
+        "name": "Goalpara",
+        "slug": "goalpara",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6694",
+        "name": "Golaghat",
+        "slug": "golaghat",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6695",
+        "name": "Hailakandi",
+        "slug": "hailakandi",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6696",
+        "name": "Hojai",
+        "slug": "hojai",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6697",
+        "name": "Kamrup",
+        "slug": "kamrup",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6698",
+        "name": "Karbi Anglong",
+        "slug": "karbi-anglong",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6699",
+        "name": "Karimganj",
+        "slug": "karimganj",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6700",
+        "name": "Kokrajhar",
+        "slug": "kokrajhar",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6701",
+        "name": "Lakhimpur",
+        "slug": "lakhimpur",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6702",
+        "name": "Majuli",
+        "slug": "majuli",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6703",
+        "name": "Marigaon",
+        "slug": "marigaon",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6704",
+        "name": "Nagaon",
+        "slug": "nagaon",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6705",
+        "name": "Nalbari",
+        "slug": "nalbari",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6706",
+        "name": "North Cachar Hills",
+        "slug": "north-cachar-hills",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6707",
+        "name": "Sibsagar",
+        "slug": "sibsagar",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6708",
+        "name": "Silchar",
+        "slug": "silchar",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6709",
+        "name": "Sonitpur",
+        "slug": "sonitpur",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6710",
+        "name": "Tezpur",
+        "slug": "tezpur",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6711",
+        "name": "Tinsukia",
+        "slug": "tinsukia",
+        "state_id": "4",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6712",
+        "name": "Ara",
+        "slug": "ara",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6713",
+        "name": "Araria",
+        "slug": "araria",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6714",
+        "name": "Aurangabad Bihar",
+        "slug": "aurangabad-bihar",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6715",
+        "name": "Banka",
+        "slug": "banka",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6716",
+        "name": "Begusarai",
+        "slug": "begusarai",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6717",
+        "name": "Bettiah",
+        "slug": "bettiah",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6719",
+        "name": "Bhojpur",
+        "slug": "bhojpur",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6720",
+        "name": "Buxar",
+        "slug": "buxar",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6721",
+        "name": "Danapur",
+        "slug": "danapur",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6722",
+        "name": "Darbhanga",
+        "slug": "darbhanga",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6723",
+        "name": "Gaya",
+        "slug": "gaya",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6724",
+        "name": "Gopalganj",
+        "slug": "gopalganj",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6725",
+        "name": "Jamui",
+        "slug": "jamui",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6726",
+        "name": "Jehanabad",
+        "slug": "jehanabad",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6727",
+        "name": "Kaimur",
+        "slug": "kaimur",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6728",
+        "name": "Kankarbagh",
+        "slug": "kankarbagh",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6729",
+        "name": "Katihar",
+        "slug": "katihar",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6730",
+        "name": "Khagaria",
+        "slug": "khagaria",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6731",
+        "name": "Kishanganj",
+        "slug": "kishanganj",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6732",
+        "name": "Lakhisarai",
+        "slug": "lakhisarai",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6733",
+        "name": "Madhepura",
+        "slug": "madhepura",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6734",
+        "name": "Madhubani",
+        "slug": "madhubani",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6735",
+        "name": "Munger",
+        "slug": "munger",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6736",
+        "name": "Muzaffarpur",
+        "slug": "muzaffarpur",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6737",
+        "name": "Nalanda",
+        "slug": "nalanda",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6738",
+        "name": "Nawada",
+        "slug": "nawada",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6739",
+        "name": "Pashchim Champaran",
+        "slug": "pashchim-champaran",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6740",
+        "name": "Patna",
+        "slug": "patna",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6741",
+        "name": "Purba Champaran",
+        "slug": "purba-champaran",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6742",
+        "name": "Purnia",
+        "slug": "purnia",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6743",
+        "name": "Rohtas",
+        "slug": "rohtas",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6744",
+        "name": "Saharsa",
+        "slug": "saharsa",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6745",
+        "name": "Samastipur",
+        "slug": "samastipur",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6746",
+        "name": "Saran",
+        "slug": "saran",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6747",
+        "name": "Sheikhpura",
+        "slug": "sheikhpura",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6748",
+        "name": "Sheohar",
+        "slug": "sheohar",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6749",
+        "name": "Sitamarhi",
+        "slug": "sitamarhi",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6750",
+        "name": "Siwan",
+        "slug": "siwan",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6751",
+        "name": "Supaul",
+        "slug": "supaul",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6752",
+        "name": "Vaishali",
+        "slug": "vaishali",
+        "state_id": "5",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6753",
+        "name": "Bastar",
+        "slug": "bastar",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6754",
+        "name": "Bhatapara",
+        "slug": "bhatapara",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6755",
+        "name": "Bhillai",
+        "slug": "bhillai",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6756",
+        "name": "Bilaspur",
+        "slug": "bilaspur",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6757",
+        "name": "Birgaon",
+        "slug": "birgaon",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6758",
+        "name": "Dantewada",
+        "slug": "dantewada",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6759",
+        "name": "Dhamtari",
+        "slug": "dhamtari",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6760",
+        "name": "Durg",
+        "slug": "durg",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6761",
+        "name": "Jagadalpur",
+        "slug": "jagadalpur",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6762",
+        "name": "Janjgir-Champa",
+        "slug": "janjgir-champa",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6763",
+        "name": "Jashpur",
+        "slug": "jashpur",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6764",
+        "name": "Kanker",
+        "slug": "kanker",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6765",
+        "name": "Kawardha",
+        "slug": "kawardha",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6766",
+        "name": "Kondagaon",
+        "slug": "kondagaon",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6767",
+        "name": "Korba",
+        "slug": "korba",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6768",
+        "name": "Koriya",
+        "slug": "koriya",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6769",
+        "name": "Mahasamund",
+        "slug": "mahasamund",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6770",
+        "name": "Mungeli",
+        "slug": "mungeli",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6771",
+        "name": "Naranpur",
+        "slug": "naranpur",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6772",
+        "name": "Narayanpur",
+        "slug": "narayanpur",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6773",
+        "name": "Raipur",
+        "slug": "raipur",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6774",
+        "name": "Raigarh",
+        "slug": "raigarh",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6775",
+        "name": "Rajnandgaon",
+        "slug": "rajnandgaon",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6776",
+        "name": "SURAJPUR",
+        "slug": "surajpur",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6777",
+        "name": "Surguja",
+        "slug": "surguja",
+        "state_id": "7",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6778",
+        "name": "Dadra and Nagar Haveli",
+        "slug": "dadra-nagar-haveli",
+        "state_id": "8",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6779",
+        "name": "Silvassa",
+        "slug": "silvassa",
+        "state_id": "8",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6780",
+        "name": "Daman",
+        "slug": "daman",
+        "state_id": "9",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6781",
+        "name": "Diu",
+        "slug": "diu",
+        "state_id": "9",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6782",
+        "name": "North Goa",
+        "slug": "north-goa",
+        "state_id": "11",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6783",
+        "name": "Sankli",
+        "slug": "sankli",
+        "state_id": "11",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6784",
+        "name": "South Goa",
+        "slug": "south-goa",
+        "state_id": "11",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6785",
+        "name": "Amreli",
+        "slug": "amreli",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6786",
+        "name": "Anand",
+        "slug": "anand",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6787",
+        "name": "Banas Kantha",
+        "slug": "banas-kantha",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6788",
+        "name": "Bharuch",
+        "slug": "bharuch",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6789",
+        "name": "Bhavnagar",
+        "slug": "bhavnagar",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6790",
+        "name": "Bhuj",
+        "slug": "bhuj",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6791",
+        "name": "Dahod",
+        "slug": "dahod",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6792",
+        "name": "Deodar",
+        "slug": "deodar",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6793",
+        "name": "Gandhidham",
+        "slug": "gandhidham",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6794",
+        "name": "Godhra",
+        "slug": "godhra",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6795",
+        "name": "Himmat Nagar",
+        "slug": "himmat-nagar",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6796",
+        "name": "Jamnagar",
+        "slug": "jamnagar",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6797",
+        "name": "Junagadh",
+        "slug": "junagadh",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6798",
+        "name": "Kachchh",
+        "slug": "kachchh",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6799",
+        "name": "Kheda",
+        "slug": "kheda",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6800",
+        "name": "Mahesana",
+        "slug": "mahesana",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6801",
+        "name": "Morbi",
+        "slug": "morbi",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6802",
+        "name": "Nadiad",
+        "slug": "nadiad",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6803",
+        "name": "Narmada",
+        "slug": "narmada",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6804",
+        "name": "Navsari",
+        "slug": "navsari",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6805",
+        "name": "Panch Mahals",
+        "slug": "panch-mahals",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6806",
+        "name": "Patan",
+        "slug": "patan",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6807",
+        "name": "Porbandar",
+        "slug": "porbandar",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6808",
+        "name": "Rajkot",
+        "slug": "rajkot",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6809",
+        "name": "Sabar Kantha",
+        "slug": "sabar-kantha",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6810",
+        "name": "Surat",
+        "slug": "surat",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6811",
+        "name": "Surendranagar",
+        "slug": "surendranagar",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6812",
+        "name": "The Dangs",
+        "slug": "the-dangs",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6813",
+        "name": "Vadodara",
+        "slug": "vadodara",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6814",
+        "name": "Valsad",
+        "slug": "valsad",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6815",
+        "name": "Vapi",
+        "slug": "vapi",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6816",
+        "name": "Viramgam",
+        "slug": "viramgam",
+        "state_id": "12",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6817",
+        "name": "Ambala",
+        "slug": "ambala",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6818",
+        "name": "Bahadurgarh",
+        "slug": "bahadurgarh",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6819",
+        "name": "Bhiwani",
+        "slug": "bhiwani",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6820",
+        "name": "Fatehabad",
+        "slug": "fatehabad",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6821",
+        "name": "Hissar",
+        "slug": "hissar",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6822",
+        "name": "Jhajjar",
+        "slug": "jhajjar",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6823",
+        "name": "Jind",
+        "slug": "jind",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6824",
+        "name": "Kaithal",
+        "slug": "kaithal",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6825",
+        "name": "Karnal",
+        "slug": "karnal",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6826",
+        "name": "Kurukshetra",
+        "slug": "kurukshetra",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6827",
+        "name": "Mahendragarh",
+        "slug": "mahendragarh",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6828",
+        "name": "Narnaul",
+        "slug": "narnaul",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6829",
+        "name": "Panchkula",
+        "slug": "panchkula",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6830",
+        "name": "Panipat",
+        "slug": "panipat",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6831",
+        "name": "Rewari",
+        "slug": "rewari",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6832",
+        "name": "Rohtak",
+        "slug": "rohtak",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6833",
+        "name": "Sirsa",
+        "slug": "sirsa",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6834",
+        "name": "Sonepat",
+        "slug": "sonepat",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6835",
+        "name": "Yamuna Nagar",
+        "slug": "yamuna-nagar",
+        "state_id": "13",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6836",
+        "name": "Chamba",
+        "slug": "chamba",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6837",
+        "name": "Hamirpur",
+        "slug": "hamirpur",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6838",
+        "name": "Kangra",
+        "slug": "kangra",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6839",
+        "name": "Kinnaur",
+        "slug": "kinnaur",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6840",
+        "name": "Kullu",
+        "slug": "kullu",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6841",
+        "name": "Lahaul and Spiti",
+        "slug": "lahaul-and-spiti",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6842",
+        "name": "Lambagaon",
+        "slug": "lambagaon",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6843",
+        "name": "Mandi",
+        "slug": "mandi",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6844",
+        "name": "Shimla",
+        "slug": "shimla",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6845",
+        "name": "Sirmaur",
+        "slug": "sirmaur",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6846",
+        "name": "Solan",
+        "slug": "solan",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6847",
+        "name": "Una",
+        "slug": "una",
+        "state_id": "14",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6848",
+        "name": "Anantnag",
+        "slug": "anantnag",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6849",
+        "name": "Badgam",
+        "slug": "badgam",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6850",
+        "name": "Baramula",
+        "slug": "baramula",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6851",
+        "name": "Doda",
+        "slug": "doda",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6852",
+        "name": "Kargil",
+        "slug": "kargil",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6853",
+        "name": "Kathua",
+        "slug": "kathua",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6854",
+        "name": "Kupwara",
+        "slug": "kupwara",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6855",
+        "name": "Leh",
+        "slug": "leh",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6856",
+        "name": "Poonch",
+        "slug": "poonch",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6857",
+        "name": "Pulwama",
+        "slug": "pulwama",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6858",
+        "name": "Rajauri",
+        "slug": "rajauri",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6859",
+        "name": "Srinagar",
+        "slug": "srinagar",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6860",
+        "name": "Udhampur",
+        "slug": "udhampur",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6861",
+        "name": "Vijaypur",
+        "slug": "vijaypur",
+        "state_id": "15",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6862",
+        "name": "Bokaro",
+        "slug": "bokaro",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6863",
+        "name": "Chatra",
+        "slug": "chatra",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6864",
+        "name": "Deoghar",
+        "slug": "deoghar",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6865",
+        "name": "Dumka",
+        "slug": "dumka",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6866",
+        "name": "Garhwa",
+        "slug": "garhwa",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6867",
+        "name": "Giridih",
+        "slug": "giridih",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6868",
+        "name": "Godda",
+        "slug": "godda",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6869",
+        "name": "Gumla",
+        "slug": "gumla",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6871",
+        "name": "Koderma",
+        "slug": "koderma",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6872",
+        "name": "Lohardaga",
+        "slug": "lohardaga",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6873",
+        "name": "Pakur",
+        "slug": "pakur",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6874",
+        "name": "Palamu",
+        "slug": "palamu",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6875",
+        "name": "Pashchim Singhbhum",
+        "slug": "pashchim-singhbhum",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6876",
+        "name": "Purba Singhbhum",
+        "slug": "purba-singhbhum",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6877",
+        "name": "Ramgarh",
+        "slug": "ramgarh",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6878",
+        "name": "Sahibganj",
+        "slug": "sahibganj",
+        "state_id": "16",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6879",
+        "name": "Bagalkot",
+        "slug": "bagalkot",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6880",
+        "name": "Bangalore",
+        "slug": "bangalore",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6881",
+        "name": "Belgaum",
+        "slug": "belgaum",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6882",
+        "name": "Bellary",
+        "slug": "bellary",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6883",
+        "name": "Bidar",
+        "slug": "bidar",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6884",
+        "name": "Bijapur",
+        "slug": "bijapur",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6885",
+        "name": "Chamrajnagar",
+        "slug": "chamrajnagar",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6886",
+        "name": "Chikmagalur",
+        "slug": "chikmagalur",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6887",
+        "name": "Chitradurga",
+        "slug": "chitradurga",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6888",
+        "name": "Dakshina Kannada",
+        "slug": "dakshina-kannada",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6889",
+        "name": "Davanagere",
+        "slug": "davanagere",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6890",
+        "name": "Dharwad",
+        "slug": "dharwad",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6891",
+        "name": "Gadag",
+        "slug": "gadag",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6892",
+        "name": "Gulbarga",
+        "slug": "gulbarga",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6893",
+        "name": "Hassan",
+        "slug": "hassan",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6894",
+        "name": "Haveri",
+        "slug": "haveri",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6895",
+        "name": "Hubali",
+        "slug": "hubali",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6896",
+        "name": "karnataka",
+        "slug": "karnataka",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6897",
+        "name": "Kodagu",
+        "slug": "kodagu",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6898",
+        "name": "Kolar",
+        "slug": "kolar",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6899",
+        "name": "Koppal",
+        "slug": "koppal",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6900",
+        "name": "Mandya",
+        "slug": "mandya",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6901",
+        "name": "Mangalore",
+        "slug": "mangalore",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6902",
+        "name": "Mysore",
+        "slug": "mysore",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6903",
+        "name": "Raichur",
+        "slug": "raichur",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6904",
+        "name": "Shimoga",
+        "slug": "shimoga",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6905",
+        "name": "Shivajinagar",
+        "slug": "shivajinagar",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6906",
+        "name": "Tumkur",
+        "slug": "tumkur",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6907",
+        "name": "Udupi",
+        "slug": "udupi",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6908",
+        "name": "Uttara Kannada",
+        "slug": "uttara-kannada",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6909",
+        "name": "Yadgir",
+        "slug": "yadgir",
+        "state_id": "37",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6910",
+        "name": "Alappuzha",
+        "slug": "alappuzha",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6911",
+        "name": "Ernakulam",
+        "slug": "ernakulam",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6912",
+        "name": "Idukki",
+        "slug": "idukki",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6913",
+        "name": "Kannur",
+        "slug": "kannur",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6914",
+        "name": "Kasargod",
+        "slug": "kasargod",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6915",
+        "name": "Kollam",
+        "slug": "kollam",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6916",
+        "name": "Kottayam",
+        "slug": "kottayam",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6917",
+        "name": "Kozhikode",
+        "slug": "kozhikode",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6918",
+        "name": "Pathanamthitta",
+        "slug": "pathanamthitta",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6919",
+        "name": "Thiruvananthapuram",
+        "slug": "thiruvananthapuram",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6920",
+        "name": "Thrissur",
+        "slug": "thrissur",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6921",
+        "name": "Wayanad",
+        "slug": "wayanad",
+        "state_id": "18",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6922",
+        "name": "Lakshadweep",
+        "slug": "lakshadweep",
+        "state_id": "19",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6923",
+        "name": "ANNAPOORNA",
+        "slug": "annapoorna",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6924",
+        "name": "Balaghat",
+        "slug": "balaghat",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6925",
+        "name": "Barwani",
+        "slug": "barwani",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6926",
+        "name": "Betul",
+        "slug": "betul",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6927",
+        "name": "Bhind",
+        "slug": "bhind",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6928",
+        "name": "Bhopal",
+        "slug": "bhopal",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6929",
+        "name": "Burhanpur",
+        "slug": "burhanpur",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6930",
+        "name": "Chhatarpur",
+        "slug": "chhatarpur",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6931",
+        "name": "Chhindwara",
+        "slug": "chhindwara",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6932",
+        "name": "Damoh",
+        "slug": "damoh",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6933",
+        "name": "Datia",
+        "slug": "datia",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6934",
+        "name": "Dewas",
+        "slug": "dewas",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6935",
+        "name": "Dhar",
+        "slug": "dhar",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6936",
+        "name": "Dindori",
+        "slug": "dindori",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6937",
+        "name": "East Nimar",
+        "slug": "east-nimar",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6938",
+        "name": "Guna",
+        "slug": "guna",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6939",
+        "name": "Gwalior",
+        "slug": "gwalior",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6940",
+        "name": "Harda",
+        "slug": "harda",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6941",
+        "name": "Hoshangabad",
+        "slug": "hoshangabad",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6942",
+        "name": "Indore",
+        "slug": "indore",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6943",
+        "name": "Jabalpur",
+        "slug": "jabalpur",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6944",
+        "name": "Jhabua",
+        "slug": "jhabua",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6945",
+        "name": "Katni",
+        "slug": "katni",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6946",
+        "name": "Khargone",
+        "slug": "khargone",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6947",
+        "name": "Mandla",
+        "slug": "mandla",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6948",
+        "name": "Mandsaur",
+        "slug": "mandsaur",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6949",
+        "name": "Morena",
+        "slug": "morena",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6950",
+        "name": "Narsinghpur",
+        "slug": "narsinghpur",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6951",
+        "name": "Neemuch",
+        "slug": "neemuch",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6952",
+        "name": "Panna",
+        "slug": "panna",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6953",
+        "name": "Raisen",
+        "slug": "raisen",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6954",
+        "name": "Rajgarh",
+        "slug": "rajgarh",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6955",
+        "name": "Ratlam",
+        "slug": "ratlam",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6956",
+        "name": "Rewa",
+        "slug": "rewa",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6957",
+        "name": "Sagar",
+        "slug": "sagar",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6958",
+        "name": "Satna",
+        "slug": "satna",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6959",
+        "name": "Sehore",
+        "slug": "sehore",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6960",
+        "name": "Seoni",
+        "slug": "seoni",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6961",
+        "name": "Shahdol",
+        "slug": "shahdol",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6962",
+        "name": "Shajapur",
+        "slug": "shajapur",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6963",
+        "name": "Sheopur",
+        "slug": "sheopur",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6964",
+        "name": "Shivpuri",
+        "slug": "shivpuri",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6965",
+        "name": "Sidhi",
+        "slug": "sidhi",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6966",
+        "name": "Tikamgarh",
+        "slug": "tikamgarh",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6967",
+        "name": "Ujjain",
+        "slug": "ujjain",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6968",
+        "name": "Umaria",
+        "slug": "umaria",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6969",
+        "name": "Vidisha",
+        "slug": "vidisha",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6970",
+        "name": "West Nimar",
+        "slug": "west-nimar",
+        "state_id": "20",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6971",
+        "name": "Akola",
+        "slug": "akola",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6972",
+        "name": "Akola Maharashtra",
+        "slug": "akola-maharashtra",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6973",
+        "name": "Amravati",
+        "slug": "amravati",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6974",
+        "name": "Amrabati",
+        "slug": "amrabati",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6975",
+        "name": "Aurangabad",
+        "slug": "aurangabad",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6976",
+        "name": "Beed",
+        "slug": "beed",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6977",
+        "name": "Bhandara",
+        "slug": "bhandara",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6978",
+        "name": "Bhayandar",
+        "slug": "bhayandar",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6979",
+        "name": "Bhusawal",
+        "slug": "bhusawal",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6980",
+        "name": "Buldhana",
+        "slug": "buldhana",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6981",
+        "name": "Chandrapur",
+        "slug": "chandrapur",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6982",
+        "name": "Chembur",
+        "slug": "chembur",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6983",
+        "name": "Dhule",
+        "slug": "dhule",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6984",
+        "name": "Dombivali",
+        "slug": "dombivali",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6985",
+        "name": "Gadchiroli",
+        "slug": "gadchiroli",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6986",
+        "name": "Gondiya",
+        "slug": "gondiya",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6987",
+        "name": "Hingoli",
+        "slug": "hingoli",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6988",
+        "name": "Ichalkaranji",
+        "slug": "ichalkaranji",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6989",
+        "name": "Jalgaon",
+        "slug": "jalgaon",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6990",
+        "name": "Jalna",
+        "slug": "jalna",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6991",
+        "name": "Karad",
+        "slug": "karad",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6992",
+        "name": "Latur",
+        "slug": "latur",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6993",
+        "name": "Nagpur",
+        "slug": "nagpur",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6994",
+        "name": "Nanded",
+        "slug": "nanded",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6995",
+        "name": "Nandurbar",
+        "slug": "nandurbar",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6996",
+        "name": "Nasik",
+        "slug": "nasik",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6997",
+        "name": "Nashik",
+        "slug": "nashik",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6998",
+        "name": "Navi Mumbai",
+        "slug": "navi-mumbai",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "6999",
+        "name": "New Mumbai",
+        "slug": "new-mumbai",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7000",
+        "name": "Osmanabad",
+        "slug": "osmanabad",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7001",
+        "name": "Parbhani",
+        "slug": "parbhani",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7002",
+        "name": "Pune",
+        "slug": "pune",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7003",
+        "name": "Ratnagiri",
+        "slug": "ratnagiri",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7004",
+        "name": "Sangli",
+        "slug": "sangli",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7005",
+        "name": "Satara",
+        "slug": "satara",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7006",
+        "name": "Sindhudurg",
+        "slug": "sindhudurg",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7007",
+        "name": "Solapur",
+        "slug": "solapur",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7008",
+        "name": "Thane",
+        "slug": "thane",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7009",
+        "name": "Ullhasnagar",
+        "slug": "ullhasnagar",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7010",
+        "name": "Vashi",
+        "slug": "vashi",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7011",
+        "name": "Wardha",
+        "slug": "wardha",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7012",
+        "name": "Washim",
+        "slug": "washim",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7013",
+        "name": "Yavatmal",
+        "slug": "yavatmal",
+        "state_id": "21",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7014",
+        "name": "Pallel",
+        "slug": "pallel",
+        "state_id": "22",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7015",
+        "name": "Pallel Bazar",
+        "slug": "pallel-bazar",
+        "state_id": "22",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7016",
+        "name": "Bishnupur",
+        "slug": "bishnupur",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7017",
+        "name": "Chandel",
+        "slug": "chandel",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7018",
+        "name": "Churachandpur",
+        "slug": "churachandpur",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7019",
+        "name": "East Garo Hills",
+        "slug": "east-garo-hills",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7020",
+        "name": "East Imphal",
+        "slug": "east-imphal",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7021",
+        "name": "East Khasi Hills",
+        "slug": "east-khasi-hills",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7022",
+        "name": "Jaintia Hills",
+        "slug": "jaintia-hills",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7023",
+        "name": "Ri-Bhoi",
+        "slug": "ri-bhoi",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7024",
+        "name": "Senapati",
+        "slug": "senapati",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7025",
+        "name": "Shillong",
+        "slug": "shillong",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7026",
+        "name": "South Garo Hills",
+        "slug": "south-garo-hills",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7027",
+        "name": "Tamenglong",
+        "slug": "tamenglong",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7028",
+        "name": "Thoubal",
+        "slug": "thoubal",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7029",
+        "name": "Ukhrul",
+        "slug": "ukhrul",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7030",
+        "name": "West Khasi Hills",
+        "slug": "west-khasi-hills",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7031",
+        "name": "West Garo Hills",
+        "slug": "west-garo-hills",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7032",
+        "name": "West Imphal",
+        "slug": "west-imphal",
+        "state_id": "23",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7033",
+        "name": "Champhai",
+        "slug": "champhai",
+        "state_id": "24",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7034",
+        "name": "Kolasib",
+        "slug": "kolasib",
+        "state_id": "24",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7035",
+        "name": "Lawngtlai",
+        "slug": "lawngtlai",
+        "state_id": "24",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7036",
+        "name": "Lunglei",
+        "slug": "lunglei",
+        "state_id": "24",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7037",
+        "name": "Mamit",
+        "slug": "mamit",
+        "state_id": "24",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7038",
+        "name": "Saiha",
+        "slug": "saiha",
+        "state_id": "24",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7039",
+        "name": "Serchhip",
+        "slug": "serchhip",
+        "state_id": "24",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7040",
+        "name": "Dimapur",
+        "slug": "dimapur",
+        "state_id": "25",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7041",
+        "name": "Kohima",
+        "slug": "kohima",
+        "state_id": "25",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7042",
+        "name": "Mokokchung",
+        "slug": "mokokchung",
+        "state_id": "25",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7043",
+        "name": "Phek",
+        "slug": "phek",
+        "state_id": "25",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7044",
+        "name": "Tuensang",
+        "slug": "tuensang",
+        "state_id": "25",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7045",
+        "name": "Wokha",
+        "slug": "wokha",
+        "state_id": "25",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7046",
+        "name": "Zunheboto",
+        "slug": "zunheboto",
+        "state_id": "25",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7047",
+        "name": "Angul",
+        "slug": "angul",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7048",
+        "name": "Balasore",
+        "slug": "balasore",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7049",
+        "name": "Baleshwar",
+        "slug": "baleshwar",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7050",
+        "name": "Baragarh",
+        "slug": "baragarh",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7051",
+        "name": "Berhampur",
+        "slug": "berhampur",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7052",
+        "name": "Bhadrak",
+        "slug": "bhadrak",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7054",
+        "name": "Bolangir",
+        "slug": "bolangir",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7055",
+        "name": "Boudh",
+        "slug": "boudh",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7056",
+        "name": "Deogarh",
+        "slug": "deogarh",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7057",
+        "name": "Dhenkanal",
+        "slug": "dhenkanal",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7058",
+        "name": "Gajapati",
+        "slug": "gajapati",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7059",
+        "name": "Ganjam",
+        "slug": "ganjam",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7060",
+        "name": "Jagatsinghpur",
+        "slug": "jagatsinghpur",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7061",
+        "name": "Jajpur",
+        "slug": "jajpur",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7062",
+        "name": "Jharsuguda",
+        "slug": "jharsuguda",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7063",
+        "name": "Kalahandi",
+        "slug": "kalahandi",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7064",
+        "name": "Kandhamal",
+        "slug": "kandhamal",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7065",
+        "name": "Kendrapara",
+        "slug": "kendrapara",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7066",
+        "name": "Keonjhar",
+        "slug": "keonjhar",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7067",
+        "name": "Khandhamal",
+        "slug": "khandhamal",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7068",
+        "name": "Khordha",
+        "slug": "khordha",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7069",
+        "name": "Koraput",
+        "slug": "koraput",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7070",
+        "name": "Khurda",
+        "slug": "khurda",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7071",
+        "name": "Malkangiri",
+        "slug": "malkangiri",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7072",
+        "name": "Mayurbhanj",
+        "slug": "mayurbhanj",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7073",
+        "name": "Nabarangpur",
+        "slug": "nabarangpur",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7074",
+        "name": "Nayagarh",
+        "slug": "nayagarh",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7075",
+        "name": "Nuapada",
+        "slug": "nuapada",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7076",
+        "name": "Paralakhemudi",
+        "slug": "paralakhemudi",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7077",
+        "name": "Puri",
+        "slug": "puri",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7078",
+        "name": "Rayagada",
+        "slug": "rayagada",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7079",
+        "name": "Rourkela",
+        "slug": "rourkela",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7080",
+        "name": "Sambalpur",
+        "slug": "sambalpur",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7081",
+        "name": "Sonepur",
+        "slug": "sonepur",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7082",
+        "name": "Sundargarh",
+        "slug": "sundargarh",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7083",
+        "name": "Vishakhapatanam",
+        "slug": "vishakhapatanam",
+        "state_id": "26",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7084",
+        "name": "Karaikal",
+        "slug": "karaikal",
+        "state_id": "27",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7085",
+        "name": "Mahe",
+        "slug": "mahe",
+        "state_id": "27",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7086",
+        "name": "Pondicherry",
+        "slug": "pondicherry",
+        "state_id": "27",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7087",
+        "name": "Yanam",
+        "slug": "yanam",
+        "state_id": "27",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7088",
+        "name": "Ajmer",
+        "slug": "ajmer",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7089",
+        "name": "Banswara",
+        "slug": "banswara",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7090",
+        "name": "Baran",
+        "slug": "baran",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7091",
+        "name": "Barmer",
+        "slug": "barmer",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7092",
+        "name": "Beawar",
+        "slug": "beawar",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7093",
+        "name": "Bharatpur",
+        "slug": "bharatpur",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7094",
+        "name": "Bhilwara",
+        "slug": "bhilwara",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7095",
+        "name": "Bikaner",
+        "slug": "bikaner",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7096",
+        "name": "Bundi",
+        "slug": "bundi",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7097",
+        "name": "Chittorgarh",
+        "slug": "chittorgarh",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7098",
+        "name": "Churu",
+        "slug": "churu",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7099",
+        "name": "Dausa",
+        "slug": "dausa",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7100",
+        "name": "Dholpur",
+        "slug": "dholpur",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7101",
+        "name": "Dungarpur",
+        "slug": "dungarpur",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7102",
+        "name": "Ganganagar",
+        "slug": "ganganagar",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7103",
+        "name": "Gangapur City",
+        "slug": "gangapur-city",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7104",
+        "name": "Hanumangarh",
+        "slug": "hanumangarh",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7105",
+        "name": "Jaipur",
+        "slug": "jaipur",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7106",
+        "name": "Jaisalmer",
+        "slug": "jaisalmer",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7107",
+        "name": "Jalore",
+        "slug": "jalore",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7108",
+        "name": "Jhalawar",
+        "slug": "jhalawar",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7109",
+        "name": "Jhunjhunu",
+        "slug": "jhunjhunu",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7110",
+        "name": "Jodhpur",
+        "slug": "jodhpur",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7111",
+        "name": "Karauli",
+        "slug": "karauli",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7112",
+        "name": "Kota",
+        "slug": "kota",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7113",
+        "name": "Madhopur",
+        "slug": "madhopur",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7114",
+        "name": "Nagaur",
+        "slug": "nagaur",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7115",
+        "name": "Pali",
+        "slug": "pali",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7116",
+        "name": "Rajsamand",
+        "slug": "rajsamand",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7117",
+        "name": "Sadulpur",
+        "slug": "sadulpur",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7118",
+        "name": "Sawai Madhopur",
+        "slug": "sawai-madhopur",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7119",
+        "name": "Shriganganagar",
+        "slug": "shriganganagar",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7120",
+        "name": "Sikar",
+        "slug": "sikar",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7121",
+        "name": "Sirohi",
+        "slug": "sirohi",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7122",
+        "name": "Sujangarh",
+        "slug": "sujangarh",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7123",
+        "name": "Tonk",
+        "slug": "tonk",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7124",
+        "name": "East Sikkim",
+        "slug": "east-sikkim",
+        "state_id": "30",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7125",
+        "name": "North Sikkim",
+        "slug": "north-sikkim",
+        "state_id": "30",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7126",
+        "name": "South Sikkim",
+        "slug": "south-sikkim",
+        "state_id": "30",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7127",
+        "name": "West Sikkim",
+        "slug": "west-sikkim",
+        "state_id": "30",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7128",
+        "name": "Ambattur",
+        "slug": "ambattur",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7129",
+        "name": "Ariyalur",
+        "slug": "ariyalur",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7130",
+        "name": "Chennai",
+        "slug": "chennai",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7131",
+        "name": "Coimbatore",
+        "slug": "coimbatore",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7132",
+        "name": "Cuddalore",
+        "slug": "cuddalore",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7133",
+        "name": "Dharmapuri",
+        "slug": "dharmapuri",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7134",
+        "name": "Dindigul",
+        "slug": "dindigul",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7135",
+        "name": "Erode",
+        "slug": "erode",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7136",
+        "name": "Hosur",
+        "slug": "hosur",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7137",
+        "name": "Kancheepuram",
+        "slug": "kancheepuram",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7138",
+        "name": "Kanyakumari",
+        "slug": "kanyakumari",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7139",
+        "name": "Karur",
+        "slug": "karur",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7140",
+        "name": "Madurai",
+        "slug": "madurai",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7141",
+        "name": "Nagapattinam",
+        "slug": "nagapattinam",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7142",
+        "name": "Namakkal",
+        "slug": "namakkal",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7143",
+        "name": "Nilgiris",
+        "slug": "nilgiris",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7144",
+        "name": "Ooty",
+        "slug": "ooty",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7145",
+        "name": "Perambalur",
+        "slug": "perambalur",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7146",
+        "name": "Pudukkottai",
+        "slug": "pudukkottai",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7147",
+        "name": "Ramanathapuram",
+        "slug": "ramanathapuram",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7148",
+        "name": "Saidapet",
+        "slug": "saidapet",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7149",
+        "name": "Salem",
+        "slug": "salem",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7150",
+        "name": "Sivaganga",
+        "slug": "sivaganga",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7151",
+        "name": "Tenkasi",
+        "slug": "tenkasi",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7152",
+        "name": "Thanjavur",
+        "slug": "thanjavur",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7153",
+        "name": "Theni",
+        "slug": "theni",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7154",
+        "name": "Thiruvallur",
+        "slug": "thiruvallur",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7155",
+        "name": "Thiruvarur",
+        "slug": "thiruvarur",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7156",
+        "name": "Thoothukudi",
+        "slug": "thoothukudi",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7157",
+        "name": "Tiruchirappalli",
+        "slug": "tiruchirappalli",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7158",
+        "name": "Tirunelveli",
+        "slug": "tirunelveli",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7159",
+        "name": "Tiruvannamalai",
+        "slug": "tiruvannamalai",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7160",
+        "name": "Vellore",
+        "slug": "vellore",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7161",
+        "name": "Villupuram",
+        "slug": "villupuram",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7162",
+        "name": "Virudhunagar",
+        "slug": "virudhunagar",
+        "state_id": "31",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7164",
+        "name": "Karimnagar",
+        "slug": "karimnagar",
+        "state_id": "36",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:37"
+    },
+    {
+        "id": "7166",
+        "name": "Yalal",
+        "slug": "yalal",
+        "state_id": "36",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:37"
+    },
+    {
+        "id": "7167",
+        "name": "Agartala",
+        "slug": "agartala",
+        "state_id": "32",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7168",
+        "name": "Dhalai",
+        "slug": "dhalai",
+        "state_id": "32",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7169",
+        "name": "North Tripura",
+        "slug": "north-tripura",
+        "state_id": "32",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7170",
+        "name": "South Tripura",
+        "slug": "south-tripura",
+        "state_id": "32",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7171",
+        "name": "West Tripura",
+        "slug": "west-tripura",
+        "state_id": "32",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7172",
+        "name": "Agra",
+        "slug": "agra",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7173",
+        "name": "Aligarh",
+        "slug": "aligarh",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7174",
+        "name": "Ambedkar Nagar",
+        "slug": "ambedkar-nagar",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7175",
+        "name": "Auraiya",
+        "slug": "auraiya",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7176",
+        "name": "Azamgarh",
+        "slug": "azamgarh",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7177",
+        "name": "Badaun",
+        "slug": "badaun",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7178",
+        "name": "Baghpat",
+        "slug": "baghpat",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7179",
+        "name": "Bahraich",
+        "slug": "bahraich",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7180",
+        "name": "Balrampur",
+        "slug": "balrampur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7181",
+        "name": "Banda",
+        "slug": "banda",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7182",
+        "name": "Barabanki",
+        "slug": "barabanki",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7183",
+        "name": "Baraut",
+        "slug": "baraut",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7184",
+        "name": "Bareilly",
+        "slug": "bareilly",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7185",
+        "name": "Basti",
+        "slug": "basti",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7186",
+        "name": "Bijnor",
+        "slug": "bijnor",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7187",
+        "name": "Bulandshahr",
+        "slug": "bulandshahr",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7188",
+        "name": "Chandauli",
+        "slug": "chandauli",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7189",
+        "name": "Chitrakoot",
+        "slug": "chitrakoot",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7190",
+        "name": "Deoria",
+        "slug": "deoria",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7191",
+        "name": "Etah",
+        "slug": "etah",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7192",
+        "name": "Etawah",
+        "slug": "etawah",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7193",
+        "name": "Faizabad",
+        "slug": "faizabad",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7194",
+        "name": "Farrukhabad",
+        "slug": "farrukhabad",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7195",
+        "name": "Fatehpur",
+        "slug": "fatehpur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7196",
+        "name": "Firozabad",
+        "slug": "firozabad",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7197",
+        "name": "Gajraula",
+        "slug": "gajraula",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7198",
+        "name": "Gautam Buddha Nagar",
+        "slug": "gautam-buddha-nagar",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7199",
+        "name": "Ghaziabad",
+        "slug": "ghaziabad",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7200",
+        "name": "Ghazipur",
+        "slug": "ghazipur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7201",
+        "name": "Gonda",
+        "slug": "gonda",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7202",
+        "name": "Hapur",
+        "slug": "hapur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7203",
+        "name": "Hardoi",
+        "slug": "hardoi",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7204",
+        "name": "Hathras",
+        "slug": "hathras",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7205",
+        "name": "Jalaun",
+        "slug": "jalaun",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7206",
+        "name": "Jaunpur",
+        "slug": "jaunpur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7207",
+        "name": "Jhansi",
+        "slug": "jhansi",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7208",
+        "name": "Jyotiba Phule Nagar",
+        "slug": "jyotiba-phule-nagar",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7209",
+        "name": "Kannauj",
+        "slug": "kannauj",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7210",
+        "name": "Kanpur",
+        "slug": "kanpur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7211",
+        "name": "Kanpur Dehat",
+        "slug": "kanpur-dehat",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7212",
+        "name": "Kaushambi",
+        "slug": "kaushambi",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7213",
+        "name": "Kushinagar",
+        "slug": "kushinagar",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7214",
+        "name": "Lakhimpur Kheri",
+        "slug": "lakhimpur-kheri",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7215",
+        "name": "Lalitpur",
+        "slug": "lalitpur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7216",
+        "name": "Maharajganj",
+        "slug": "maharajganj",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7217",
+        "name": "Mahoba",
+        "slug": "mahoba",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7218",
+        "name": "Mainpuri",
+        "slug": "mainpuri",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7219",
+        "name": "Mathura",
+        "slug": "mathura",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7220",
+        "name": "Maunathbhanjan",
+        "slug": "maunathbhanjan",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7221",
+        "name": "Meerut",
+        "slug": "meerut",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7222",
+        "name": "Mirzapur",
+        "slug": "mirzapur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7223",
+        "name": "Modinagar",
+        "slug": "modinagar",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7224",
+        "name": "Moradabad",
+        "slug": "moradabad",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7225",
+        "name": "Muzaffarnagar",
+        "slug": "muzaffarnagar",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7226",
+        "name": "Najibabad",
+        "slug": "najibabad",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7227",
+        "name": "Orai",
+        "slug": "orai",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7228",
+        "name": "Pilibhit",
+        "slug": "pilibhit",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7229",
+        "name": "Pratapgarh",
+        "slug": "pratapgarh",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7230",
+        "name": "Prayagraj",
+        "slug": "prayagraj",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7231",
+        "name": "Rae Bareli",
+        "slug": "rae-bareli",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7232",
+        "name": "Rampur",
+        "slug": "rampur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7233",
+        "name": "Saharanpur",
+        "slug": "saharanpur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7234",
+        "name": "Sant Kabir Nagar",
+        "slug": "sant-kabir-nagar",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7235",
+        "name": "Sant Ravi Das Nagar",
+        "slug": "sant-das-nagar",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7236",
+        "name": "Shahjahanpur",
+        "slug": "shahjahanpur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7237",
+        "name": "Shamli",
+        "slug": "shamli",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7238",
+        "name": "Shikohabad",
+        "slug": "shikohabad",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7239",
+        "name": "Shravasti",
+        "slug": "shravasti",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7240",
+        "name": "Siddharth Nagar",
+        "slug": "siddharth-nagar",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7241",
+        "name": "Sitapur",
+        "slug": "sitapur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7242",
+        "name": "Sonbhadra",
+        "slug": "sonbhadra",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7243",
+        "name": "Sultanpur",
+        "slug": "sultanpur",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7244",
+        "name": "Unnao",
+        "slug": "unnao",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7245",
+        "name": "Varanasi",
+        "slug": "varanasi",
+        "state_id": "33",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7246",
+        "name": "Amaravati",
+        "slug": "amaravati",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7247",
+        "name": "Bageshwar",
+        "slug": "bageshwar",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7248",
+        "name": "Chamoli",
+        "slug": "chamoli",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7249",
+        "name": "Champawat",
+        "slug": "champawat",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7251",
+        "name": "Haridwar",
+        "slug": "haridwar",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7252",
+        "name": "Kotdwar",
+        "slug": "kotdwar",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7253",
+        "name": "Nainital",
+        "slug": "nainital",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7254",
+        "name": "Pauri Garhwal",
+        "slug": "pauri-garhwal",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7255",
+        "name": "Pithoragarh",
+        "slug": "pithoragarh",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7256",
+        "name": "Roorkee",
+        "slug": "roorkee",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7257",
+        "name": "Rudhapur",
+        "slug": "rudhapur",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7258",
+        "name": "Rudra Prayag",
+        "slug": "rudra-prayag",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7260",
+        "name": "Tehri Garhwal",
+        "slug": "tehri-garhwal",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7261",
+        "name": "Udham Singh Nagar",
+        "slug": "udham-singh-nagar",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7262",
+        "name": "Uttarkashi",
+        "slug": "uttarkashi",
+        "state_id": "38",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7263",
+        "name": "24 Parganas North",
+        "slug": "24 parganas-north",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7264",
+        "name": "24 Parganas South",
+        "slug": "24 parganas-south",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7265",
+        "name": "Arambagh",
+        "slug": "arambagh",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7266",
+        "name": "Baharampur",
+        "slug": "baharampur",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7267",
+        "name": "Bankura",
+        "slug": "bankura",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7268",
+        "name": "Barasat",
+        "slug": "barasat",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7269",
+        "name": "Bardhaman",
+        "slug": "bardhaman",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7270",
+        "name": "Barrackpore",
+        "slug": "barrackpore",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7271",
+        "name": "Berhampore",
+        "slug": "berhampore",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7272",
+        "name": "Birbhum",
+        "slug": "birbhum",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7273",
+        "name": "Chandannagar",
+        "slug": "chandannagar",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7274",
+        "name": "Coochbehar",
+        "slug": "coochbehar",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7275",
+        "name": "Dakshin Dinajpur",
+        "slug": "dakshin-dinajpur",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7276",
+        "name": "Darjeeling",
+        "slug": "darjeeling",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7277",
+        "name": "Durgapur",
+        "slug": "durgapur",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7278",
+        "name": "Haldia",
+        "slug": "haldia",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7279",
+        "name": "Hooghly",
+        "slug": "hooghly",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7280",
+        "name": "Jalpaiguri",
+        "slug": "jalpaiguri",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7281",
+        "name": "Joynagar",
+        "slug": "joynagar",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7283",
+        "name": "Karimpur",
+        "slug": "karimpur",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7284",
+        "name": "Kharagpur",
+        "slug": "kharagpur",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7285",
+        "name": "Malda",
+        "slug": "malda",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7286",
+        "name": "Midnapur",
+        "slug": "midnapur",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7287",
+        "name": "Murshidabad",
+        "slug": "murshidabad",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7288",
+        "name": "Serampore",
+        "slug": "serampore",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7289",
+        "name": "Siliguri",
+        "slug": "siliguri",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7290",
+        "name": "Sodepur",
+        "slug": "sodepur",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7291",
+        "name": "Tarakeshwar",
+        "slug": "tarakeshwar",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7292",
+        "name": "Tribeni",
+        "slug": "tribeni",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7293",
+        "name": "Uttar Dinajpur",
+        "slug": "uttar-dinajpur",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7294",
+        "name": "Uttarpara",
+        "slug": "uttarpara",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    },
+    {
+        "id": "7295",
+        "name": "Warangal",
+        "slug": "warangal",
+        "state_id": "36",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:37"
+    },
+    {
+        "id": "7296",
+        "name": "Haldwani",
+        "slug": "haldwani",
+        "state_id": "34",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "7297",
+        "name": "Rudrapur",
+        "slug": "rudrapur",
+        "state_id": "34",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "7298",
+        "name": "Roorke",
+        "slug": "roorke",
+        "state_id": "34",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:26"
+    },
+    {
+        "id": "7299",
+        "name": "Sangrur",
+        "slug": "sangrur",
+        "state_id": "28",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:25"
+    },
+    {
+        "id": "7300",
+        "name": "Moga",
+        "slug": "moga",
+        "state_id": "28",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:25"
+    },
+    {
+        "id": "7301",
+        "name": "Patiala",
+        "slug": "patiala",
+        "state_id": "28",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:25"
+    },
+    {
+        "id": "7302",
+        "name": "Amritsar",
+        "slug": "amritsar",
+        "state_id": "28",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:25"
+    },
+    {
+        "id": "7303",
+        "name": "Ludhiana",
+        "slug": "ludhiana",
+        "state_id": "28",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:25"
+    },
+    {
+        "id": "7304",
+        "name": "Nadia",
+        "slug": "nadia",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:25"
+    },
+    {
+        "id": "7305",
+        "name": "Durgapore",
+        "slug": "durgapore",
+        "state_id": "35",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:25"
+    },
+    {
+        "id": "7306",
+        "name": "Hindupur",
+        "slug": "hindupur",
+        "state_id": "2",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:29"
+    },
+    {
+        "id": "7307",
+        "name": "Bhiwadi",
+        "slug": "bhiwadi",
+        "state_id": "29",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:29"
+    },
+    {
+        "id": "7308",
+        "name": "Dharwad",
+        "slug": "dharwad",
+        "state_id": "17",
+        "description": "",
+        "status": "1",
+        "created_at": "2022-12-20 02:31:33",
+        "updated_at": "2023-03-23 22:47:29"
+    },
+    {
+        "id": "7309",
+        "name": "Thoubal",
+        "slug": "thoubal",
+        "state_id": "22",
+        "description": "",
+        "status": "1",
+        "created_at": "2023-10-09 15:45:28",
+        "updated_at": "2023-10-09 15:46:17"
+    }
+]

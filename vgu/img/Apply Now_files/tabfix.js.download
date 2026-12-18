@@ -1,0 +1,31 @@
+$(document).on('click', 'a[href="#tab1default"], .registerYet', function (e) {
+    e.preventDefault();
+
+    // Activate Register tab
+    $('.nav-tabs a[href="#tab1default"]').tab('show');
+
+    // Fallback for custom CSS using li.active
+    $('.nav-tabs li').removeClass('active');
+    $('.nav-tabs a[href="#tab1default"]').parent('li').addClass('active');
+});
+
+$(document).on('click', 'a[href="#tab2default"]', function (e) {
+    e.preventDefault();
+
+    // Activate Login tab
+    $('.nav-tabs a[href="#tab2default"]').tab('show');
+
+    // Fallback for custom CSS using li.active
+    $('.nav-tabs li').removeClass('active');
+    $('.nav-tabs a[href="#tab2default"]').parent('li').addClass('active');
+});
+
+// Keep tab state synced whenever Bootstrap changes tabs
+$('a[data-toggle="tab"]').on('shown.bs.tab', function (e) {
+    $('.nav-tabs li').removeClass('active');
+    $(e.target).parent('li').addClass('active');
+});
+
+$("#ul_dial_codeMobile li").click(function(){
+    $(".show_dial_code_option").removeClass("show");
+  });

@@ -1,0 +1,56 @@
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+ 
+    RewriteEngine On
+ 
+    # --- START: CUSTOM DOMAIN REDIRECTION ---
+    # Forces HTTPS and WWW prefix
+    RewriteCond %{HTTPS} off [OR]
+    RewriteCond %{HTTP_HOST} !^www\. [NC]
+    RewriteRule ^ https://www.skillvarsity.in%{REQUEST_URI} [L,R=301]
+    # --- END: CUSTOM DOMAIN REDIRECTION ---
+
+
+    # --- START: LARAVEL CORE LOGIC ---
+   
+    # Handle Authorization Header (Needed for Passport/Sanctum)
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+ 
+    # Handle X-XSRF-Token Header (Needed for CSRF protection)
+    RewriteCond %{HTTP:x-xsrf-token} .
+    RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
+ 
+    # Redirect Trailing Slashes If Not A Folder...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [L,R=301]
+ 
+    # Send Requests To Front Controller...
+    # This is what makes Laravel's routing (web.php) work
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+   
+    # --- END: LARAVEL CORE LOGIC ---
+</IfModule>
+
+
+#  Do not remove
+Redirect 301 /courses /programs
+Redirect 301 /courses/bba-finance-accounting /programs/bba-finance-accounting
+Redirect 301 /courses/bba-finance-marketing /programs/bba-finance-marketing
+Redirect 301 /courses/bcom-finance-taxation /programs/bcom-finance-taxation
+Redirect 301 /courses/bcom-finance-accounts /programs/bcom-finance-accounts
+Redirect 301 /courses/bba-digital-marketing /programs/bba-digital-marketing
+Redirect 301 /courses/bba-fintech-and-ai /programs/bba-fintech-and-ai
+Redirect 301 /courses/bcom-finance-and-accounts /programs/bcom-finance-and-accounts
+Redirect 301 /courses/bsc-hons-data-science /programs/bsc-hons-data-science
+Redirect 301 /courses/bcom-gen-finance-accounts /programs/bcom-gen-finance-accounts
+Redirect 301 /courses/online-bba-in-accounting-&-finance /programs/online-bba-in-accounting-finance
+Redirect 301 /courses/bba-accounting-analytics-&-financial-technology /programs/bba-accounting-analytics-financial-technology
+
+Redirect 301 /universities/degree-courses-vgu-university /universities/vgu-university
+#  Do not remove

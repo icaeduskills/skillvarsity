@@ -1,0 +1,352 @@
+[
+    {
+        "id": "1",
+        "name": "Andaman and Nicobar Islands",
+        "slug": "andaman-&-nicobar-islands",
+        "state_description": "",
+        "region": "IN-AN",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "2",
+        "name": "Andhra Pradesh",
+        "slug": "andhra-pradesh",
+        "state_description": "",
+        "region": "IN-AP",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "3",
+        "name": "Arunachal Pradesh",
+        "slug": "arunachal-pradesh",
+        "state_description": "",
+        "region": "IN-AR",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "4",
+        "name": "Assam",
+        "slug": "assam",
+        "state_description": "",
+        "region": "IN-AS",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "5",
+        "name": "Bihar",
+        "slug": "bihar",
+        "state_description": "",
+        "region": "IN-BR",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2022-12-20 02:32:19"
+    },
+    {
+        "id": "7",
+        "name": "Chhattisgarh",
+        "slug": "chhattisgarh",
+        "state_description": "",
+        "region": "IN-CG",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "8",
+        "name": "Dadra and Nagar Haveli",
+        "slug": "dadra-&-nagar-haveli",
+        "state_description": "",
+        "region": "IN-DH",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "9",
+        "name": "Daman and Diu",
+        "slug": "daman-&-diu",
+        "state_description": "",
+        "region": "IN-DH",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "10",
+        "name": "Delhi",
+        "slug": "delhi",
+        "state_description": "",
+        "region": "IN-DL",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "11",
+        "name": "Goa",
+        "slug": "goa",
+        "state_description": "",
+        "region": "IN-GA",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "12",
+        "name": "Gujarat",
+        "slug": "gujarat",
+        "state_description": "",
+        "region": "IN-GJ",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2022-12-20 02:32:19"
+    },
+    {
+        "id": "13",
+        "name": "Haryana",
+        "slug": "haryana",
+        "state_description": "",
+        "region": "IN-HR",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "14",
+        "name": "Himachal Pradesh",
+        "slug": "himachal-pradesh",
+        "state_description": "",
+        "region": "IN-HP",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "15",
+        "name": "Jammu and Kashmir",
+        "slug": "jammu-&-kashmir",
+        "state_description": "",
+        "region": "IN-JK",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "16",
+        "name": "Jharkhand",
+        "slug": "jharkhand",
+        "state_description": "",
+        "region": "IN-JH",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "17",
+        "name": "Karnataka",
+        "slug": "karnataka",
+        "state_description": "",
+        "region": "IN-KA",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "18",
+        "name": "Kerala",
+        "slug": "kerala",
+        "state_description": "",
+        "region": "IN-KL",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "19",
+        "name": "Lakshadweep\r\n",
+        "slug": "lakshwadeep",
+        "state_description": "",
+        "region": "IN-LD",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "20",
+        "name": "Madhya Pradesh",
+        "slug": "madhya-pradesh",
+        "state_description": "",
+        "region": "IN-MP",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "21",
+        "name": "Maharashtra",
+        "slug": "maharashtra",
+        "state_description": "",
+        "region": "IN-MH",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "22",
+        "name": "Manipur",
+        "slug": "manipur",
+        "state_description": "",
+        "region": "IN-MN",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "23",
+        "name": "Meghalaya",
+        "slug": "meghalaya",
+        "state_description": "",
+        "region": "IN-ML",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "24",
+        "name": "Mizoram",
+        "slug": "mizoram",
+        "state_description": "",
+        "region": "IN-MZ",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "25",
+        "name": "Nagaland",
+        "slug": "nagaland",
+        "state_description": "",
+        "region": "IN-NL",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "26",
+        "name": "Odisha",
+        "slug": "odisha",
+        "state_description": "",
+        "region": "IN-OD",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "27",
+        "name": "Pondicherry\r\n",
+        "slug": "Pondicherry\r\n",
+        "state_description": "",
+        "region": "IN-PY",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "28",
+        "name": "Punjab",
+        "slug": "punjab",
+        "state_description": "",
+        "region": "IN-PB",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "29",
+        "name": "Rajasthan",
+        "slug": "rajasthan",
+        "state_description": "",
+        "region": "IN-RJ",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "30",
+        "name": "Sikkim",
+        "slug": "sikkim",
+        "state_description": "",
+        "region": "IN-SK",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "31",
+        "name": "Tamil Nadu",
+        "slug": "tamil-nadu",
+        "state_description": "",
+        "region": "IN-TN",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "32",
+        "name": "Tripura",
+        "slug": "tripura",
+        "state_description": "",
+        "region": "IN-TR",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    },
+    {
+        "id": "33",
+        "name": "Uttar Pradesh",
+        "slug": "uttar-pradesh",
+        "state_description": "",
+        "region": "IN-UP",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2022-12-20 02:32:19"
+    },
+    {
+        "id": "34",
+        "name": "Uttarakhand",
+        "slug": "uttarakhand",
+        "state_description": "",
+        "region": "IN-UK",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2022-12-20 02:32:19"
+    },
+    {
+        "id": "35",
+        "name": "West Bengal",
+        "slug": "west-bengal",
+        "state_description": "",
+        "region": "IN-WB",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2022-12-20 02:32:19"
+    },
+    {
+        "id": "36",
+        "name": "Telangana",
+        "slug": "telangana",
+        "state_description": "",
+        "region": "IN-TS",
+        "status": "1",
+        "created_at": "2022-12-20 02:32:08",
+        "updated_at": "2023-03-23 22:40:01"
+    }
+]
