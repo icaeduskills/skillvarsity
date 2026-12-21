@@ -94,7 +94,7 @@ Route::group(['prefix' => 'administrator', 'namespace' => 'Admin'], function () 
             Route::put('/restore-all-university', [App\Http\Controllers\Administrator\UniversityController::class, 'restoreAll'])->name('admin-restore-all-university');
             Route::post('/get-city-by-state-id', [App\Http\Controllers\Administrator\UniversityController::class, 'getCitiesByStateId'])->name('get-city-by-state-id');
 
-         //Tags
+            //Tags
             Route::get('/tags', [App\Http\Controllers\Administrator\TagController::class, 'index'])->name('admin-tags');
             Route::post('/get-tags', [App\Http\Controllers\Administrator\TagController::class, 'getTags'])->name('admin-get-tags');
             Route::get('/add-tag', [App\Http\Controllers\Administrator\TagController::class, 'add'])->name('admin-add-tag');
@@ -125,7 +125,6 @@ Route::group(['prefix' => 'administrator', 'namespace' => 'Admin'], function () 
             Route::delete('/delete-testimonial', [App\Http\Controllers\Administrator\TestimonialController::class, 'delete'])->name('admin-delete-testimonial');
             Route::put('/restore-testimonial', [App\Http\Controllers\Administrator\TestimonialController::class, 'restore'])->name('admin-restore-testimonial');
             Route::put('/restore-all-testimonials', [App\Http\Controllers\Administrator\TestimonialController::class, 'restoreAll'])->name('admin-restore-all-testimonials');
-
 
             //Placements
             Route::get('/placements', [App\Http\Controllers\Administrator\PlacementController::class, 'index'])->name('admin-placements');

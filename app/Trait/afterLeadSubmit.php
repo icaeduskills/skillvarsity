@@ -41,8 +41,8 @@ trait afterLeadSubmit
         ];
         return curl_post_function($url, $apiData, $headers);
     }
-
-    public function leadCaptureLeadToExtraageUnipro($lead)
+    
+    public function leadCaptureLeadToIcaunipro($lead)
     {
         $apiData = [
             'AuthToken' => 'ICAUNIPRO-17-10-2018',
@@ -66,6 +66,34 @@ trait afterLeadSubmit
         $url = "https://prodivrapi.extraaedge.com/api/WebHook/addLead";
         $headers = [
             "Content-Type: application/json",
+        ];
+        return curl_post_function($url, $apiData, $headers);
+    }
+
+    public function b2cLeadCaptureLeadToAgnyx($lead)
+    {
+        $apiData = [
+            "name" => $lead->first_name . ' ' . $lead->last_name,
+            "email" => $lead->email,
+            "country_dial_code" => "+91",
+            "mobile" => $lead->mobile,
+            "source" => $lead->utm_source,
+            "lcm" => $lead->lead_type,
+            "campaign" => $lead->utm_campaign,
+            "city" => $lead->city,
+            "center" => $lead->city,
+            "page_url" => $lead->source_url,
+            "keyword" => $lead->utm_term,
+            'device' => $lead->utm_device,
+            'adgroup_id' => $lead->utm_adgroup,
+            'ad_id' => $lead->utm_content,
+            'creative' => $lead->utm_creative,
+        ];
+        $url = "https://agnyx-crm.dm-teamlead.workers.dev/api/crm/lead/v1/create";
+        $headers = [
+            "Content-Type: application/json",
+            "access-key: ak_417144ad2a0e8c90ae4577f4",
+            "secret-key: sk__VQMOKp1CE3tdzbUBQViIpT4H6-HOhTXnJNuSsgS",
         ];
         return curl_post_function($url, $apiData, $headers);
     }
@@ -177,7 +205,6 @@ trait afterLeadSubmit
     public function captureLeadToDB($leadData)
     {
         try {
-
             $data = array(
                 'first_name' => $leadData['first_name'],
                 'last_name' => $leadData['last_name'],
@@ -198,15 +225,11 @@ trait afterLeadSubmit
             );
 
             $lead = Lead::create($data);
-
             return response()->json($lead, $this->_statusOK);
         } catch (\Illuminate\Database\QueryException $e) {
-            //throw $th;
             return response()->json($e, $this->_statusOK);
         }
     }
-
-
 
     public function thankyouNotication($postData)
     {

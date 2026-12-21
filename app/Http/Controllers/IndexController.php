@@ -135,15 +135,9 @@ class IndexController extends Controller
                 default:
                     break;
             }
-
-            // //$cogno = $this->cognoai_api_calling($lead);
-            // $updateData['whatsapp_status'] = "0"; //($cogno['status'] == "200")?'1':'0';
-
-            // $thankYou = $this->thankyouNotication($lead);
-            // $updateData['message_status'] = ($thankYou['statusCode'] == "200")?'1':'0';
-
-            // $brevo = $this->sendEmailBrochureByBrevo($lead);
-            // $updateData['mail_status'] = (isset($brevo['messageId']))?'1':'0';
+            $agnyx = $this->b2cLeadCaptureLeadToAgnyx($lead);
+            $updateData['agnyx_status'] = ($agnyx['status'] == "true") ? '1' : '0';
+            $updateData['agnyx_response'] = json_encode($agnyx);
             $lead->update($updateData);
             return redirect()->route('page', 'thank-you');
         } catch (\Illuminate\Database\QueryException $e) {

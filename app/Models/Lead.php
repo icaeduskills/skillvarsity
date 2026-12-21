@@ -32,6 +32,8 @@ class Lead extends Model
         'crm',
         'crm_status',
         'crm_response',
+        'agnyx_status',
+        'agnyx_response',
         'whatsapp_status',
         'message_status',
         'mail_status',
