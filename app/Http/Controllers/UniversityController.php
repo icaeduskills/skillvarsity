@@ -16,7 +16,8 @@ class UniversityController extends Controller
             $universityName = $contentMain->name;
             $courses = json_decode($contentMain->courses);
             $universityCourses = Course::whereIn('id',$courses)->get();
-            return view('university.view',compact('contentMain','universityName','universityCourses'));
+            $template = ($contentMain->university_template)?$contentMain->university_template:'old';
+            return view('university.'.$template,compact('contentMain','universityName','universityCourses'));
         } catch(\Illuminate\Database\QueryException $e){
             
         }
