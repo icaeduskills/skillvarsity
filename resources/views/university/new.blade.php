@@ -807,7 +807,7 @@
         <section class="landing-hero">
             <div class="landing-container hero-grid">
                 <div class="hero-copy">
-                    <span class="landing-eyebrow">In association with SkillVarsity</span>
+                    <span class="landing-eyebrow">2022In association with SkillVarsity</span>
                     <h1>{{ $universityName ?? $contentMain->name }}</h1>
                     <p>
                         {{ $contentMain->excerpt ?: 'Build a strong academic foundation and practical, industry-ready skills through a university experience designed for your future.' }}
