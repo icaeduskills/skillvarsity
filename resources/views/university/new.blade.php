@@ -853,7 +853,7 @@
             </div>
         </section>
 
-        <section class="landing-about" id="about">
+        <section class="landing-about" id="about22">
             <div class="landing-container about-grid">
                 <div class="about-copy">
                     <span class="landing-eyebrow">About the University</span>
