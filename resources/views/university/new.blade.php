@@ -107,7 +107,7 @@
         .university-landing .hero-copy > p {
             margin-bottom: 17px;
             color: #d3dced;
-            font-size: 13px;
+            font-size: 16px;
             line-height: 1.72;
         }
 
@@ -115,7 +115,6 @@
             display: flex;
             gap: 12px;
             align-items: flex-start;
-            max-width: 350px;
             margin-bottom: 11px;
             padding: 12px;
             border: 1px solid rgba(212, 225, 247, .25);
@@ -130,7 +129,6 @@
             display: grid;
             width: 25px;
             height: 25px;
-            flex: 0 0 25px;
             place-items: center;
             border-radius: 7px;
             background: var(--landing-red);
@@ -146,12 +144,12 @@
         .university-landing .hero-location strong {
             margin-bottom: 2px;
             color: #fff;
-            font-size: 10px;
+            font-size: 15px;
         }
 
         .university-landing .hero-location small {
             color: #c4d0e2;
-            font-size: 9px;
+            font-size: 15px;
             line-height: 1.5;
         }
 
@@ -159,7 +157,7 @@
             display: inline-block;
             margin-top: 5px;
             color: #ffec40;
-            font-size: 9px;
+            font-size: 15px;
             font-weight: 700;
         }
 
@@ -838,7 +836,7 @@
                     </div>
                     <div class="col-lg-6">
                         <div class="hero-visual">
-                            <img src="{{ isset($contentMain->featured_image) && $contentMain->featured_image ? getSizedImage($contentMain->featured_image) : asset('assets/frontend/img/pages/home-university.jpg') }}" alt="{{ $universityName ?? $contentMain->name }} campus">
+                            <img src="{{ isset($contentMain->featured_image) && $contentMain->featured_image ? getSizedImage($contentMain->featured_image) : asset('assets/frontend/img/arka-jain-university-campus-exterior.webp') }}" alt="{{ $universityName ?? $contentMain->name }} campus">
                         </div>
                     </div>
                 </div>
