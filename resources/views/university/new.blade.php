@@ -70,13 +70,7 @@
         }
 
         .university-landing .hero-grid {
-            display: grid;
-            width: 100%;
-            max-width: none;
             min-height: 540px;
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-            gap: 0;
-            align-items: stretch;
         }
 
         .university-landing .hero-copy {
@@ -88,7 +82,7 @@
         .university-landing .hero-copy .landing-eyebrow {
             margin-bottom: 12px;
             color: #ffec40;
-            font-size: 10px;
+            font-size: 12px;
             letter-spacing: .13em;
         }
 
@@ -212,6 +206,7 @@
         }
 
         .university-landing .hero-visual {
+            height: 100%;
             min-height: 540px;
             overflow: hidden;
             background: #162944;
@@ -722,7 +717,6 @@
                 padding: 68px 0;
             }
 
-            .university-landing .hero-grid,
             .university-landing .about-grid {
                 grid-template-columns: 1fr;
             }
@@ -751,11 +745,6 @@
 
             .university-landing .landing-container {
                 width: min(100% - 32px, 560px);
-            }
-
-            .university-landing .hero-grid {
-                grid-template-columns: minmax(0, 1fr);
-                gap: 0;
             }
 
             .university-landing .hero-copy h1 {
@@ -805,50 +794,56 @@
 @section('content')
     <main class="university-landing">
         <section class="landing-hero">
-            <div class="landing-container hero-grid">
-                <div class="hero-copy">
-                    <span class="landing-eyebrow">2022In association with SkillVarsity</span>
-                    <h1>{{ $universityName ?? $contentMain->name }}</h1>
-                    <p>
-                        {{ $contentMain->excerpt ?: 'Build a strong academic foundation and practical, industry-ready skills through a university experience designed for your future.' }}
-                    </p>
-                    <div class="hero-location">
-                        <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
-                        <span>
-                            <strong>{{ $universityName ?? $contentMain->name }}</strong>
-                            @if(($contentMain->slug ?? '') === 'arka-jain-university')
-                                <small>Mohanpur, Gamharia, Dist. Saraikela-Kharsawan, Jharkhand, Pin 832108</small>
-                            @else
-                                <small>Explore programmes, campus life and admissions</small>
-                            @endif
-                            <a class="hero-location-link popup-content" href="#lead-generate-popup">Click here to enquire about admission</a>
-                        </span>
+            <div class="container-fluid px-0">
+                <div class="row g-0 align-items-stretch hero-grid">
+                    <div class="col-lg-6 d-flex">
+                        <div class="hero-copy">
+                            <span class="landing-eyebrow">2022In association with SkillVarsity</span>
+                            <h1>{{ $universityName ?? $contentMain->name }}</h1>
+                            <p>
+                                {{ $contentMain->excerpt ?: 'Build a strong academic foundation and practical, industry-ready skills through a university experience designed for your future.' }}
+                            </p>
+                            <div class="hero-location">
+                                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                <span>
+                                    <strong>{{ $universityName ?? $contentMain->name }}</strong>
+                                    @if(($contentMain->slug ?? '') === 'arka-jain-university')
+                                        <small>Mohanpur, Gamharia, Dist. Saraikela-Kharsawan, Jharkhand, Pin 832108</small>
+                                    @else
+                                        <small>Explore programmes, campus life and admissions</small>
+                                    @endif
+                                    <a class="hero-location-link popup-content" href="#lead-generate-popup">Click here to enquire about admission</a>
+                                </span>
+                            </div>
+                            <div class="hero-actions">
+                                <a href="#landing-programmes" class="landing-btn landing-btn-outline">
+                                    Explore Courses
+                                </a>
+                            </div>
+                            <div class="hero-accreditations" aria-label="University recognitions">
+                                @if(($contentMain->slug ?? '') === 'arka-jain-university')
+                                    <span class="hero-accreditation"><i class="fa-solid fa-award" aria-hidden="true"></i>NAAC 'A' Grade</span>
+                                    <span class="hero-accreditation"><i class="fa-solid fa-certificate" aria-hidden="true"></i>UGC Recognised</span>
+                                    <span class="hero-accreditation"><i class="fa-solid fa-award" aria-hidden="true"></i>AICTE</span>
+                                    <span class="hero-accreditation"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>BCI</span>
+                                    <span class="hero-accreditation"><i class="fa-solid fa-certificate" aria-hidden="true"></i>PCI</span>
+                                    <span class="hero-accreditation"><i class="fa-solid fa-globe" aria-hidden="true"></i>AIU Member</span>
+                                @else
+                                    <span class="hero-accreditation"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>University Degree</span>
+                                    <span class="hero-accreditation"><i class="fa-solid fa-book-open" aria-hidden="true"></i>Campus Learning</span>
+                                    <span class="hero-accreditation"><i class="fa-solid fa-laptop" aria-hidden="true"></i>Industry Skills</span>
+                                    <span class="hero-accreditation"><i class="fa-solid fa-briefcase" aria-hidden="true"></i>Career Support</span>
+                                @endif
+                            </div>
+                        </div>
                     </div>
-                    <div class="hero-actions">
-                        <a href="#landing-programmes" class="landing-btn landing-btn-outline">
-                            Explore Courses
-                        </a>
+                    <div class="col-lg-6">
+                        <div class="hero-visual">
+                            <img
+                                src="{{ isset($contentMain->featured_image) && $contentMain->featured_image ? getSizedImage($contentMain->featured_image) : asset('assets/frontend/img/pages/home-university.jpg') }}"
+                                alt="{{ $universityName ?? $contentMain->name }} campus">
+                        </div>
                     </div>
-                    <div class="hero-accreditations" aria-label="University recognitions">
-                        @if(($contentMain->slug ?? '') === 'arka-jain-university')
-                            <span class="hero-accreditation"><i class="fa-solid fa-award" aria-hidden="true"></i>NAAC 'A' Grade</span>
-                            <span class="hero-accreditation"><i class="fa-solid fa-certificate" aria-hidden="true"></i>UGC Recognised</span>
-                            <span class="hero-accreditation"><i class="fa-solid fa-award" aria-hidden="true"></i>AICTE</span>
-                            <span class="hero-accreditation"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>BCI</span>
-                            <span class="hero-accreditation"><i class="fa-solid fa-certificate" aria-hidden="true"></i>PCI</span>
-                            <span class="hero-accreditation"><i class="fa-solid fa-globe" aria-hidden="true"></i>AIU Member</span>
-                        @else
-                            <span class="hero-accreditation"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>University Degree</span>
-                            <span class="hero-accreditation"><i class="fa-solid fa-book-open" aria-hidden="true"></i>Campus Learning</span>
-                            <span class="hero-accreditation"><i class="fa-solid fa-laptop" aria-hidden="true"></i>Industry Skills</span>
-                            <span class="hero-accreditation"><i class="fa-solid fa-briefcase" aria-hidden="true"></i>Career Support</span>
-                        @endif
-                    </div>
-                </div>
-                <div class="hero-visual">
-                    <img
-                        src="{{ isset($contentMain->featured_image) && $contentMain->featured_image ? getSizedImage($contentMain->featured_image) : asset('assets/frontend/img/pages/home-university.jpg') }}"
-                        alt="{{ $universityName ?? $contentMain->name }} campus">
                 </div>
             </div>
         </section>
