@@ -74,7 +74,7 @@
         }
 
         .university-landing .hero-copy {
-            width: min(100% - 48px, 410px);
+            width: min(100% - 48px, 650px);
             margin: auto;
             padding: 48px 0;
         }
@@ -105,7 +105,6 @@
         }
 
         .university-landing .hero-copy > p {
-            max-width: 440px;
             margin-bottom: 17px;
             color: #d3dced;
             font-size: 13px;
@@ -839,9 +838,7 @@
                     </div>
                     <div class="col-lg-6">
                         <div class="hero-visual">
-                            <img
-                                src="{{ isset($contentMain->featured_image) && $contentMain->featured_image ? getSizedImage($contentMain->featured_image) : asset('assets/frontend/img/pages/home-university.jpg') }}"
-                                alt="{{ $universityName ?? $contentMain->name }} campus">
+                            <img src="{{ isset($contentMain->featured_image) && $contentMain->featured_image ? getSizedImage($contentMain->featured_image) : asset('assets/frontend/img/pages/home-university.jpg') }}" alt="{{ $universityName ?? $contentMain->name }} campus">
                         </div>
                     </div>
                 </div>
