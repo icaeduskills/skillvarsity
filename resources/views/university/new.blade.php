@@ -836,7 +836,7 @@
                     </div>
                     <div class="col-lg-6">
                         <div class="hero-visual">
-                            <img src="{{ isset($contentMain->featured_image) && $contentMain->featured_image ? getSizedImage($contentMain->featured_image) : asset('assets/frontend/img/arka-jain-university-campus-exterior.webp') }}" alt="{{ $universityName ?? $contentMain->name }} campus">
+                            <img src="{{ asset('assets/frontend/img/arka-jain-university-campus-exterior.webp') }}" alt="{{ $universityName ?? $contentMain->name }} campus">
                         </div>
                     </div>
                 </div>
