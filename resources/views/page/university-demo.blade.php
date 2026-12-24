@@ -95,6 +95,15 @@
                                             <span>No programmes are currently listed.</span>
                                         @endforelse
                                     </p>
+
+                                    <div class="credentials">
+                                        <ul aria-label="Accreditations and recognitions">
+                                            <li data-status="grade">NAAC A</li>
+                                            <li>UGC recognised</li>
+                                            <li>AIU member</li>
+                                            <li>AICTE*</li>
+                                        </ul>
+                                    </div>
                                 </div>
 
                                 <div class="ud-actions">

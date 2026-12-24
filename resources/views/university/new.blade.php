@@ -132,7 +132,6 @@
         .aj-hero-copy {
             position: relative;
             z-index: 1;
-            max-width: 560px;
             padding: 20px 0;
         }
 
@@ -149,7 +148,6 @@
         }
 
         .aj-hero-copy > p {
-            max-width: 540px;
             margin: 0 0 20px;
             color: #d3dced;
             font-size: 14px;
@@ -1385,7 +1383,7 @@
 
     <main class="aj-university-page">
         <section class="aj-hero-section" aria-labelledby="aj-hero-title">
-            <div class="container">
+            <div class="container th-container4">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-6">
                         <div class="aj-hero-copy">
@@ -1400,9 +1398,7 @@
                                     <a class="popup-content" href="#lead-generate-popup">Click here to enquire about admission</a>
                                 </span>
                             </div>
-                            <a class="aj-button aj-button-outline" href="#aj-programmes">
-                                Explore Courses <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
-                            </a>
+                            
                             <ul>
                                 <li><i class="fa-solid fa-check" aria-hidden="true"></i> Paid Internships</li>
                                 <li><i class="fa-solid fa-check" aria-hidden="true"></i> Skill Based Practical training</li>
@@ -1437,14 +1433,20 @@
                                 <span><strong>{{ $programCount }} Programmes</strong><small>Explore available courses</small></span>
                             </div>
                         </div>
+                        
+                        <div class="text-center mt-5">
+                            <a class="aj-button aj-button-outline" href="#aj-programmes">
+                                Explore Courses <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="aju-about-section" id="about">
+<section class="aju-about-section" id="about">
 
-    <div class="container">
+    <div class="container th-container4">
 
         <!-- SECTION HEADING -->
         <div class="aju-about-heading">

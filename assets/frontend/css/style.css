@@ -42642,7 +42642,33 @@ ul.more-sub-menu.sub-menu {
             gap: 6px;
             margin: 0 0 10px;
         }
-        .uni-directory .credential {
+        .uni-directory .credentials ul {
+            display: flex;
+            width: 100%;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        .uni-directory .icon-sprite {
+            position: absolute;
+            width: 0;
+            height: 0;
+            overflow: hidden;
+        }
+        .uni-directory .icon {
+            width: 14px;
+            height: 14px;
+            flex: none;
+            fill: none;
+            stroke: currentColor;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .uni-directory .credentials li,
+        .uni-directory .credentials .credential {
             display: inline-flex;
             align-items: center;
             gap: 4px;
@@ -42655,18 +42681,21 @@ ul.more-sub-menu.sub-menu {
             font-weight: 600;
             line-height: 1.4;
         }
-        .uni-directory .credential.grade {
+        .uni-directory .credentials li[data-status="grade"],
+        .uni-directory .credentials .credential.grade {
             border-color: #cde8d7;
             background: #edf8f1;
             color: #21643b;
         }
-        .uni-directory .credential.unverified {
+        .uni-directory .credentials li[data-status="unverified"],
+        .uni-directory .credentials .credential.unverified {
             border-color: #f0dfb8;
             background: #fff8e9;
             color: #765714;
         }
-        .uni-directory .credential i {
-            font-size: 13px;
+        .uni-directory .credentials .icon {
+            width: 13px;
+            height: 13px;
         }
         .uni-directory .sources {
             padding-top: 8px;
