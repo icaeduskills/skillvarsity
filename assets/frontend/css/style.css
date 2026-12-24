@@ -42014,3 +42014,813 @@ ul.more-sub-menu.sub-menu {
 
 
 
+
+/* University directory styles scoped to .uni-directory */
+.uni-directory {
+            --ud-red: #d3224d;
+            --ud-red-dark: #b5193c;
+            --ud-navy: #081933;
+            --ud-muted: #586171;
+            --ud-line: #e7e9ed;
+            --ud-bg: #f7f8fa;
+            color: var(--ud-navy);
+            background: var(--ud-bg);
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .uni-directory *,
+        .uni-directory *::before,
+        .uni-directory *::after {
+            box-sizing: border-box;
+        }
+        .uni-directory a {
+            color: inherit;
+            text-decoration: none;
+        }
+        .uni-directory a:focus-visible,
+        .uni-directory button:focus-visible,
+        .uni-directory input:focus-visible,
+        .uni-directory select:focus-visible,
+        .uni-directory summary:focus-visible {
+            outline: 3px solid #a6123b;
+            outline-offset: 3px;
+        }
+        .uni-directory .ud-wrap {
+            width: min(1240px, calc(100% - 48px));
+            margin: 0 auto;
+        }
+        .uni-directory .ud-hero {
+            padding: 34px 0 38px;
+            border-bottom: 1px solid #f1e1e6;
+            background: linear-gradient(115deg, #fff 5%, #fff3f6 100%);
+        }
+        .uni-directory .ud-breadcrumb {
+            margin-bottom: 12px;
+            color: var(--ud-muted);
+            font-size: 12px;
+        }
+        .uni-directory .ud-breadcrumb a:hover,
+        .uni-directory .ud-card-title a:hover {
+            text-decoration: underline;
+        }
+        .uni-directory .ud-eyebrow {
+            margin: 0 0 5px;
+            color: var(--ud-red);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+        }
+        .uni-directory .ud-hero h1 {
+            margin: 0 0 10px;
+            color: var(--ud-navy);
+            font-size: clamp(28px, 4vw, 43px);
+            font-weight: 700;
+            letter-spacing: -1.3px;
+            line-height: 1.2;
+        }
+        .uni-directory .ud-hero h1 span {
+            color: var(--ud-red);
+        }
+        .uni-directory .ud-hero-copy {
+            max-width: 740px;
+            margin: 0;
+            color: var(--ud-muted);
+        }
+        .uni-directory .ud-directory {
+            padding: 30px 0 48px;
+        }
+        .uni-directory .ud-layout {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) 260px;
+            gap: 23px;
+            align-items: start;
+        }
+        .uni-directory .ud-listing {
+            min-width: 0;
+        }
+        .uni-directory .ud-list-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+        .uni-directory .ud-list-head h2 {
+            margin: 0;
+            font-size: 19px;
+        }
+        .uni-directory .ud-result-count {
+            color: var(--ud-muted);
+            font-size: 12px;
+        }
+        .uni-directory .ud-cards {
+            display: grid;
+            gap: 16px;
+        }
+        .uni-directory .ud-card {
+            display: grid;
+            grid-template-columns: clamp(170px, 23%, 240px) minmax(0, 1fr) 150px;
+            gap: 18px;
+            align-items: center;
+            padding: 12px;
+            border: 1px solid var(--ud-line);
+            border-radius: 14px;
+            background: #fff;
+            box-shadow: 0 4px 14px rgba(8, 25, 51, .025);
+            transition: border-color .2s, box-shadow .2s;
+        }
+        .uni-directory .ud-card:hover {
+            border-color: #edc9d4;
+            box-shadow: 0 7px 22px rgba(8, 25, 51, .06);
+        }
+        .uni-directory .ud-photo {
+            position: relative;
+            display: grid;
+            min-height: 210px;
+            overflow: hidden;
+            place-items: center;
+            border-radius: 10px;
+            background: #edf0f4;
+        }
+        .uni-directory .ud-photo img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .uni-directory .ud-photo-placeholder {
+            padding: 16px;
+            color: var(--ud-muted);
+            font-size: 12px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .uni-directory .ud-photo-placeholder i {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--ud-red);
+            font-size: 25px;
+        }
+        .uni-directory .ud-card-main {
+            min-width: 0;
+            padding: 5px 0;
+        }
+        .uni-directory .ud-programs-heading i {
+            color: var(--ud-red);
+        }
+        .uni-directory .ud-address {
+            display: flex;
+            align-items: flex-start;
+            gap: 7px;
+            margin: 0 0 10px;
+            color: var(--ud-muted);
+            font-size: 12px;
+        }
+        .uni-directory .ud-address i {
+            margin-top: 2px;
+            color: var(--ud-red);
+            flex: none;
+        }
+        .uni-directory .ud-card-title {
+            margin: 0 0 8px;
+            color: #c51e48;
+            font-size: clamp(18px, 2vw, 22px);
+            letter-spacing: -.3px;
+            line-height: 1.3;
+        }
+        .uni-directory .ud-excerpt {
+            display: -webkit-box;
+            overflow: hidden;
+            margin: 0 0 12px;
+            color: var(--ud-muted);
+            font-size: 12px;
+            -webkit-box-orient: vertical;
+            -webkit-line-clamp: 2;
+        }
+        .uni-directory .ud-programs-heading {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            margin: 0 0 7px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .uni-directory .ud-program-names {
+            margin: 0 0 10px 24px;
+            color: var(--ud-muted);
+            font-size: 11px;
+            line-height: 1.6;
+        }
+        .uni-directory .ud-program-separator {
+            padding: 0 2px;
+            color: var(--ud-red);
+        }
+        .uni-directory .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+        .uni-directory .ud-actions {
+            display: grid;
+            gap: 9px;
+            align-content: center;
+        }
+        .uni-directory .ud-button {
+            display: inline-flex;
+            min-height: 42px;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            padding: 9px 10px;
+            border: 1px solid transparent;
+            border-radius: 8px;
+            font-size: 11px;
+            font-weight: 600;
+            line-height: 1.4;
+            text-align: center;
+            transition: background .18s, color .18s;
+        }
+        .uni-directory .ud-button-primary {
+            background: var(--ud-red);
+            color: #fff !important;
+        }
+        .uni-directory .ud-button-primary:hover {
+            background: var(--ud-red-dark);
+        }
+        .uni-directory .ud-button-outline {
+            border-color: var(--ud-red);
+            background: #fff;
+            color: var(--ud-red) !important;
+        }
+        .uni-directory .ud-button-outline:hover {
+            background: #fff4f6;
+        }
+        .uni-directory .ud-expert {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 4px;
+            color: var(--ud-red) !important;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .uni-directory .ud-expert:hover {
+            text-decoration: underline;
+        }
+        .uni-directory .ud-filter {
+            position: sticky;
+            top: 16px;
+            padding: 19px;
+            border: 1px solid var(--ud-line);
+            border-radius: 14px;
+            background: #fff;
+        }
+        .uni-directory .ud-filter h2 {
+            margin: 0 0 14px;
+            font-size: 17px;
+        }
+        .uni-directory .ud-filter label {
+            display: block;
+            margin: 14px 0 6px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .uni-directory .ud-filter input,
+        .uni-directory .ud-filter select {
+            width: 100%;
+            min-width: 0;
+            min-height: 42px;
+            padding: 9px 10px;
+            border: 1px solid #dfe3e9;
+            border-radius: 8px;
+            background: #fff;
+            color: var(--ud-navy);
+            font-size: 12px;
+        }
+        .uni-directory .ud-reset {
+            width: 100%;
+            margin-top: 18px;
+            padding: 10px;
+            border: 1px solid #f0ccd6;
+            border-radius: 8px;
+            background: #fff4f6;
+            color: var(--ud-red);
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .uni-directory .ud-reset:hover {
+            background: #ffeaef;
+        }
+        .uni-directory .ud-filter-note {
+            margin: 12px 0 0;
+            color: var(--ud-muted);
+            font-size: 11px;
+        }
+        .uni-directory .ud-empty {
+            padding: 40px 20px;
+            border: 1px dashed #d7dbe3;
+            border-radius: 12px;
+            background: #fff;
+            color: var(--ud-muted);
+            text-align: center;
+        }
+        .uni-directory .ud-empty i {
+            display: block;
+            margin-bottom: 7px;
+            color: var(--ud-red);
+            font-size: 28px;
+        }
+        .uni-directory [hidden] {
+            display: none !important;
+        }
+        @media (max-width: 1050px) {
+            .uni-directory .ud-layout {
+                grid-template-columns: minmax(0, 1fr) 230px;
+                gap: 15px;
+            }
+            .uni-directory .ud-card {
+                grid-template-columns: 155px minmax(0, 1fr);
+                gap: 14px;
+            }
+            .uni-directory .ud-photo {
+                min-height: 190px;
+                grid-row: span 2;
+            }
+            .uni-directory .ud-actions {
+                grid-column: 2;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: flex-start;
+                gap: 8px;
+            }
+            .uni-directory .ud-button {
+                padding: 8px 11px;
+            }
+        }
+        @media (max-width: 800px) {
+            .uni-directory .ud-wrap {
+                width: min(100% - 32px, 1240px);
+            }
+            .uni-directory .ud-layout {
+                display: flex;
+                flex-direction: column;
+            }
+            .uni-directory .ud-filter {
+                position: static;
+                display: grid;
+                width: 100%;
+                grid-template-columns: 1fr 1fr;
+                gap: 6px 12px;
+                padding: 15px;
+                order: -1;
+            }
+            .uni-directory .ud-filter h2,
+            .uni-directory .ud-filter-note,
+            .uni-directory .ud-reset {
+                grid-column: 1 / -1;
+            }
+            .uni-directory .ud-filter h2 {
+                margin-bottom: 0;
+            }
+            .uni-directory .ud-filter label {
+                margin-top: 4px;
+            }
+            .uni-directory .ud-reset {
+                margin-top: 5px;
+            }
+            .uni-directory .ud-listing {
+                width: 100%;
+            }
+        }
+        @media (max-width: 540px) {
+            .uni-directory .ud-wrap {
+                width: calc(100% - 28px);
+            }
+            .uni-directory .ud-hero {
+                padding: 25px 0;
+            }
+            .uni-directory .ud-directory {
+                padding: 18px 0 34px;
+            }
+            .uni-directory .ud-list-head {
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 3px;
+            }
+            .uni-directory .ud-card {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 9px;
+                padding: 10px;
+            }
+            .uni-directory .ud-photo {
+                min-height: 0;
+                aspect-ratio: 16 / 9;
+                grid-row: auto;
+            }
+            .uni-directory .ud-card-main {
+                padding: 5px 5px 0;
+            }
+            .uni-directory .ud-card-title {
+                font-size: 21px;
+            }
+            .uni-directory .ud-actions {
+                display: grid;
+                grid-column: 1;
+                grid-template-columns: 1fr 1fr;
+                padding: 3px 4px 5px;
+            }
+            .uni-directory .ud-expert {
+                grid-column: 1 / -1;
+            }
+            .uni-directory .ud-filter {
+                grid-template-columns: 1fr;
+            }
+            .uni-directory .ud-filter h2,
+            .uni-directory .ud-filter-note,
+            .uni-directory .ud-reset {
+                grid-column: 1;
+            }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .uni-directory *,
+            .uni-directory *::before,
+            .uni-directory *::after {
+                scroll-behavior: auto !important;
+                transition: none !important;
+            }
+        }
+
+        .uni-directory .directory {
+            padding: 30px 0 48px;
+        }
+        .uni-directory .listing {
+            width: min(1240px, calc(100% - 48px));
+            margin: 0 auto;
+        }
+        .uni-directory .list-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+        .uni-directory .list-head h2 {
+            margin: 0;
+            font-size: 19px;
+        }
+        .uni-directory .tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+            padding: 4px;
+            border: 1px solid var(--ud-line);
+            border-radius: 10px;
+            background: #fff;
+        }
+        .uni-directory .tabs button {
+            padding: 7px 11px;
+            border: 0;
+            border-radius: 6px;
+            background: transparent;
+            color: var(--ud-muted);
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 500;
+        }
+        .uni-directory .tabs button[aria-pressed="true"] {
+            background: var(--ud-red);
+            color: #fff;
+            font-weight: 600;
+        }
+        .uni-directory .results {
+            display: grid;
+            gap: 16px;
+        }
+        .uni-directory .uni-card {
+            display: grid;
+            grid-template-columns: clamp(185px, 23%, 245px) minmax(0, 1fr) 155px;
+            gap: 18px;
+            align-items: center;
+            padding: 12px;
+            border: 1px solid var(--ud-line);
+            border-radius: 14px;
+            background: #fff;
+            box-shadow: 0 4px 14px rgba(8, 25, 51, .025);
+            transition: border-color .2s, box-shadow .2s;
+        }
+        .uni-directory .uni-card:hover {
+            border-color: #edc9d4;
+            box-shadow: 0 7px 22px rgba(8, 25, 51, .06);
+        }
+        .uni-directory .photo {
+            position: relative;
+            display: grid;
+            min-height: 220px;
+            overflow: hidden;
+            place-items: center;
+            border-radius: 10px;
+            background: #edf0f4;
+        }
+        .uni-directory .photo img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .uni-directory .photo-fallback {
+            display: grid;
+            position: absolute;
+            inset: 0;
+            place-content: center;
+            padding: 16px;
+            color: var(--ud-muted);
+            font-size: 12px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .uni-directory .photo-fallback small {
+            display: block;
+            margin-top: 5px;
+            font-size: 11px;
+            font-weight: 400;
+        }
+        .uni-directory .uni-main {
+            min-width: 0;
+            padding: 5px 0;
+        }
+        .uni-directory .mode-line {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 8px;
+            color: var(--ud-muted);
+            font-size: 11px;
+        }
+        .uni-directory .mode {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 4px 8px;
+            border-radius: 5px;
+            background: #fff0f3;
+            color: #a8193d;
+            font-weight: 600;
+        }
+        .uni-directory .mode.online {
+            background: #edf4fc;
+            color: #34547d;
+        }
+        .uni-directory .mode i {
+            font-size: 14px;
+        }
+        .uni-directory .dot {
+            width: 4px;
+            height: 4px;
+            border-radius: 50%;
+            background: #aab0bb;
+        }
+        .uni-directory .uni-main h2 {
+            margin: 0 0 8px;
+            color: #c51e48;
+            font-size: clamp(18px, 2vw, 22px);
+            letter-spacing: -.3px;
+            line-height: 1.3;
+        }
+        .uni-directory .uni-main h2 a:hover {
+            text-decoration: underline;
+        }
+        .uni-directory .address {
+            display: flex;
+            align-items: flex-start;
+            gap: 7px;
+            margin: 0 0 10px;
+            color: var(--ud-muted);
+            font-size: 12px;
+        }
+        .uni-directory .address i {
+            flex: none;
+            margin-top: 2px;
+            color: var(--ud-red);
+        }
+        .uni-directory .partner {
+            display: flex;
+            align-items: flex-start;
+            gap: 7px;
+            margin: 0 0 3px;
+            font-size: 12px;
+        }
+        .uni-directory .partner i {
+            flex: none;
+            color: var(--ud-red);
+        }
+        .uni-directory .program-names {
+            margin: 0 0 10px 24px;
+            color: var(--ud-muted);
+            font-size: 11px;
+            line-height: 1.6;
+        }
+        .uni-directory .sep {
+            padding: 0 2px;
+            color: var(--ud-red);
+        }
+        .uni-directory .credentials {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin: 0 0 10px;
+        }
+        .uni-directory .credential {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 4px 7px;
+            border: 1px solid #e6e9ef;
+            border-radius: 5px;
+            background: #f7f8fa;
+            color: #414b5b;
+            font-size: 10px;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+        .uni-directory .credential.grade {
+            border-color: #cde8d7;
+            background: #edf8f1;
+            color: #21643b;
+        }
+        .uni-directory .credential.unverified {
+            border-color: #f0dfb8;
+            background: #fff8e9;
+            color: #765714;
+        }
+        .uni-directory .credential i {
+            font-size: 13px;
+        }
+        .uni-directory .sources {
+            padding-top: 8px;
+            border-top: 1px solid var(--ud-line);
+            color: var(--ud-muted);
+            font-size: 11px;
+        }
+        .uni-directory .sources summary {
+            color: var(--ud-navy);
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .uni-directory .sources p {
+            margin: 8px 0 0;
+            line-height: 1.7;
+        }
+        .uni-directory .sources a,
+        .uni-directory .footnote a {
+            color: var(--ud-red);
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        .uni-directory .actions {
+            display: grid;
+            gap: 9px;
+            align-content: center;
+        }
+        .uni-directory .btn {
+            display: inline-flex;
+            min-height: 42px;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            padding: 9px 10px;
+            border: 1px solid transparent;
+            border-radius: 8px;
+            font-size: 11px;
+            font-weight: 600;
+            line-height: 1.4;
+            text-align: center;
+            transition: background .18s, color .18s;
+        }
+        .uni-directory .btn.primary {
+            background: var(--ud-red);
+            color: #fff;
+        }
+        .uni-directory .btn.primary:hover {
+            background: var(--ud-red-dark);
+        }
+        .uni-directory .btn.outline {
+            border-color: var(--ud-red);
+            background: #fff;
+            color: var(--ud-red);
+        }
+        .uni-directory .btn.outline:hover {
+            background: #fff4f6;
+        }
+        .uni-directory .expert {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 4px;
+            color: var(--ud-red);
+            font-size: 12px;
+            font-weight: 600;
+        }
+        .uni-directory .expert:hover {
+            text-decoration: underline;
+        }
+        .uni-directory .empty {
+            margin-top: 16px;
+            padding: 40px 20px;
+            border: 1px dashed #d7dbe3;
+            border-radius: 12px;
+            background: #fff;
+            color: var(--ud-muted);
+            text-align: center;
+        }
+        .uni-directory .footnote {
+            margin: 18px 0 0;
+            color: var(--ud-muted);
+            font-size: 11px;
+            line-height: 1.7;
+        }
+        @media (max-width: 1050px) {
+            .uni-directory .uni-card {
+                grid-template-columns: 155px minmax(0, 1fr);
+                gap: 14px;
+            }
+            .uni-directory .photo {
+                min-height: 190px;
+                grid-row: span 2;
+            }
+            .uni-directory .actions {
+                grid-column: 2;
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: flex-start;
+                gap: 8px;
+            }
+            .uni-directory .btn {
+                padding: 8px 11px;
+            }
+        }
+        @media (max-width: 800px) {
+            .uni-directory .listing {
+                width: min(100% - 32px, 1240px);
+            }
+            .uni-directory .list-head {
+                align-items: flex-start;
+            }
+        }
+        @media (max-width: 540px) {
+            .uni-directory .directory {
+                padding: 18px 0 34px;
+            }
+            .uni-directory .listing {
+                width: calc(100% - 28px);
+            }
+            .uni-directory .list-head {
+                flex-direction: column;
+                gap: 8px;
+            }
+            .uni-directory .tabs {
+                width: 100%;
+            }
+            .uni-directory .tabs button {
+                flex: 1;
+                padding: 7px 8px;
+            }
+            .uni-directory .uni-card {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 9px;
+                padding: 10px;
+            }
+            .uni-directory .photo {
+                min-height: 0;
+                aspect-ratio: 16 / 9;
+                grid-row: auto;
+            }
+            .uni-directory .uni-main {
+                padding: 5px 5px 0;
+            }
+            .uni-directory .uni-main h2 {
+                font-size: 21px;
+            }
+            .uni-directory .actions {
+                display: grid;
+                grid-column: 1;
+                grid-template-columns: 1fr 1fr;
+                padding: 3px 4px 5px;
+            }
+            .uni-directory .expert {
+                grid-column: 1 / -1;
+            }
+        }
