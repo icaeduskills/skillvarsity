@@ -116,6 +116,9 @@ class IndexController extends Controller
                 $lead = Lead::find($postData['lead_id']);
             }
             $updateData['otp_status'] = "1";
+            $agnyx = $this->b2cLeadCaptureLeadToAgnyx($lead);
+            $updateData['agnyx_status'] = ($agnyx['status'] == "true") ? '1' : '0';
+            $updateData['agnyx_response'] = json_encode($agnyx);
             switch ($lead->crm) {
                 case 'meritto':
                     $merrito = $this->leadCaptureLeadToMerrito($lead);
@@ -135,9 +138,7 @@ class IndexController extends Controller
                 default:
                     break;
             }
-            $agnyx = $this->b2cLeadCaptureLeadToAgnyx($lead);
-            $updateData['agnyx_status'] = ($agnyx['status'] == "true") ? '1' : '0';
-            $updateData['agnyx_response'] = json_encode($agnyx);
+            
             $lead->update($updateData);
             return redirect()->route('page', 'thank-you');
         } catch (\Illuminate\Database\QueryException $e) {
