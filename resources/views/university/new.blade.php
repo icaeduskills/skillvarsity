@@ -2160,7 +2160,61 @@
             </div>
         </section> -->
 
-       
+        @if(!empty($galleryImg))
+        <section class="gallery-page my-5" id="gallerySection">
+            <div class="container">
+
+                <div class="sec-title sec-title--center">
+                    <h3 class="sec-title__title">
+                        <span class="sec-title__title__shape">
+                            <span class="sec-title__title__text">Events</span>
+                            <span>and</span>
+                            <span class="sec-title__title__text">Activities</span>
+                        </span>
+                    </h3>
+                </div>
+
+                {{-- Gallery Tabs --}}
+                <div class="gallery-filter-wrapper">
+                    <button type="button"
+                            class="gallery-filter-btn active"
+                            data-filter="all">
+                        All
+                    </button>
+
+                    @foreach($galleryImg as $key => $gallery)
+                        <button type="button"
+                                class="gallery-filter-btn"
+                                data-filter="{{ $key }}">
+                            {{ $gallery['name'] }}
+                        </button>
+                    @endforeach
+                </div>
+                <div class="gallery-custom-grid">
+                    @foreach($galleryImg as $key => $gallery)
+                        @if(!empty($gallery['images']))
+                            @foreach($gallery['images'] as $img)
+                                <div class="gallery-custom-item"
+                                    data-category="{{ $key }}">
+                                    <a href="{{ url('/public/university/'.$img) }}"
+                                    class="gallery-image-link"
+                                    data-category="{{ $key }}">
+                                        <img src="{{ url('/public/university/'.$img) }}"
+                                            alt="{{ $gallery['name'] ?? 'Gallery Image' }}"
+                                            loading="lazy">
+                                        <span class="gallery-image-overlay">
+                                            <i class="fa fa-plus"></i>
+                                        </span>
+                                        <span class="gallery-image-count"></span>
+                                    </a>
+                                </div>
+                            @endforeach
+                        @endif
+                    @endforeach
+                </div>
+            </div>
+        </section>
+        @endif
 
         @include('common.faqs')
 
