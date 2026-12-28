@@ -38,13 +38,20 @@
             gap: 8px;
             margin-bottom: 12px;
             color: var(--aj-red);
-            font-size: 16px;
-            font-weight: 600;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .14em;
             line-height: 1.5;
-            text-transform: capitalize;
+            text-transform: uppercase;
         }
 
-        
+        .aj-university-page .aj-eyebrow::before {
+            width: 22px;
+            height: 2px;
+            background: currentColor;
+            content: "";
+        }
+
         .aj-university-page .aj-section-heading h2 {
             margin: 0 0 12px;
             font-size: clamp(28px, 3.7vw, 42px);
@@ -1203,9 +1210,163 @@
             line-height: 1.8;
         }
 
+        .aj-university-page .gallery-page {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            padding: 68px 0 !important;
+            background:
+                radial-gradient(circle at 8% 10%, rgba(213, 31, 76, .07), transparent 25%),
+                linear-gradient(180deg, #f8faff 0%, #fff 100%);
+        }
+
+        .aj-university-page .gallery-page .sec-title {
+            margin-bottom: 28px;
+        }
+
+        .aj-university-page .gallery-page .sec-title__title {
+            margin: 0;
+            font-size: clamp(28px, 3.5vw, 40px);
+            letter-spacing: -.035em;
+            line-height: 1.2;
+        }
+
+        .aj-university-page .gallery-page .sec-title__title__shape {
+            display: inline-flex;
+            align-items: baseline;
+            gap: .22em;
+        }
+
+        .aj-university-page .gallery-page .sec-title__title__text {
+            color: var(--aj-navy);
+        }
+
+        .aj-university-page .gallery-page .sec-title__title__shape > span:not(.sec-title__title__text) {
+            color: var(--aj-red);
+            font-size: .72em;
+            font-weight: 600;
+        }
+
+        .aj-university-page .gallery-filter-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 9px;
+            margin: 0 auto 28px;
+        }
+
+        .aj-university-page .gallery-filter-btn {
+            min-height: 40px;
+            padding: 9px 17px;
+            border: 1px solid #e4e9f2;
+            border-radius: 999px;
+            background: #fff;
+            color: #56647a;
+            cursor: pointer;
+            font: inherit;
+            font-size: 12px;
+            font-weight: 700;
+            line-height: 1.2;
+            transition: border-color .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease, transform .2s ease;
+        }
+
+        .aj-university-page .gallery-filter-btn:hover,
+        .aj-university-page .gallery-filter-btn.active {
+            transform: translateY(-1px);
+            border-color: var(--aj-navy);
+            background: var(--aj-navy);
+            box-shadow: 0 7px 16px rgba(11, 29, 59, .14);
+            color: #fff;
+        }
+
+        .aj-university-page .gallery-filter-btn:focus-visible,
+        .aj-university-page .gallery-image-link:focus-visible {
+            outline: 3px solid rgba(213, 31, 76, .45);
+            outline-offset: 3px;
+        }
+
+        .aj-university-page .gallery-custom-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .aj-university-page .gallery-custom-item {
+            min-width: 0;
+            aspect-ratio: 4 / 3;
+        }
+
+        .aj-university-page .gallery-image-link {
+            position: relative;
+            display: block;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            border: 4px solid #fff;
+            border-radius: 18px;
+            background: #e8edf5;
+            box-shadow: 0 10px 28px rgba(11, 29, 59, .12);
+            text-decoration: none;
+        }
+
+        .aj-university-page .gallery-image-link img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .45s ease;
+        }
+
+        .aj-university-page .gallery-image-overlay {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(180deg, rgba(11, 29, 59, .04), rgba(11, 29, 59, .62));
+            opacity: 0;
+            transition: opacity .25s ease;
+        }
+
+        .aj-university-page .gallery-image-overlay i {
+            display: grid;
+            width: 44px;
+            height: 44px;
+            place-items: center;
+            border-radius: 50%;
+            background: #fff;
+            color: var(--aj-red);
+            font-size: 16px;
+            transform: scale(.8);
+            transition: transform .25s ease;
+        }
+
+        .aj-university-page .gallery-image-count {
+            display: none;
+        }
+
+        .aj-university-page .gallery-image-link:hover img,
+        .aj-university-page .gallery-image-link:focus-visible img {
+            transform: scale(1.06);
+        }
+
+        .aj-university-page .gallery-image-link:hover .gallery-image-overlay,
+        .aj-university-page .gallery-image-link:focus-visible .gallery-image-overlay {
+            opacity: 1;
+        }
+
+        .aj-university-page .gallery-image-link:hover .gallery-image-overlay i,
+        .aj-university-page .gallery-image-link:focus-visible .gallery-image-overlay i {
+            transform: scale(1);
+        }
+
         @media (max-width: 991.98px) {
             .aj-university-page section {
                 padding: 64px 0;
+            }
+
+            .aj-university-page .gallery-custom-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
             }
 
             .aj-hero-section {
@@ -1245,6 +1406,49 @@
         @media (max-width: 575.98px) {
             .aj-university-page section {
                 padding: 52px 0;
+            }
+
+            .aj-university-page .gallery-page {
+                padding: 48px 0 !important;
+            }
+
+            .aj-university-page .gallery-page .sec-title {
+                margin-bottom: 22px;
+            }
+
+            .aj-university-page .gallery-filter-wrapper {
+                justify-content: flex-start;
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                margin: 0 -12px 20px;
+                padding: 3px 12px 8px;
+                scrollbar-width: thin;
+            }
+
+            .aj-university-page .gallery-filter-btn {
+                flex: 0 0 auto;
+                min-height: 38px;
+                padding: 8px 14px;
+            }
+
+            .aj-university-page .gallery-custom-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 10px;
+            }
+
+            .aj-university-page .gallery-custom-item {
+                aspect-ratio: 1 / 1;
+            }
+
+            .aj-university-page .gallery-image-link {
+                border-width: 3px;
+                border-radius: 13px;
+            }
+
+            .aj-university-page .gallery-image-overlay i {
+                width: 36px;
+                height: 36px;
+                font-size: 14px;
             }
 
             .aj-university-page .aj-section-heading {
@@ -1997,7 +2201,7 @@
     </div>
 </section>
 
-<section class="campus-area-2 position-relative overflow-hidden space" id="campus-sec">
+<!-- <section class="campus-area-2 position-relative overflow-hidden space" id="campus-sec">
     <div class="container th-container3">
         <div class="row justify-content-lg-between justify-content-center align-items-center">
             <div class="col-lg-8 col-12">
@@ -2060,7 +2264,7 @@
             </ul>
         </div>
     </div>
-</section>
+</section> -->
 
 <section class="aj-internship-section" id="aj-internship" aria-labelledby="aj-internship-title">
     <div class="container">
@@ -2161,60 +2365,76 @@
         </section> -->
 
         @if(!empty($galleryImg))
-        <section class="gallery-page my-5" id="gallerySection">
-            <div class="container">
+<section class="gallery-page my-5" id="gallerySection">
+    <div class="container">
 
-                <div class="sec-title sec-title--center">
-                    <h3 class="sec-title__title">
-                        <span class="sec-title__title__shape">
-                            <span class="sec-title__title__text">Events</span>
-                            <span>and</span>
-                            <span class="sec-title__title__text">Activities</span>
-                        </span>
-                    </h3>
-                </div>
+        <div class="sec-title sec-title--center">
+            <h3 class="sec-title__title">
+                <span class="sec-title__title__shape">
+                    <span class="sec-title__title__text">Events</span>
+                    <span>and</span>
+                    <span class="sec-title__title__text">Activities</span>
+                </span>
+            </h3>
+        </div>
 
-                {{-- Gallery Tabs --}}
-                <div class="gallery-filter-wrapper">
-                    <button type="button"
-                            class="gallery-filter-btn active"
-                            data-filter="all">
-                        All
-                    </button>
+        {{-- Gallery Tabs --}}
+        <div class="gallery-filter-wrapper">
+            <button type="button"
+                    class="gallery-filter-btn active"
+                    data-filter="all">
+                All
+            </button>
 
-                    @foreach($galleryImg as $key => $gallery)
-                        <button type="button"
-                                class="gallery-filter-btn"
-                                data-filter="{{ $key }}">
-                            {{ $gallery['name'] }}
-                        </button>
+            @foreach($galleryImg as $key => $gallery)
+                <button type="button"
+                        class="gallery-filter-btn"
+                        data-filter="{{ $key }}">
+                    {{ $gallery['name'] }}
+                </button>
+            @endforeach
+        </div>
+
+        {{-- Gallery Grid --}}
+        <div class="gallery-custom-grid">
+
+            @foreach($galleryImg as $key => $gallery)
+
+                @if(!empty($gallery['images']))
+                    @foreach($gallery['images'] as $img)
+
+                        <div class="gallery-custom-item"
+                             data-category="{{ $key }}">
+
+                            <a href="{{ url('/public/university/'.$img) }}"
+                               class="gallery-image-link"
+                               data-category="{{ $key }}"
+                               title="{{ $gallery['name'] ?? 'Gallery Image' }}">
+
+                                <img src="{{ url('/public/university/'.$img) }}"
+                                     alt="{{ $gallery['name'] ?? 'Gallery Image' }}"
+                                     loading="lazy">
+
+                                <span class="gallery-image-overlay">
+                                    <i class="fa fa-plus"></i>
+                                </span>
+
+                                <span class="gallery-image-count"></span>
+
+                            </a>
+
+                        </div>
+
                     @endforeach
-                </div>
-                <div class="gallery-custom-grid">
-                    @foreach($galleryImg as $key => $gallery)
-                        @if(!empty($gallery['images']))
-                            @foreach($gallery['images'] as $img)
-                                <div class="gallery-custom-item"
-                                    data-category="{{ $key }}">
-                                    <a href="{{ url('/public/university/'.$img) }}"
-                                    class="gallery-image-link"
-                                    data-category="{{ $key }}">
-                                        <img src="{{ url('/public/university/'.$img) }}"
-                                            alt="{{ $gallery['name'] ?? 'Gallery Image' }}"
-                                            loading="lazy">
-                                        <span class="gallery-image-overlay">
-                                            <i class="fa fa-plus"></i>
-                                        </span>
-                                        <span class="gallery-image-count"></span>
-                                    </a>
-                                </div>
-                            @endforeach
-                        @endif
-                    @endforeach
-                </div>
-            </div>
-        </section>
-        @endif
+                @endif
+
+            @endforeach
+
+        </div>
+
+    </div>
+</section>
+@endif
 
         @include('common.faqs')
 
@@ -2231,4 +2451,23 @@
     <a class="aj-floating-enquire popup-content" href="#lead-generate-popup" aria-label="Enquire now">
         <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Enquire Now
     </a>
+@endsection
+
+@section('scripts')
+    <script>
+        $('#gallerySection .gallery-image-link').magnificPopup({
+            type: 'image',
+            mainClass: 'mfp-zoom-in',
+            removalDelay: 260,
+            gallery: {
+                enabled: true
+            },
+            image: {
+                tError: '<a href="%url%">The image #%curr%</a> could not be loaded.',
+                titleSrc: function (item) {
+                    return item.el.attr('title');
+                }
+            }
+        });
+    </script>
 @endsection
