@@ -372,6 +372,74 @@
             background: #f6f8fc;
         }
 
+        .aju-stats {
+            margin-top: 24px;
+        }
+
+        .aju-stats ul {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 14px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .aju-stats li {
+            position: relative;
+            display: flex;
+            min-width: 0;
+            flex-direction: column;
+            justify-content: center;
+            min-height: 104px;
+            padding: 18px 18px 18px 22px;
+            overflow: hidden;
+            border: 1px solid #e4e9f1;
+            border-radius: 14px;
+            background: #fff;
+            box-shadow: 0 8px 22px rgba(11, 29, 59, .05);
+            text-align: left;
+            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .aju-stats li::before {
+            position: absolute;
+            top: 18px;
+            bottom: 18px;
+            left: 0;
+            width: 3px;
+            border-radius: 0 3px 3px 0;
+            background: var(--aj-red);
+            content: "";
+        }
+
+        .aju-stats li:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 13px 28px rgba(11, 29, 59, .1);
+        }
+
+        .aju-stats li strong {
+            color: var(--aj-navy);
+            font-size: clamp(24px, 3vw, 32px);
+            font-weight: 800;
+            letter-spacing: -.04em;
+            line-height: 1.1;
+        }
+
+        .aju-stats li strong span {
+            color: var(--aj-red);
+        }
+
+        .aju-stats li > span {
+            margin-top: 7px;
+            color: var(--aj-muted);
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: .08em;
+            line-height: 1.4;
+            text-transform: uppercase;
+        }
+
         .aj-about-section .aj-section-heading {
             margin-bottom: 28px;
         }
@@ -677,12 +745,52 @@
         }
 
         .aj-program-card {
-            overflow: hidden;
-            border: 1px solid var(--aj-line);
-            border-radius: 9px;
             background: #fff;
-            box-shadow: 0 5px 16px rgba(11, 29, 59, .04);
-            transition: transform .2s ease, box-shadow .2s ease;
+        }
+
+        .aj-program-table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            color: var(--aj-muted);
+            font-size: 12px;
+            line-height: 1.55;
+        }
+
+        .aj-program-table th,
+        .aj-program-table td {
+            padding: 14px 12px;
+            border: transparent !important;
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        .aj-program-table .aj-program-main-row:last-child td {
+            border-bottom: 0;
+        }
+
+        .aj-program-course-cell {
+            width: 38%;
+        }
+
+        .aj-program-duration-cell,
+        .aj-program-entry-cell {
+            width: 20%;
+        }
+
+        .aj-program-actions-cell {
+            width: 22%;
+        }
+
+        .aj-program-course {
+            display: grid;
+            grid-template-columns: 72px minmax(0, 1fr);
+            grid-template-areas:
+                "image title"
+                "image credential";
+            grid-template-rows: auto auto;
+            align-items: center;
+            gap: 0 12px;
         }
 
         .aj-program-image {
@@ -700,17 +808,6 @@
             object-fit: contain;
         }
 
-        .aj-program-course {
-            display: grid;
-            grid-template-columns: 72px minmax(0, 1fr);
-            grid-template-areas:
-                "image title"
-                "image credential";
-            grid-template-rows: auto auto;
-            align-items: center;
-            gap: 0 12px;
-        }
-
         .aj-program-course h3 {
             grid-area: title;
             min-width: 0;
@@ -726,41 +823,6 @@
 
         .aj-program-course h3 a:hover {
             color: var(--aj-red);
-        }
-
-        .aj-program-table {
-            width: 100%;
-            border-collapse: collapse;
-            table-layout: fixed;
-            color: var(--aj-muted);
-            font-size: 12px;
-            line-height: 1.55;
-        }
-
-        .aj-program-table th,
-        .aj-program-table td {
-            padding: 10px 12px;
-            border-bottom: 1px solid var(--aj-line);
-            border-left: transparent;
-            text-align: left;
-            border-right: transparent;
-            vertical-align: middle;
-        }
-
-        .aj-program-course-cell {
-            width: 38%;
-        }
-
-        .aj-program-duration-cell {
-            width: 20%;
-        }
-
-        .aj-program-entry-cell {
-            width: 20%;
-        }
-
-        .aj-program-actions-cell {
-            width: 22%;
         }
 
         .aj-program-credential {
@@ -789,19 +851,6 @@
             flex: 0 0 14px;
             margin-top: 2px;
             color: var(--aj-red);
-        }
-
-        .aj-program-learning-row th {
-            width: 190px;
-            background: rgba(213, 31, 76, .06);
-            color: var(--aj-red);
-            font-weight: 700;
-            vertical-align: top;
-        }
-
-        .aj-program-learning-row th,
-        .aj-program-learning-row td {
-            border-bottom: 0;
         }
 
         .aj-program-actions {
@@ -1209,6 +1258,19 @@
                 margin-bottom: 28px;
             }
 
+            .aju-stats ul {
+                gap: 10px;
+            }
+
+            .aju-stats li {
+                min-height: 92px;
+                padding: 15px 12px 15px 17px;
+            }
+
+            .aju-stats li strong {
+                font-size: 24px;
+            }
+
             .aj-hero-section {
                 padding: 38px 0 46px !important;
             }
@@ -1286,6 +1348,11 @@
             .aj-program-table .aj-program-main-row {
                 display: grid;
                 grid-template-columns: repeat(2, minmax(0, 1fr));
+                border-bottom: 1px solid var(--aj-line);
+            }
+
+            .aj-program-table .aj-program-main-row:last-child {
+                border-bottom: 0;
             }
 
             .aj-program-table .aj-program-main-row > td {
@@ -1298,10 +1365,6 @@
             .aj-program-table .aj-program-course-cell,
             .aj-program-table .aj-program-actions-cell {
                 grid-column: 1 / -1;
-            }
-
-            .aj-program-table .aj-program-main-row {
-                border-bottom: 1px solid var(--aj-line);
             }
 
             .aj-program-image {
@@ -1326,28 +1389,6 @@
                 flex: 1;
                 padding: 8px;
                 font-size: 11px;
-            }
-
-            .aj-program-table .aj-program-learning-row {
-                display: grid;
-                grid-template-columns: 1fr;
-                border-bottom: 0;
-            }
-
-            .aj-program-table .aj-program-learning-row th,
-            .aj-program-table .aj-program-learning-row td {
-                display: block;
-                width: 100%;
-                padding: 8px 10px;
-                border: 0;
-            }
-
-            .aj-program-table .aj-program-learning-row th {
-                padding-bottom: 2px;
-            }
-
-            .aj-program-table .aj-program-learning-row td {
-                padding-top: 2px;
             }
 
             .aj-floating-enquire {
@@ -1389,12 +1430,12 @@
                         <div class="aj-hero-copy">
                             <span class="aj-eyebrow">In association with SkillVarsity</span>
                             <h1 id="aj-hero-title">{{ $universityTitle }}</h1>
-                            <p>{{ $contentMain->excerpt ?: 'Build a strong academic foundation and practical, industry-ready skills through a university experience designed for your future.' }}</p>
+                            <p>{{ $contentMain->excerpt }}</p>
                             <div class="aj-hero-location">
                                 <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
                                 <span>
                                     <strong>{{ $universityTitle }}</strong>
-                                    <small>{{ $contentMain->location ?: 'Explore programmes, campus life and admissions.' }}</small>
+                                    <small>{{ $contentMain->location }}</small>
                                     <a class="popup-content" href="#lead-generate-popup">Click here to enquire about admission</a>
                                 </span>
                             </div>
@@ -1404,34 +1445,14 @@
                                 <li><i class="fa-solid fa-check" aria-hidden="true"></i> Skill Based Practical training</li>
                             </ul>
                             <div class="aj-recognition-list">
-                                <ul aria-label="University recognitions">
-                                    @if(($contentMain->slug ?? '') === 'arka-jain-university')
-                                        <li><img src="https://placehold.co/50x50" alt="">NAAC 'A' Grade</li>
-                                        <li><img src="https://placehold.co/50x50" alt="">UGC Recognised</li>
-                                        <li><img src="https://placehold.co/50x50" alt="">AICTE</li>
-                                        <li><img src="https://placehold.co/50x50" alt="">BCI</li>
-                                        <li><img src="https://placehold.co/50x50" alt="">PCI</li>
-                                        <li><img src="https://placehold.co/50x50" alt="">AIU Member</li>
-                                    @else
-                                        <li><img src="https://placehold.co/50x50" alt="">University Degree</li>
-                                        <li><img src="https://placehold.co/50x50" alt="">Campus Learning</li>
-                                        <li><img src="https://placehold.co/50x50" alt="">Industry Skills</li>
-                                    @endif
-                                </ul>
+                                {!! $contentMain->university_recognitions !!}
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-6">
                         <div class="aj-hero-visual">
                             <img class="aj-hero-image" src="{{ $heroImage }}" alt="{{ $universityTitle }} campus">
-                            <div class="aj-image-badge aj-image-badge-top">
-                                <i class="fa-solid fa-award" aria-hidden="true"></i>
-                                <span><strong>Recognised University</strong><small>Academic learning and skills</small></span>
-                            </div>
-                            <div class="aj-image-badge aj-image-badge-bottom">
-                                <i class="fa-solid fa-book-open" aria-hidden="true"></i>
-                                <span><strong>{{ $programCount }} Programmes</strong><small>Explore available courses</small></span>
-                            </div>
+                            
                         </div>
                         
                         <div class="text-center mt-5">
@@ -1453,17 +1474,15 @@
 
             <div class="aju-eyebrow">
                 <span class="aju-eyebrow-line"></span>
-                ABOUT ARKA JAIN UNIVERSITY
+                About {{ $universityTitle }}
             </div>
 
             <h2>
-                A Modern University With A
-                <span>Strong Legacy</span>
+                {{ $contentMain->about_title }}
             </h2>
 
             <p>
-                Building futures through academic excellence,
-                innovation and a commitment to quality education.
+                {{ $contentMain->about_short_description }}
             </p>
 
         </div>
@@ -1477,48 +1496,34 @@
                 <div class="aju-intro">
 
                     <h3>
-                        Shaping Education.
-                        <span>Inspiring Generations.</span>
+                       {{ $contentMain->about_sub_title }}
                     </h3>
 
-                    <p>
-                        Arka Jain University is one of the leading universities in East India and the first private university in the entire Kolhan region of Jharkhand (East Singhbhum, West Singhbhum and Saraikela-Kharsawan). It was established by the Jharkhand State Legislature under "The ARKA JAIN University Act" in 2017 and is recognised by the UGC.
-                    </p>
-
-                    <p>
-                        Backed by a 15-year legacy, with JAIN College delivering quality higher education since 2011, AJU holds affiliations and memberships from bodies including AICTE, BCI, PCI, OCI, INC, JNRC, AIU and ASCO India.
-                    </p>
+                    {!! $contentMain->description !!}
 
                 </div>
 
 
                 <!-- STATISTICS -->
                 <div class="aju-stats">
-
-                    <div class="aju-stat-item">
-                        <div class="aju-stat-number">
-                            7,000<span>+</span>
-                        </div>
-                        <div class="aju-stat-label">Students</div>
-                    </div>
-
-                    <div class="aju-stat-item">
-                        <div class="aju-stat-number">40</div>
-                        <div class="aju-stat-label">Programmes</div>
-                    </div>
-
-                    <div class="aju-stat-item">
-                        <div class="aju-stat-number">7</div>
-                        <div class="aju-stat-label">Schools</div>
-                    </div>
-
-                    <div class="aju-stat-item">
-                        <div class="aju-stat-number">
-                            190<span>+</span>
-                        </div>
-                        <div class="aju-stat-label">Faculty</div>
-                    </div>
-
+                    <ul>
+                        <li>
+                            <strong>7,000<span>+</span></strong>
+                            <span>Students</span>
+                        </li>
+                        <li>
+                            <strong>40</strong>
+                            <span>Programmes</span>
+                        </li>
+                        <li>
+                            <strong>7</strong>
+                            <span>Schools</span>
+                        </li>
+                        <li>
+                            <strong>190<span>+</span></strong>
+                            <span>Faculty</span>
+                        </li>
+                    </ul>
                 </div>
 
 
@@ -1537,16 +1542,7 @@
 
                     </div>
 
-                    <ul>
-                        <li>
-                            Ranked 38th Best Private University in the country,
-                            THE WEEK Hansa Research Best Universities Survey 2025.
-                        </li>
-                        <li>
-                            Ranked 52nd Best Private University in the country,
-                            India Today MDRA Best Universities Survey 2024.
-                        </li>
-                    </ul>
+                    {!! $contentMain->university_recent_rankings !!}
                 </div>
 
             </div>
@@ -1557,42 +1553,14 @@
 
                 <div class="aju-glance-header">
                     <div>
-                        <span class="aju-glance-subtitle">DISCOVER AJU</span>
+                        <span class="aju-glance-subtitle">University Overview</span>
                         <h3>At a <span>Glance</span></h3>
                     </div>
                 </div>
 
                 <div class="aju-glance-list">
 
-                    <ol>
-                        <li>
-                            <h4>Rooted in the region</h4>
-                            <p>
-                                One of the leading universities in East India and the first private university in the entire Kolhan region.
-                            </p>
-                        </li>
-
-                        <li>
-                            <h4>Established by law (2017)</h4>
-                            <p>
-                                Set up by the Jharkhand State Legislature under "The ARKA JAIN University Act" and recognised by UGC.
-                            </p>
-                        </li>
-
-                        <li>
-                            <h4>Promoted by a dedicated trust</h4>
-                            <p>
-                                Managed by the ARKA Educational &amp; Cultural Trust, registered with the Registrar of Government of Karnataka.
-                            </p>
-                        </li>
-
-                        <li>
-                            <h4>A legacy of growth</h4>
-                            <p>
-                                A 15-year legacy; JAIN College has delivered quality higher education since 2011.
-                            </p>
-                        </li>
-                    </ol>
+                    {!! $contentMain->university_overviews !!}
 
                 </div>
 
@@ -1611,17 +1579,11 @@
         <!-- Section Heading -->
         <div class="aju-why-heading">
 
-            <span class="aju-why-eyebrow">WHY CHOOSE US</span>
+            <span class="aju-why-eyebrow">Why Choose Us</span>
 
             <h2>
-                Top 6 Reasons To Be A Part Of
-                <strong>Arka Jain University</strong>
+                {!! $contentMain->why_choose_us_title !!}
             </h2>
-
-            <p>
-                A quick scan of what makes AJU distinct: quality, partnerships,
-                standards and outcomes.
-            </p>
 
         </div>
 
@@ -1629,81 +1591,7 @@
         <!-- Top Six Reasons -->
         <div class="aju-reason-grid">
 
-            <ol>
-
-                <li>
-                    <span class="aju-reason-number">01</span>
-
-                    <h4>NAAC 'A' Grade Accreditation</h4>
-
-                    <p>
-                        First NAAC 'A' Grade accredited state private university
-                        in Bihar, Jharkhand and West Bengal (First Cycle).
-                    </p>
-                </li>
-
-
-                <li>
-                    <span class="aju-reason-number">02</span>
-
-                    <h4>Part of the JAIN Group, Bengaluru</h4>
-
-                    <p>
-                        Mentored and guided by NAAC A++ and NIRF Top-100
-                        JAIN (Deemed-to-be-University), Bengaluru.
-                    </p>
-                </li>
-
-
-                <li>
-                    <span class="aju-reason-number">03</span>
-
-                    <h4>60+ MoUs</h4>
-
-                    <p>
-                        International and national MoUs with corporate
-                        and academic partners.
-                    </p>
-                </li>
-
-
-                <li>
-                    <span class="aju-reason-number">04</span>
-
-                    <h4>ISO-certified EOMS 21001:2018</h4>
-
-                    <p>
-                        Quality systems aligned with international
-                        education management standards.
-                    </p>
-                </li>
-
-
-                <li>
-                    <span class="aju-reason-number">05</span>
-
-                    <h4>Outcomes that matter</h4>
-
-                    <p>
-                        2,800+ job offers and 550+ recruiters to date,
-                        with placement assistance for eligible students.
-                    </p>
-                </li>
-
-
-                <li>
-                    <span class="aju-reason-number">06</span>
-
-                    <h4>Recognised by AIU</h4>
-
-                    <p>
-                        A member of the Association of Indian Universities,
-                        so your degree is recognised for higher studies and
-                        employment across India.
-                    </p>
-                </li>
-
-            </ol>
+            {!! $contentMain->why_choose_us_six_points !!}
 
         </div>
 
@@ -1712,43 +1600,11 @@
         <div class="aju-more-reasons">
 
             <div class="aju-why-subheading">
-                <span>07</span>
-                <h3>More reasons students choose AJU</h3>
+                <span>+</span>
+                <h3>More reasons students choose {{ $universityTitle }}</h3>
             </div>
 
-            <ol>
-
-                <li>
-                    <strong>01</strong>
-                    Active, engaging and interdisciplinary curriculum
-                </li>
-
-                <li>
-                    <strong>02</strong>
-                    State-of-the-art campus infrastructure
-                </li>
-
-                <li>
-                    <strong>03</strong>
-                    Encouragement to entrepreneurship and sports
-                </li>
-
-                <li>
-                    <strong>04</strong>
-                    AJU Chapter of Toastmasters International, USA
-                </li>
-
-                <li>
-                    <strong>05</strong>
-                    Communication skills via the Cambridge Communicate App
-                </li>
-
-                <li>
-                    <strong>06</strong>
-                    Community engagement through Rotaract, NCC and NSS
-                </li>
-
-            </ol>
+           {!! $contentMain->more_reasons_to_choose !!}
 
         </div>
 
@@ -1761,29 +1617,7 @@
                 <h3>Campus facilities</h3>
             </div>
 
-            <ol>
-
-                <li>
-                    <strong>01</strong>
-                    <span>Smart Classrooms</span>
-                </li>
-
-                <li>
-                    <strong>02</strong>
-                    <span>Digital Labs</span>
-                </li>
-
-                <li>
-                    <strong>03</strong>
-                    <span>Well-stocked Libraries</span>
-                </li>
-
-                <li>
-                    <strong>04</strong>
-                    <span>Research &amp; Development Cell</span>
-                </li>
-
-            </ol>
+ {!! $contentMain->facilities !!}
 
         </div>
 
@@ -1799,19 +1633,14 @@
 
             <div class="aju-cta-content">
 
-                <span class="aju-cta-eyebrow">YOUR FUTURE STARTS HERE</span>
 
                 <h3>
                     Ready to begin your journey at
-                    <strong>Arka Jain University?</strong>
+                    <strong>{{ $universityTitle }}?</strong>
                 </h3>
 
-                <p>
-                    Take the next step towards academic excellence.
-                    Discover your opportunities and build a future without limits.
-                </p>
 
-                <a class="aju-cta-button js-enquire" href="#">
+                <a class="aju-cta-button js-enquire" href="#lead-generate-popup">
                     Apply for Admission
                     <span>&#8594;</span>
                 </a>
@@ -1827,14 +1656,9 @@
     <div class="container">
 
         <div class="aju-alliance-heading">
-            <span class="aju-alliance-eyebrow">THE SKILLVARSITY × AJU ALLIANCE</span>
-            <h2>One Degree, <span>Two Strengths</span></h2>
-            <p>
-                Arka Jain University provides the academic foundation. SkillVarsity,
-                in association with ICA Edu Skills, adds the practical skills,
-                industry exposure, paid internship and placement support that
-                make graduates job-ready.
-            </p>
+            <span class="aju-alliance-eyebrow">The Skillvarsity & Arka Jain University Alliance</span>
+            <h2>{{ $contentMain->alliance_section_title }}</h2>
+            {!! $contentMain->alliance_section_description !!}
         </div>
 
         <div class="aju-alliance-partners">
@@ -1855,27 +1679,17 @@
                         <i class="fa-solid fa-graduation-cap"></i>
                     </span>
                     <div>
-                        <h3>Arka Jain University</h3>
+                        <h3>{{ $universityTitle }}</h3>
                         <p class="aju-partner-location">
                             <i class="fa-solid fa-location-dot"></i>
-                            Jamshedpur, Jharkhand
+                            {{ $contentMain->short_location }}
                         </p>
                     </div>
                 </div>
 
                 <div class="aju-partner-divider"></div>
 
-                <ol>
-                    <li>
-                        <span>NAAC 'A', UGC, AICTE, BCI and PCI recognition</span>
-                    </li>
-                    <li>
-                        <span>Campus, faculty and academic governance</span>
-                    </li>
-                    <li>
-                        <span>Convocation and alumni network</span>
-                    </li>
-                </ol>
+                {!! $contentMain->university_highlights !!}
             </article>
 
             <!-- Plus Connector -->
@@ -1929,132 +1743,131 @@
 <section class="aju-tools-section">
 
     <div class="aju-tools-heading">
-        <span class="aju-tools-eyebrow">HANDS-ON FROM DAY ONE</span>
+        <span class="aju-tools-eyebrow">Hands-on Tools</span>
 
-        <h2>Industry Tools You Will <span>Master</span></h2>
+        <h2>{{ $contentMain->tools_section_title }}</h2>
 
         <p>
-            Your training is built around the software that finance and
-            business teams use every day.
+            {{ $contentMain->tools_section_description }}
         </p>
     </div>
 
     <div class="aju-tools-slider">
 
-        <div class="aju-tools-track">
+        <ul>
 
             <!-- FIRST SET -->
-            <div class="aju-tool-card">
+            <li>
                 <img src="https://cdn.simpleicons.org/microsoftexcel/217346"
                      alt="Microsoft Excel">
-                <span>Microsoft Excel</span>
-            </div>
+                <strong>Microsoft Excel</strong>
+            </li>
 
-            <div class="aju-tool-card">
+            <li>
                 <img src="https://cdn.simpleicons.org/zoho/EA4335"
                      alt="Zoho">
-                <span>Zoho Books</span>
-            </div>
+                <strong>Zoho Books</strong>
+            </li>
 
-            <div class="aju-tool-card">
+            <li>
                 <img src="https://cdn.simpleicons.org/sap/0FA6D6"
                      alt="SAP">
-                <span>SAP</span>
-            </div>
+                <strong>SAP</strong>
+            </li>
 
-            <div class="aju-tool-card">
+            <li>
                 <img src="https://cdn.simpleicons.org/powerbi/F2C811"
                      alt="Power BI">
-                <span>Power BI</span>
-            </div>
+                <strong>Power BI</strong>
+            </li>
 
-            <div class="aju-tool-card">
+            <li>
                 <img src="https://cdn.simpleicons.org/tableau/5C6692"
                      alt="Tableau">
-                <span>Tableau</span>
-            </div>
+                <strong>Tableau</strong>
+            </li>
 
-            <div class="aju-tool-card">
+            <li>
                 <img src="https://cdn.simpleicons.org/mysql/4479A1"
                      alt="MySQL">
-                <span>MySQL</span>
-            </div>
+                <strong>MySQL</strong>
+            </li>
 
-            <div class="aju-tool-card">
+            <li>
                 <img src="https://cdn.simpleicons.org/sap/0FA6D6"
                      alt="SAP FICO">
-                <span>SAP FICO</span>
-            </div>
+                <strong>SAP FICO</strong>
+            </li>
 
-            <div class="aju-tool-card">
-                <span class="aju-cleartax-mark">●</span>
-                <span>ClearTax</span>
-            </div>
+            <li>
+                <strong class="aju-cleartax-mark" aria-hidden="true">●</strong>
+                <strong>ClearTax</strong>
+            </li>
 
-            <div class="aju-tool-card">
+            <li>
                 <img src="https://cdn.simpleicons.org/pandas/150458"
                      alt="Pandas">
-                <span>Pandas</span>
-            </div>
+                <strong>Pandas</strong>
+            </li>
 
-            <div class="aju-tool-card">
-                <span class="aju-tally-mark">T</span>
-                <span>TallyPrime</span>
-            </div>
+            <li>
+                <strong class="aju-tally-mark" aria-hidden="true">T</strong>
+                <strong>TallyPrime</strong>
+            </li>
 
 
             <!-- DUPLICATE SET FOR CONTINUOUS SLIDING -->
-            <div class="aju-tool-card" aria-hidden="true">
+            <li aria-hidden="true">
                 <img src="https://cdn.simpleicons.org/microsoftexcel/217346" alt="">
-                <span>Microsoft Excel</span>
-            </div>
+                <strong>Microsoft Excel</strong>
+            </li>
 
-            <div class="aju-tool-card" aria-hidden="true">
+            <li aria-hidden="true">
                 <img src="https://cdn.simpleicons.org/zoho/EA4335" alt="">
-                <span>Zoho Books</span>
-            </div>
+                <strong>Zoho Books</strong>
+            </li>
 
-            <div class="aju-tool-card" aria-hidden="true">
+            <li aria-hidden="true">
                 <img src="https://cdn.simpleicons.org/sap/0FA6D6" alt="">
-                <span>SAP</span>
-            </div>
+                <strong>SAP</strong>
+            </li>
 
-            <div class="aju-tool-card" aria-hidden="true">
+            <li aria-hidden="true">
                 <img src="https://cdn.simpleicons.org/powerbi/F2C811" alt="">
-                <span>Power BI</span>
-            </div>
+                <strong>Power BI</strong>
+            </li>
 
-            <div class="aju-tool-card" aria-hidden="true">
+            <li aria-hidden="true">
                 <img src="https://cdn.simpleicons.org/tableau/5C6692" alt="">
-                <span>Tableau</span>
-            </div>
+                <strong>Tableau</strong>
+            </li>
 
-            <div class="aju-tool-card" aria-hidden="true">
+            <li aria-hidden="true">
                 <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="">
-                <span>MySQL</span>
-            </div>
+                <strong>MySQL</strong>
+            </li>
 
-            <div class="aju-tool-card" aria-hidden="true">
+            <li aria-hidden="true">
                 <img src="https://cdn.simpleicons.org/sap/0FA6D6" alt="">
-                <span>SAP FICO</span>
-            </div>
+                <strong>SAP FICO</strong>
+            </li>
 
-            <div class="aju-tool-card" aria-hidden="true">
-                <span class="aju-cleartax-mark">●</span>
-                <span>ClearTax</span>
-            </div>
+            <li aria-hidden="true">
+                <strong class="aju-cleartax-mark" aria-hidden="true">●</strong>
+                <strong>ClearTax</strong>
+            </li>
 
-            <div class="aju-tool-card" aria-hidden="true">
+            <li aria-hidden="true">
                 <img src="https://cdn.simpleicons.org/pandas/150458" alt="">
-                <span>Pandas</span>
-            </div>
+                <strong>Pandas</strong>
+            </li>
 
-            <div class="aju-tool-card" aria-hidden="true">
-                <span class="aju-tally-mark">T</span>
-                <span>TallyPrime</span>
-            </div>
+            <li aria-hidden="true">
+                <strong class="aju-tally-mark" aria-hidden="true">T</strong>
+                <strong>TallyPrime</strong>
+            </li>
 
-        </div>
+        </ul>
 
     </div>
 
@@ -2064,8 +1877,8 @@
     <div class="container">
         <div class="aj-section-heading">
             <span class="aj-eyebrow">Course details</span>
-            <h2 id="aj-programmes-title">Explore Programmes Offered by the <span>Alliance</span></h2>
-            <p>Choose a programme that combines university learning with practical skills and career preparation.</p>
+            <h2 id="aj-programmes-title">{{ $contentMain->course_details_title }}</h2>
+            <p>{{ $contentMain->course_details_description }}</p>
         </div>
         <div class="row g-3">
             <div class="col-12">
@@ -2081,7 +1894,7 @@
                             </tr>
                         </thead>
                         <tbody>
-                            <tr class="aj-program-main-row">
+                            <tr class="aj-program-main-row border-bottom">
                                 <td class="aj-program-course-cell">
                                     <header class="aj-program-course">
                                         <span class="aj-program-image">
@@ -2110,7 +1923,7 @@
                                     </nav>
                                 </td>
                             </tr>
-                            <tr class="aj-program-main-row">
+                            <tr class="aj-program-main-row border-bottom">
                                 <td class="aj-program-course-cell">
                                     <header class="aj-program-course">
                                         <span class="aj-program-image">
@@ -2154,11 +1967,10 @@
         <div class="aju-career-heading">
             <span class="aju-career-eyebrow">Career Opportunities</span>
 
-            <h2>Where These Degrees Can <span>Take You</span></h2>
+            <h2>{{ $contentMain->career_opportunities_title }}</h2>
 
             <p>
-                Finance and business skills open a wide range of roles across
-                banking, corporate finance, fintech and analytics.
+                {{ $contentMain->career_opportunities_description }}
             </p>
         </div>
 
@@ -2168,24 +1980,11 @@
             <div class="aju-career-roles-area">
 
                 <div class="aju-career-subheading">
-                    <span>01 / CAREER PATHS</span>
+                    <span>CAREER PATHS</span>
                     <h3>Explore Your Career Possibilities</h3>
                 </div>
 
-                <ul>
-                    <li>Accountant</li>
-                    <li>Financial Analyst</li>
-                    <li>Portfolio Manager</li>
-                    <li>Tax Consultant</li>
-                    <li>Banker</li>
-                    <li>Credit Analyst</li>
-                    <li>Investment Analyst</li>
-                    <li>Auditor</li>
-                    <li>AI Finance Specialist</li>
-                    <li>ERP Executive</li>
-                    <li>FinTech Executive</li>
-                    <li>Entrepreneur</li>
-                </ul>
+{!! $contentMain->career_roles !!}
 
             </div>
 
@@ -2197,19 +1996,12 @@
                 </h3>
 
                 <p>
-                    Employers hire for what you can do on day one.
-                    These programs pair the degree with the tools and
-                    exposure that get you ready.
+                    {{ $contentMain->skills_descriptions }}
                 </p>
 
                 <div class="aju-career-note-divider"></div>
 
-                <ul>
-                    <li>Hands-on training on real financial software</li>
-                    <li>Live projects, guest lectures and workshops</li>
-                    <li>Data analysis and digital commerce exposure</li>
-                    <li>Analytical, problem-solving and leadership skills</li>
-                </ul>
+                {!! $contentMain->job_skills_points !!}
             </div>
 
         </div>
@@ -2221,148 +2013,62 @@
         <div class="row justify-content-lg-between justify-content-center align-items-center">
             <div class="col-lg-8 col-12">
                 <div class="title-area text-center text-lg-start">
-                    <span class="sub-title text-anim">CAMPUS LIFE</span>
-                    <h2 class="sec-title text-anim2">Campus Life</h2>
-                </div>
-            </div>
-            <div class="col-auto align-self-end">
-                <div class="sec-btn wow fadeInUp" data-wow-delay=".3s">
-                    <a href="{{ route('page', 'gallery')}}" class="th-btn th-icon">Explore All </a>
+                    <span class="sub-title text-anim">Campus Life</span>
+                    <h2 class="sec-title text-anim2">A Living Campus, Inside And Outside Class</h2>
                 </div>
             </div>
         </div>
-        <div class="slider-area">
-            <div class="swiper th-slider campus-slider1" id="campusSlider1"
-                data-slider-options='{"breakpoints": {"0":{"slidesPerView": 1},"575":{"slidesPerView": 2},"768": {"slidesPerView":3}, "1199":   {"slidesPerView": 4}},"slidesPerView" :"4","loop": "true","autoplay" : "false"}'>
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <div class="campus-card style2">
-                            <div class="box-thumb">
-                                <img src="{{ url('assets/frontend/img/gallery-7.webp') }}"" alt=" Icon">
-                            </div>
-                            <div class="campus-content">
-                                <a href="{{ url('assets/frontend/img/gallery-7.webp') }}"" class=" popup-image">
-                                    <i class="fa-light fa-plus"></i>
-                                </a>
-                            </div>
-                            <div class="box-title-wrap">
-                                <h3 class="box-title"><a href="javascript:void(0)">Library</a></h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="campus-card style2">
-                            <div class="box-thumb">
-                                <img src="{{ url('assets/frontend/img/gallery-6.webp') }}"" alt=" Icon">
-                            </div>
-                            <div class="campus-content">
-                                <a href="{{ url('assets/frontend/img/gallery-6.webp') }}"" class=" popup-image">
-                                    <i class="fa-light fa-plus"></i>
-                                </a>
-                            </div>
-                            <div class="box-title-wrap">
-                                <h3 class="box-title"><a href="javascript:void(0)">Library</a></h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="campus-card style2">
-                            <div class="box-thumb">
-                                <img src="{{ url('assets/frontend/img/gallery-1.webp') }}"" alt=" Icon">
-                            </div>
-                            <div class="campus-content">
-                                <a href="{{ url('assets/frontend/img/gallery-1.webp') }}"" class=" popup-image">
-                                    <i class="fa-light fa-plus"></i>
-                                </a>
-                            </div>
-                            <div class="box-title-wrap">
-                                <h3 class="box-title"><a href="javascript:void(0)">Library</a></h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="campus-card style2">
-                            <div class="box-thumb">
-                                <img src="{{ url('assets/frontend/img/gallery-2.webp') }}"" alt=" Icon">
-                            </div>
-                            <div class="campus-content">
-                                <a href="{{ url('assets/frontend/img/gallery-2.webp') }}"" class=" popup-image">
-                                    <i class="fa-light fa-plus"></i>
-                                </a>
-                            </div>
-                            <div class="box-title-wrap">
-                                <h3 class="box-title"><a href="javascript:void(0)">Library</a></h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="campus-card style2">
-                            <div class="box-thumb">
-                                <img src="{{ url('assets/frontend/img/gallery-3.webp') }}"" alt=" Icon">
-                            </div>
-                            <div class="campus-content">
-                                <a href="{{ url('assets/frontend/img/gallery-4.webp') }}"" class=" popup-image">
-                                    <i class="fa-light fa-plus"></i>
-                                </a>
-                            </div>
-                            <div class="box-title-wrap">
-                                <h3 class="box-title"><a href="javascript:void(0)">Library</a></h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="campus-card style2">
-                            <div class="box-thumb">
-                                <img src="{{ url('assets/frontend/img/gallery-5.webp') }}"" alt=" Icon">
-                            </div>
-                            <div class="campus-content">
-                                <a href="{{ url('assets/frontend/img/gallery-6.webp') }}"" class=" popup-image">
-                                    <i class="fa-light fa-plus"></i>
-                                </a>
-                            </div>
-                            <div class="box-title-wrap">
-                                <h3 class="box-title"><a href="javascript:void(0)">Library</a></h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="campus-card style2">
-                            <div class="box-thumb">
-                                <img src="{{ url('assets/frontend/img/gallery-7.webp') }}"" alt=" Icon">
-                            </div>
-                            <div class="campus-content">
-                                <a href="{{ url('assets/frontend/img/gallery-7.webp') }}"" class=" popup-image">
-                                    <i class="fa-light fa-plus"></i>
-                                </a>
-                            </div>
-                            <div class="box-title-wrap">
-                                <h3 class="box-title"><a href="javascript:void(0)">Library</a></h3>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="swiper-slide">
-                        <div class="campus-card style2">
-                            <div class="box-thumb">
-                                <img src="{{ url('assets/frontend/img/gallery-8.webp') }}"" alt=" Icon">
-                            </div>
-                            <div class="campus-content">
-                                <a href="{{ url('assets/frontend/img/gallery-8.webp') }}"" class=" popup-image">
-                                    <i class="fa-light fa-plus"></i>
-                                </a>
-                            </div>
-                            <div class="box-title-wrap">
-                                <h3 class="box-title"><a href="javascript:void(0)">Library</a></h3>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <button data-slider-prev="#campusSlider1" class="slider-arrow style2 slider-prev">
-                <img src="{{ url('assets/frontend/img/icon/left-icon.svg') }}"" alt=" Stadum" class="th-arrow">
-            </button>
-            <button data-slider-next="#campusSlider1" class="slider-arrow style2 slider-next">
-                <img src="{{ url('assets/frontend/img/icon/right-icon.svg') }}"" alt=" Stadum" class="th-arrow">
-            </button>
+        <div class="campus-gallery">
+            <ul>
+                <li>
+                    <a class="campus-card-5 popup-image" href="{{ url('assets/frontend/img/gallery-1.webp') }}">
+                        <img src="{{ url('assets/frontend/img/gallery-1.webp') }}" alt="Campus gallery photo 01" loading="lazy">
+                        <strong>Campus Life 01</strong>
+                    </a>
+                </li>
+                <li>
+                    <a class="campus-card-5 popup-image" href="{{ url('assets/frontend/img/gallery-2.webp') }}">
+                        <img src="{{ url('assets/frontend/img/gallery-2.webp') }}" alt="Campus gallery photo 02" loading="lazy">
+                        <strong>Campus Life 02</strong>
+                    </a>
+                </li>
+                <li>
+                    <a class="campus-card-5 popup-image" href="{{ url('assets/frontend/img/gallery-3.webp') }}">
+                        <img src="{{ url('assets/frontend/img/gallery-3.webp') }}" alt="Campus gallery photo 03" loading="lazy">
+                        <strong>Campus Life 03</strong>
+                    </a>
+                </li>
+                <li>
+                    <a class="campus-card-5 popup-image" href="{{ url('assets/frontend/img/gallery-4.webp') }}">
+                        <img src="{{ url('assets/frontend/img/gallery-4.webp') }}" alt="Campus gallery photo 04" loading="lazy">
+                        <strong>Campus Life 04</strong>
+                    </a>
+                </li>
+                <li>
+                    <a class="campus-card-5 popup-image" href="{{ url('assets/frontend/img/gallery-5.webp') }}">
+                        <img src="{{ url('assets/frontend/img/gallery-5.webp') }}" alt="Campus gallery photo 05" loading="lazy">
+                        <strong>Campus Life 05</strong>
+                    </a>
+                </li>
+                <li>
+                    <a class="campus-card-5 popup-image" href="{{ url('assets/frontend/img/gallery-6.webp') }}">
+                        <img src="{{ url('assets/frontend/img/gallery-6.webp') }}" alt="Campus gallery photo 06" loading="lazy">
+                        <strong>Campus Life 06</strong>
+                    </a>
+                </li>
+                <li>
+                    <a class="campus-card-5 popup-image" href="{{ url('assets/frontend/img/gallery-7.webp') }}">
+                        <img src="{{ url('assets/frontend/img/gallery-7.webp') }}" alt="Campus gallery photo 07" loading="lazy">
+                        <strong>Campus Life 07</strong>
+                    </a>
+                </li>
+                <li>
+                    <a class="campus-card-5 popup-image" href="{{ url('assets/frontend/img/gallery-8.webp') }}">
+                        <img src="{{ url('assets/frontend/img/gallery-8.webp') }}" alt="Campus gallery photo 08" loading="lazy">
+                        <strong>Campus Life 08</strong>
+                    </a>
+                </li>
+            </ul>
         </div>
     </div>
 </section>
@@ -2371,25 +2077,13 @@
     <div class="container">
         <div class="aj-section-heading text-lg-start mx-lg-0">
             <span class="aj-eyebrow">Internship &amp; placement support</span>
-            <h2 id="aj-internship-title">Earn While You Learn, Then Step Into a Career</h2>
-            <p class="mx-lg-0">Build workplace confidence through experience, preparation and career support alongside your degree.</p>
+            <h2 id="aj-internship-title">{{ $contentMain->internship_section_title }}</h2>
+            <p class="mx-lg-0">{{ $contentMain->internship_section_description }}</p>
         </div>
         <div class="row g-3">
             <div class="col-12">
-                <ul>
-                    <li>
-                        <h3>Paid Internship</h3>
-                        <p>Gain practical experience through internship opportunities and live corporate projects.</p>
-                    </li>
-                    <li>
-                        <h3>Pre-Placement Training</h3>
-                        <p>Prepare with interview practice, career mentorship and workplace-readiness training.</p>
-                    </li>
-                    <li>
-                        <h3>Placement Assistance</h3>
-                        <p>Access support to connect with recruiters and explore relevant opportunities.</p>
-                    </li>
-                </ul>
+               {!! $contentMain->internship_section_details !!}
+
             </div>
         </div>
         <div class="aj-recruiters">
@@ -2479,10 +2173,10 @@
 
         <section class="aj-apply-section" id="aj-apply" aria-labelledby="aj-apply-title">
             <div class="container">
-                <span class="aj-eyebrow">Start your application</span>
-                <h2 id="aj-apply-title">Take the First Step Toward a Job-Ready Degree</h2>
-                <p>Speak with a SkillVarsity career counsellor about {{ $universityTitle }}, available programmes, internships and career support.</p>
-                <a class="aj-button popup-content" href="#lead-generate-popup">Talk to a Career Advisor <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            
+                <h2 id="aj-apply-title">{{ $contentMain->cta_title }}</h2>
+                <p>{{ $contentMain->cta_description }}.</p>
+                <a class="aj-button popup-content" href="#lead-generate-popup">{{ $contentMain->final_cta_button }} <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
             </div>
         </section>
     </main>
