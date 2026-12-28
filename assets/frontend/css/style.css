@@ -39599,7 +39599,7 @@ ul.more-sub-menu.sub-menu {
 /* SECTION HEADING */
 
 .aju-about-section .aju-about-heading {
-    max-width: 750px;
+    max-width: 950px;
     margin: 0 auto 60px;
     text-align: center;
 }
@@ -39609,17 +39609,11 @@ ul.more-sub-menu.sub-menu {
     align-items: center;
     gap: 12px;
     color: #d3224d;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 2px;
+    font-size: 15px;
+    font-weight: 600;
     margin-bottom: 17px;
 }
 
-.aju-about-section .aju-eyebrow-line {
-    width: 32px;
-    height: 2px;
-    background: #d3224d;
-}
 
 .aju-about-section .aju-about-heading h2 {
     color: #17172d;
@@ -39823,9 +39817,8 @@ ul.more-sub-menu.sub-menu {
 .aju-about-section .aju-glance-subtitle {
     display: inline-block;
     color: #d3224d;
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 2px;
+    font-size: 15px;
+    font-weight: 600;
     margin-bottom: 8px;
 }
 
@@ -40335,9 +40328,8 @@ ul.more-sub-menu.sub-menu {
 .aju-why-section .aju-why-eyebrow {
     display: inline-block;
     color: #d3224d;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 2px;
+    font-size: 15px;
+    font-weight: 600;
     margin-bottom: 15px;
 }
 
@@ -40962,10 +40954,9 @@ ul.more-sub-menu.sub-menu {
     display: inline-block;
     margin-bottom: 15px;
     color: #d3224d;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: capitalize;
 }
 
 .aju-alliance-heading h2 {
@@ -41739,10 +41730,9 @@ ul.more-sub-menu.sub-menu {
 .aju-career-eyebrow {
     display: inline-block;
     color: #d3224d;
-    font-size: 12px;
-    font-weight: 700;
-    letter-spacing: 2px;
-    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 600;
+    text-transform: capitalize;
     margin-bottom: 13px;
 }
 

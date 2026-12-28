@@ -38,20 +38,13 @@
             gap: 8px;
             margin-bottom: 12px;
             color: var(--aj-red);
-            font-size: 11px;
-            font-weight: 800;
-            letter-spacing: .14em;
+            font-size: 16px;
+            font-weight: 600;
             line-height: 1.5;
-            text-transform: uppercase;
+            text-transform: capitalize;
         }
 
-        .aj-university-page .aj-eyebrow::before {
-            width: 22px;
-            height: 2px;
-            background: currentColor;
-            content: "";
-        }
-
+        
         .aj-university-page .aj-section-heading h2 {
             margin: 0 0 12px;
             font-size: clamp(28px, 3.7vw, 42px);
