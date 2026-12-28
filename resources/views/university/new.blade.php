@@ -1640,7 +1640,7 @@
                 </h3>
 
 
-                <a class="aju-cta-button js-enquire" href="#lead-generate-popup">
+                <a class="aju-cta-button js-enquire popup-content" href="#lead-generate-popup">
                     Apply for Admission
                     <span>&#8594;</span>
                 </a>
@@ -2112,7 +2112,7 @@
     </div>
 </section>
 
-        <section class="aj-faq-section" id="aj-faq" aria-labelledby="aj-faq-title">
+        <!-- <section class="aj-faq-section" id="aj-faq" aria-labelledby="aj-faq-title">
             <div class="container">
                 <div class="aj-section-heading">
                     <span class="aj-eyebrow">Frequently asked questions</span>
@@ -2169,7 +2169,10 @@
                     </div>
                 </div>
             </div>
-        </section>
+        </section> -->
+
+
+        @include('common.faqs')
 
         <section class="aj-apply-section" id="aj-apply" aria-labelledby="aj-apply-title">
             <div class="container">
