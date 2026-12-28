@@ -125,6 +125,8 @@
 
     <script src="{{ url('assets/frontend/js/main.js') }}"></script>
 
+    @yield('scripts')
+
 </body>
 
 

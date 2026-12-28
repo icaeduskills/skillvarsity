@@ -181,7 +181,7 @@
                 <div class="col-xl-6 col-md-6">
                     <div class="service-card">
                         <div class="box-content">
-                            <h3 class="box-title"><a href="research-details.html">Commitment</a></h3>
+                            <h3 class="box-title">Commitment</h3>
                             <p class="box-text">We are dedicated to bridge the gap between academics and industry by
                                 delivering education that leads to employability.</p>
                         </div>
@@ -196,7 +196,7 @@
                 <div class="col-xl-6 col-md-6">
                     <div class="service-card">
                         <div class="box-content">
-                            <h3 class="box-title"><a href="research-details.html">Experience</a></h3>
+                            <h3 class="box-title">Experience</h3>
                             <p class="box-text">Backed by ICA’s 25+ years of expertise, we’ve helped 6000+ students achieve
                                 their dream careers.</p>
                         </div>
@@ -211,7 +211,7 @@
                 <div class="col-xl-6 col-md-6">
                     <div class="service-card">
                         <div class="box-content">
-                            <h3 class="box-title"><a href="research-details.html">Relevance</a></h3>
+                            <h3 class="box-title">Relevance</h3>
                             <p class="box-text">Our curriculum is designed around current industry demands, ensuring
                                 students learn what truly matters.</p>
                         </div>
@@ -226,7 +226,7 @@
                 <div class="col-xl-6 col-md-6">
                     <div class="service-card">
                         <div class="box-content">
-                            <h3 class="box-title"><a href="research-details.html">Support</a></h3>
+                            <h3 class="box-title">Support</h3>
                             <p class="box-text">From hands-on mentorship to internships and placement assistance, we are
                                 with our students every step of the way.</p>
                         </div>

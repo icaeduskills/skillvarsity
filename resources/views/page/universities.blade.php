@@ -20,385 +20,281 @@
         </div>
     </div>
 
-    <section class="section-all-courses">
-        <div class="container th-container4">
-            <div class="row justify-content-center">
+    @php
+        $directoryDetails = config('university-directory.details', []);
+        $directoryStates = $universities->pluck('state')->filter()->unique()->sort();
+        $directoryCourseIds = $universities->flatMap(function ($university) {
+            $ids = json_decode($university->courses, true);
 
-                <div class="col-lg-8 my-4">
-                    @foreach($universities as $key => $university)
-                        <div class="university-card">
-                            <!-- Left: Image -->
-                            <div class="card-image">
-                                <img src="{{ (($university->featured_image !== null)) ? getSizedImage($university->featured_image) : '' }}"
-                                    alt="{{$university->name}}" />
-                            </div>
-                            <!-- Middle: Content -->
-                            <div class="card-content">
-                                <!-- Star Rating -->
-                                <div class="rating-star">
-                                    <div class="stars">
-                                        <i class="ri-star-fill"></i>
-                                        <i class="ri-star-fill"></i>
-                                        <i class="ri-star-fill"></i>
-                                        <i class="ri-star-fill"></i>
-                                        <i class="ri-star-half-fill"></i>
-                                    </div>
-                                    <span class="rating-text">(3.5/5 Ratings)</span>
-                                </div>
-                                <!-- University Name -->
-                                <h2 class="university-name">
-                                    <a href="{{  route('university', $university->slug) }}">{{$university->name}}</a>
-                                </h2>
-                                <!-- Info Pills Row 1 -->
-                                <div class="info-pills">
-                                    <span class="pill">
-                                        <i class="ri-map-pin-2-line"></i> {{$university->city}}, {{$university->state}}
-                                    </span>
-                                    <span class="pill">
-                                        <i class="ri-building-2-line"></i> Private
-                                    </span>
-                                </div>
+            return is_array($ids) ? $ids : [];
+        })->unique();
+        $directoryCourses = $courses->whereIn('id', $directoryCourseIds)->sortBy('name');
+        $directoryUniversityCount = $universities->count();
+        $directoryModeCounts = $universities->countBy(function ($university) use ($directoryDetails) {
+            return strtolower($directoryDetails[$university->slug]['mode'] ?? '');
+        });
+    @endphp
 
-                                <!-- Info Pills Row 2 -->
-                                <div class="info-pills">
-                                    <span class="pill">
-                                        <i class="ri-medal-line"></i> 3 Scholarship
-                                    </span>
-                                    <span class="pill">
-                                        <i class="ri-book-2-line"></i> 4 Courses
-                                    </span>
-                                </div>
+    <main class="uni-directory">
+        <section class="ud-directory" aria-label="Partner university directory">
+            <div class="ud-wrap ud-layout">
+                <div class="ud-listing">
+                    <div class="ud-list-head">
+                        <h2 id="ud-result-count" role="status" aria-live="polite">
+                            {{ $directoryUniversityCount }} {{ \Illuminate\Support\Str::plural('university', $directoryUniversityCount) }}
+                        </h2>
+                        <!-- <div class="ud-tabs" role="group" aria-label="Filter by learning mode">
+                            <button type="button" data-filter="all" aria-pressed="true">All ({{ $directoryUniversityCount }})</button>
+                            <button type="button" data-filter="classroom" aria-pressed="false">Classroom ({{ $directoryModeCounts->get('classroom', 0) }})</button>
+                            <button type="button" data-filter="online" aria-pressed="false">Online ({{ $directoryModeCounts->get('online', 0) }})</button>
+                        </div> -->
+                    </div>
 
-                                <!-- Bottom Tags -->
-                                <div class="tags-row">
-                                    <span class="tag">
-                                        <i class="ri-global-line"></i> IELTS, TOEFL, +2
-                                    </span>
-                                    <span class="tag">
-                                        <i class="ri-money-rupee-circle-line"></i> FEE: ₹20.11 L – 40.88 L
-                                    </span>
-                                </div>
-
-                            </div>
-
-                            <!-- Right: Action Buttons -->
-                            <div class="card-actions">
-                                <a href="#lead-generate-popup" class="action-btn popup-content">
-                                    <i class="ri-file-text-line"></i> Brochure
+                    <div class="ud-cards" id="ud-cards">
+                        @foreach ($universities as $university)
+                            @php
+                                $universityCourseIds = json_decode($university->courses, true);
+                                $universityCourseIds = is_array($universityCourseIds) ? $universityCourseIds : [];
+                                $universityCourses = $directoryCourses->whereIn('id', $universityCourseIds);
+                                $universityImage = $university->featured_image ? getSizedImage($university->featured_image) : false;
+                                $universityDetails = $directoryDetails[$university->slug] ?? [];
+                                $directoryMode = strtolower($universityDetails['mode'] ?? '');
+                                $displayLocation = $universityDetails['location'] ?? ($university->location ?: collect([$university->city, $university->state])->filter()->implode(', ') ?: 'Location not listed');
+                                $displayProgrammes = collect($universityDetails['programmes'] ?? $universityCourses->pluck('name')->all());
+                                $programCount = $displayProgrammes->count();
+                                $searchText = strtolower(implode(' ', array_filter([
+                                    $university->name,
+                                    $university->city,
+                                    $university->state,
+                                    $displayLocation,
+                                    $universityDetails['mode'] ?? '',
+                                    strip_tags($university->excerpt ?? ''),
+                                    $displayProgrammes->implode(' '),
+                                    collect($universityDetails['credentials'] ?? [])->pluck('label')->implode(' '),
+                                ])));
+                            @endphp
+                            <article
+                                class="ud-card"
+                                data-mode="{{ $directoryMode }}"
+                                data-state="{{ strtolower($university->state ?? '') }}"
+                                data-programmes="{{ implode(',', $universityCourses->pluck('id')->all()) }}"
+                                data-search="{{ $searchText }}"
+                            >
+                                <a class="ud-photo" href="{{ route('university', $university->slug) }}" aria-label="Explore {{ $university->name }}">
+                                    @if ($universityImage)
+                                        <img src="{{ $universityImage }}" alt="{{ $university->name }} campus" loading="lazy" width="320" height="240">
+                                        <span class="ud-photo-placeholder" hidden>
+                                            <i class="ri-building-4-line" aria-hidden="true"></i>
+                                            Campus photograph unavailable<br>{{ $university->name }}
+                                        </span>
+                                    @else
+                                        <span class="ud-photo-placeholder">
+                                            <i class="ri-building-4-line" aria-hidden="true"></i>
+                                            {{ $university->name }}
+                                        </span>
+                                    @endif
                                 </a>
-                                <a href="#lead-generate-popup" class="action-btn popup-content">
-                                    <i class="ri-headphone-line"></i> Talk to Expert
-                                </a>
-                            </div>
-                        </div>
-                    @endforeach
-                </div>
-                <div class="col-xl-3 my-4">
-                    <div class="side-wrapper">
-                        <aside class="sidebar-area">
-                            <div class="widget-shell">
-                                <div class="widget-header-bar">
-                                    <i class="ri-building-4-line"></i>
-                                    <h3 class="widget-header-title">Select Course</h3>
-                                </div>
-                                <div class="widget-body-wrap">
-                                    <div class="dropdown-field-wrap">
-                                        <div class="dropdown-field-label">
-                                            <i class="ri-school-line"></i>
-                                            Select Course
+
+                                <div class="ud-card-main">
+                                    <div class="ud-mode-line">
+                                        @if ($directoryMode)
+                                            <span class="ud-mode {{ $directoryMode }}">
+                                                <i class="{{ $directoryMode === 'online' ? 'ri-global-line' : 'ri-building-4-line' }}" aria-hidden="true"></i>
+                                                {{ $directoryMode === 'online' ? 'Online learning' : 'Classroom training' }}
+                                            </span>
+                                            <span class="ud-dot" aria-hidden="true"></span>
+                                        @endif
+                                        <span>{{ $university->state ?: $university->city ?: 'Location not listed' }}</span>
+                                    </div>
+                                    <h3 class="ud-card-title">
+                                        <a href="{{ route('university', $university->slug) }}">{{ $university->name }}</a>
+                                    </h3>
+                                    <p class="ud-address">
+                                        <i class="ri-map-pin-2-line" aria-hidden="true"></i>
+                                        <span>{{ $displayLocation }}<span class="sr-only">, India</span></span>
+                                    </p>
+                                    @if ($university->excerpt)
+                                        <p class="ud-excerpt">{{ strip_tags($university->excerpt) }}</p>
+                                    @endif
+                                    <p class="ud-programs-heading">
+                                        <i class="ri-book-2-line" aria-hidden="true"></i>
+                                        <span><strong>{{ $programCount }} {{ \Illuminate\Support\Str::plural('degree programme', $programCount) }}</strong> with SkillVarsity</span>
+                                    </p>
+                                    <p class="ud-program-names">
+                                        @forelse ($displayProgrammes as $programme)
+                                            @if (!$loop->first)<span class="ud-program-separator">·</span>@endif
+                                            {{ $programme }}
+                                        @empty
+                                            <span>No programmes are currently listed.</span>
+                                        @endforelse
+                                    </p>
+
+                                    <div class="credentials">
+                                        <ul aria-label="Accreditations and recognitions">
+                                            <li data-status="grade">NAAC A</li>
+                                            <li>UGC recognised</li>
+                                            <li>AIU member</li>
+                                            <li>AICTE*</li>
+                                        </ul>
+                                    </div>
+
+
+
+                                    @if (!empty($universityDetails['credentials']))
+                                        <div class="ud-credentials" aria-label="Accreditations and recognitions">
+                                            @foreach ($universityDetails['credentials'] as $credential)
+                                                <span class="ud-credential {{ $credential['type'] ?? '' }}">
+                                                    @if (in_array($credential['type'] ?? '', ['grade', 'unverified']))
+                                                        <i class="ri-checkbox-circle-line" aria-hidden="true"></i>
+                                                    @endif
+                                                    {{ $credential['label'] }}
+                                                </span>
+                                            @endforeach
                                         </div>
-                                        <select class="dropdown-select-input">
-                                            <option value="">-- Select Course --</option>
-                                            <option value="du">B.Com</option>
-                                            <option value="mu">BBA</option>
-                                            <option value="jnu">BCA</option>
-                                            <option value="cu">B.A</option>
-                                            <option value="pu">B.Sc</option>
-                                            <option value="bhu">B.Ed</option>
-                                            <option value="au">B.Tech</option>
-                                            <option value="hy">B.Pharm</option>
-                                            <option value="uu">B.Des</option>
-                                        </select>
-                                        <i class="ri-arrow-down-s-line dropdown-chevron-icon"></i>
-                                    </div>
+                                    @endif
+                                    @if (!empty($universityDetails['sources']))
+                                        <details class="ud-sources">
+                                            <summary>Sources &amp; verification notes</summary>
+                                            <p>
+                                                @foreach ($universityDetails['sources'] as $source)
+                                                    @if (!$loop->first)<span aria-hidden="true"> · </span>@endif
+                                                    <a href="{{ $source['url'] }}" target="_blank" rel="noopener noreferrer">{{ $source['label'] }}</a>
+                                                @endforeach
+                                            </p>
+                                            @if (!empty($universityDetails['note']))
+                                                <p>{{ $universityDetails['note'] }}</p>
+                                            @endif
+                                        </details>
+                                    @endif
                                 </div>
-                            </div>
-                            <div class="widget-shell">
-                                <div class="widget-header-bar">
-                                    <i class="ri-building-4-line"></i>
-                                    <h3 class="widget-header-title">Select Location</h3>
-                                </div>
-                                <div class="widget-body-wrap">
-                                    <div class="dropdown-field-wrap">
-                                        <div class="dropdown-field-label">
-                                            <i class="ri-school-line"></i>
-                                            Choose a Location
-                                        </div>
-                                        <select class="dropdown-select-input">
-                                            <option value="" disabled selected>-- Select Location --</option>
-                                            <option value="du">Kolkata</option>
-                                            <option value="mu">Mumbai</option>
-                                            <option value="jnu">Delhi</option>
-                                            <option value="cu">Bangalore</option>
-                                            <option value="pu">Pune</option>
-                                            <option value="bhu">Varanasi</option>
-                                            <option value="au">Aligarh</option>
-                                            <option value="hy">Hyderabad</option>
-                                            <option value="uu">Utkal</option>
-                                            <option value="su">Shobhit</option>
-                                        </select>
-                                        <i class="ri-arrow-down-s-line dropdown-chevron-icon"></i>
-                                    </div>
-                                </div>
-                            </div>
 
-                            <div class="widget-shell">
-                                <div class="widget-header-bar">
-                                    <i class="ri-book-3-line"></i>
-                                    <h3 class="widget-header-title">Filter by Subject</h3>
-                                </div>
-                                <div class="widget-body-wrap">
-
-                                    <div class="subject-list-group">
-
-                                        <label class="subject-check-item">
-                                            <input type="checkbox" />
-                                            <span class="subject-checkbox-box"><i class="ri-check-line"></i></span>
-                                            <span class="subject-check-name">Financial Accounting</span>
-                                        </label>
-
-                                        <label class="subject-check-item">
-                                            <input type="checkbox" />
-                                            <span class="subject-checkbox-box"><i class="ri-check-line"></i></span>
-                                            <span class="subject-check-name">Business Mathematics</span>
-                                        </label>
-
-                                        <label class="subject-check-item">
-                                            <input type="checkbox" />
-                                            <span class="subject-checkbox-box"><i class="ri-check-line"></i></span>
-                                            <span class="subject-check-name">Corporate Law</span>
-                                        </label>
-
-                                        <label class="subject-check-item">
-                                            <input type="checkbox" />
-                                            <span class="subject-checkbox-box"><i class="ri-check-line"></i></span>
-                                            <span class="subject-check-name">Managerial Economics</span>
-                                        </label>
-
-                                        <label class="subject-check-item">
-                                            <input type="checkbox" />
-                                            <span class="subject-checkbox-box"><i class="ri-check-line"></i></span>
-                                            <span class="subject-check-name">Cost Accounting</span>
-                                        </label>
-
-                                        <label class="subject-check-item">
-                                            <input type="checkbox" />
-                                            <span class="subject-checkbox-box"><i class="ri-check-line"></i></span>
-                                            <span class="subject-check-name">Income Tax Law</span>
-                                        </label>
-
-                                        <label class="subject-check-item">
-                                            <input type="checkbox" />
-                                            <span class="subject-checkbox-box"><i class="ri-check-line"></i></span>
-                                            <span class="subject-check-name">Statistics for Business</span>
-                                        </label>
-
-                                        <label class="subject-check-item">
-                                            <input type="checkbox" />
-                                            <span class="subject-checkbox-box"><i class="ri-check-line"></i></span>
-                                            <span class="subject-check-name">Auditing &amp; Assurance</span>
-                                        </label>
-
-                                        <label class="subject-check-item">
-                                            <input type="checkbox" />
-                                            <span class="subject-checkbox-box"><i class="ri-check-line"></i></span>
-                                            <span class="subject-check-name">Financial Management</span>
-                                        </label>
-
-                                        <label class="subject-check-item">
-                                            <input type="checkbox" />
-                                            <span class="subject-checkbox-box"><i class="ri-check-line"></i></span>
-                                            <span class="subject-check-name">E-Commerce &amp; Digital Finance</span>
-                                        </label>
-
-                                    </div>
-
-                                    <br />
-
-                                    <button class="filter-apply-btn">
-                                        <i class="ri-filter-3-line"></i>
-                                        Apply Filters
-                                    </button>
-                                    <a class="filter-reset-link">
-                                        <i class="ri-refresh-line"></i> Reset all filters
+                                <div class="ud-actions">
+                                    <a class="ud-button ud-button-primary" href="{{ route('university', $university->slug) }}">
+                                        <i class="ri-arrow-right-line" aria-hidden="true"></i>
+                                        View University
                                     </a>
-
+                                    <a class="ud-button ud-button-outline" href="mailto:{{ config('university-directory.contact.email') }}?subject={{ rawurlencode('Request brochure - ' . $university->slug) }}">
+                                        <i class="ri-file-text-line" aria-hidden="true"></i>
+                                        Request Brochure
+                                    </a>
+                                    <a class="ud-expert" href="tel:{{ config('university-directory.contact.phone') }}">
+                                        <i class="ri-headphone-line" aria-hidden="true"></i>
+                                        Talk to Expert
+                                    </a>
                                 </div>
-                            </div>
-                        </aside>
+                            </article>
+                        @endforeach
                     </div>
+
+                    <div class="ud-empty" id="ud-empty" hidden>
+                        <i class="ri-search-line" aria-hidden="true"></i>
+                        No universities match your filters. Try another search or reset the filters.
+                    </div>
+                    <p class="ud-footnote">{{ config('university-directory.footnote') }} <a href="https://deb.ugc.ac.in/" target="_blank" rel="noopener noreferrer">UGC-DEB</a>.</p>
                 </div>
 
-
-
-
+                <aside class="ud-filter" aria-label="University filters">
+                    <h2>Find your university</h2>
+                    <div>
+                        <label for="ud-query">University name or city</label>
+                        <input id="ud-query" type="search" placeholder="Search universities">
+                    </div>
+                    <div>
+                        <label for="ud-state">Location</label>
+                        <select id="ud-state">
+                            <option value="">All states</option>
+                            @foreach ($directoryStates as $state)
+                                <option value="{{ strtolower($state) }}">{{ $state }}</option>
+                            @endforeach
+                        </select>
+                    </div>
+                    <div>
+                        <label for="ud-program">Degree programme</label>
+                        <select id="ud-program">
+                            <option value="">All programmes</option>
+                            @foreach ($directoryCourses as $course)
+                                <option value="{{ $course->id }}">{{ $course->name }}</option>
+                            @endforeach
+                        </select>
+                    </div>
+                    <button class="ud-reset" id="ud-reset" type="button">Reset all filters</button>
+                    <p class="ud-filter-note">Search by university, location or programme, or filter by learning mode. Reset to see all partners.</p>
+                </aside>
             </div>
-        </div>
-    </section>
-    @include('common.faqs')
+        </section>
 
-    <section class="faq-area-1 position-relative space overflow-hidden">
-        <div class="faq-shape1 shape-mockup" data-top="0%" data-left="0%">
-            <img src="{{ url('assets/frontend/img/shape/feature-shep-home-1.png') }}" alt="shape">
-        </div>
-        <div class="faq-shape2 shape-mockup" data-bottom="0%" data-right="0%">
-            <img src="{{ url('assets/frontend/img/shape/feature-shep-2-home-1.png') }}" alt="shape">
-        </div>
-        <div class="faq-shape3 movingX shape-mockup" data-bottom="0%" data-right="2%">
-            <img src="{{ url('assets/frontend/img/shape/faq-1-1.png') }}" alt="shape">
-        </div>
-        <div class="ripple-shape d-none d-xl-block">
-            <span class="ripple-1"></span>
-            <span class="ripple-2"></span>
-            <span class="ripple-3"></span>
-            <span class="ripple-4"></span>
-            <span class="ripple-5"></span>
-        </div>
-        <div class="container">
-            <div class="row gy-30 gx-30 align-items-center justify-content-center">
-                <div class="col-lg-6">
-                    <div class="text-center">
-                        <span class="sub-title text-anim">FAQ</span>
-                        <h2 class="sec-title mb-3 text-anim2">Frequently Ask Questions</h2>
-                        <p class="box-text mb-5 wow fadeInUp" data-wow-delay=".3s">We are committed to leaving
-                            the world a better place. We pursue new technology, encourage creativity, </p>
-                    </div>
-                </div>
-                <div class="col-xxl-12">
-                    <div class="faq-content">
-                        <div class="faq-box">
-                            <div class="faq-wrap1">
-                                <div class="accordion" id="faqAccordion">
+    </main>
 
 
-                                    <div class="accordion-card wow fadeInUp" data-wow-delay=".1s">
-                                        <div class="accordion-header" id="collapse-item-1">
-                                            <button class="accordion-button " type="button" data-bs-toggle="collapse"
-                                                data-bs-target="#collapse-1" aria-expanded="true"
-                                                aria-controls="collapse-1">01. How this Stadum works?</button>
-                                        </div>
-                                        <div id="collapse-1" class="accordion-collapse collapse show"
-                                            aria-labelledby="collapse-item-1" data-bs-parent="#faqAccordion">
-                                            <div class="accordion-body">
-                                                <p class="faq-text">At stadum eductin, we redefine consultancy through a
-                                                    dynamic fusion of innovation, expertise, and strategic vision. Our
-                                                    dedicated team is committed to delivering tailored solutions that
-                                                    transcend traditional consulting boundaries.</p>
-                                            </div>
-                                        </div>
-                                    </div>
+@endsection
 
+@section('scripts')
+    <script>
+        jQuery(function ($) {
+            var $cards = $('.ud-card');
+            var $search = $('#ud-query');
+            var $state = $('#ud-state');
+            var $program = $('#ud-program');
+            var $count = $('#ud-result-count');
+            var $empty = $('#ud-empty');
+            var $modeTabs = $('.ud-tabs button');
+            var activeMode = 'all';
 
-                                    <div class="accordion-card wow fadeInUp" data-wow-delay=".2s">
-                                        <div class="accordion-header" id="collapse-item-2">
-                                            <button class="accordion-button collapsed" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapse-2" aria-expanded="false"
-                                                aria-controls="collapse-2">02. How can i make
-                                                Cancel here?</button>
-                                        </div>
-                                        <div id="collapse-2" class="accordion-collapse collapse "
-                                            aria-labelledby="collapse-item-2" data-bs-parent="#faqAccordion">
-                                            <div class="accordion-body">
-                                                <p class="faq-text">At stadum eductin, we redefine consultancy through a
-                                                    dynamic fusion of innovation, expertise, and strategic vision. Our
-                                                    dedicated team is committed to delivering tailored solutions that
-                                                    transcend traditional consulting boundaries.</p>
-                                            </div>
-                                        </div>
-                                    </div>
+            function applyFilters() {
+                var term = $search.val().trim().toLowerCase();
+                var visibleCount = 0;
 
+                $cards.each(function () {
+                    var $card = $(this);
+                    var cardProgrammes = ($card.attr('data-programmes') || '').split(',');
+                    var matchesSearch = !term || $card.attr('data-search').toLowerCase().indexOf(term) !== -1;
+                    var matchesState = !$state.val() || $card.attr('data-state') === $state.val();
+                    var matchesProgramme = !$program.val() || $.inArray($program.val(), cardProgrammes) !== -1;
+                    var matchesMode = activeMode === 'all' || $card.attr('data-mode') === activeMode;
+                    var visible = matchesSearch && matchesState && matchesProgramme && matchesMode;
 
-                                    <div class="accordion-card wow fadeInUp" data-wow-delay=".3s">
-                                        <div class="accordion-header" id="collapse-item-3">
-                                            <button class="accordion-button collapsed" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapse-3" aria-expanded="false"
-                                                aria-controls="collapse-3">03. What services do yo
-                                                offer?</button>
-                                        </div>
-                                        <div id="collapse-3" class="accordion-collapse collapse "
-                                            aria-labelledby="collapse-item-3" data-bs-parent="#faqAccordion">
-                                            <div class="accordion-body">
-                                                <p class="faq-text">At stadum eductin, we redefine consultancy through a
-                                                    dynamic fusion of innovation, expertise, and strategic vision. Our
-                                                    dedicated team is committed to delivering tailored solutions that
-                                                    transcend traditional consulting boundaries.</p>
-                                            </div>
-                                        </div>
-                                    </div>
+                    $card.prop('hidden', !visible);
+                    if (visible) {
+                        visibleCount += 1;
+                    }
+                });
 
+                $count.text(visibleCount + ' ' + (visibleCount === 1 ? 'university' : 'universities'));
+                $empty.prop('hidden', visibleCount !== 0);
+            }
 
-                                    <div class="accordion-card wow fadeInUp" data-wow-delay=".4s">
-                                        <div class="accordion-header" id="collapse-item-4">
-                                            <button class="accordion-button collapsed" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapse-4" aria-expanded="false"
-                                                aria-controls="collapse-4">04. How can consultant
-                                                benefits in my business?</button>
-                                        </div>
-                                        <div id="collapse-4" class="accordion-collapse collapse "
-                                            aria-labelledby="collapse-item-4" data-bs-parent="#faqAccordion">
-                                            <div class="accordion-body">
-                                                <p class="faq-text">At stadum eductin, we redefine consultancy through a
-                                                    dynamic fusion of innovation, expertise, and strategic vision. Our
-                                                    dedicated team is committed to delivering tailored solutions that
-                                                    transcend traditional consulting boundaries.</p>
-                                            </div>
-                                        </div>
-                                    </div>
+            $search.on('input', applyFilters);
+            $state.add($program).on('change', applyFilters);
+            $modeTabs.on('click', function () {
+                activeMode = $(this).attr('data-filter');
+                $modeTabs.attr('aria-pressed', 'false');
+                $(this).attr('aria-pressed', 'true');
+                applyFilters();
+            });
+            $('#ud-reset').on('click', function () {
+                $search.val('');
+                $state.val('');
+                $program.val('');
+                activeMode = 'all';
+                $modeTabs.attr('aria-pressed', 'false').filter('[data-filter="all"]').attr('aria-pressed', 'true');
+                applyFilters();
+            });
 
+            $('.ud-photo img').each(function () {
+                var $image = $(this);
 
-                                    <div class="accordion-card wow fadeInUp" data-wow-delay=".5s">
-                                        <div class="accordion-header" id="collapse-item-5">
-                                            <button class="accordion-button collapsed" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapse-5" aria-expanded="false"
-                                                aria-controls="collapse-5">05. How to get all
-                                                programs?</button>
-                                        </div>
-                                        <div id="collapse-5" class="accordion-collapse collapse "
-                                            aria-labelledby="collapse-item-5" data-bs-parent="#faqAccordion">
-                                            <div class="accordion-body">
-                                                <p class="faq-text">At stadum eductin, we redefine consultancy through a
-                                                    dynamic fusion of innovation, expertise, and strategic vision. Our
-                                                    dedicated team is committed to delivering tailored solutions that
-                                                    transcend traditional consulting boundaries.</p>
-                                            </div>
-                                        </div>
-                                    </div>
+                function showFallback() {
+                    $image.prop('hidden', true);
+                    $image.next('.ud-photo-placeholder').prop('hidden', false);
+                }
 
+                $image.on('error', showFallback);
+                if (this.complete && this.naturalWidth === 0) {
+                    showFallback();
+                }
+            });
 
-                                    <div class="accordion-card wow fadeInUp" data-wow-delay=".6s">
-                                        <div class="accordion-header" id="collapse-item-6">
-                                            <button class="accordion-button collapsed" type="button"
-                                                data-bs-toggle="collapse" data-bs-target="#collapse-6" aria-expanded="false"
-                                                aria-controls="collapse-6">06. When available
-                                                community join?</button>
-                                        </div>
-                                        <div id="collapse-6" class="accordion-collapse collapse "
-                                            aria-labelledby="collapse-item-6" data-bs-parent="#faqAccordion">
-                                            <div class="accordion-body">
-                                                <p class="faq-text">At stadum eductin, we redefine consultancy through a
-                                                    dynamic fusion of innovation, expertise, and strategic vision. Our
-                                                    dedicated team is committed to delivering tailored solutions that
-                                                    transcend traditional consulting boundaries.</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
+            applyFilters();
+        });
+    </script>
 @endsection
