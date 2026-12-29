@@ -39672,7 +39672,7 @@ ul.more-sub-menu.sub-menu {
 
 .aju-about-section .aju-intro p {
     color: #666879;
-    font-size: 14px;
+    font-size: 17px;
     line-height: 1.9;
     margin-bottom: 17px;
     text-align: justify;
@@ -39723,7 +39723,7 @@ ul.more-sub-menu.sub-menu {
     display: flex;
     align-items: center;
     gap: 14px;
-    margin-bottom: 22px;
+    margin-bottom: 45px;
 }
 
 .aju-about-section .aju-ranking-icon {
@@ -40213,14 +40213,14 @@ ul.more-sub-menu.sub-menu {
 
 .aju-about-section .aju-ranking-section ul li {
     position: relative;
-    padding: 17px 20px 17px 55px;
-    margin-bottom: 14px;
+    padding: 25px 20px 25px 55px;
+    margin-bottom: 15px;
     background: #ffffff;
     border: 1px solid #eeeeF2;
     border-left: 3px solid #d3224d;
     border-radius: 5px;
     color: #55566a;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 500;
     line-height: 1.8;
     transition: all 0.3s ease;
@@ -40320,7 +40320,7 @@ ul.more-sub-menu.sub-menu {
 /* SECTION HEADING */
 
 .aju-why-section .aju-why-heading {
-    max-width: 760px;
+    max-width: 960px;
     margin: 0 auto 50px;
     text-align: center;
 }
@@ -40945,7 +40945,7 @@ ul.more-sub-menu.sub-menu {
 
 /* HEADING */
 .aju-alliance-heading {
-    max-width: 790px;
+    max-width: 950px;
     margin: 0 auto 55px;
     text-align: center;
 }
@@ -40962,7 +40962,7 @@ ul.more-sub-menu.sub-menu {
 .aju-alliance-heading h2 {
     margin: 0 0 18px;
     color: #20202a;
-    font-size: clamp(32px, 4vw, 48px);
+    font-size: clamp(32px, 4vw, 36px);
     line-height: 1.15;
     font-weight: 800;
 }
@@ -41436,22 +41436,15 @@ ul.more-sub-menu.sub-menu {
     gap: 10px;
     margin-bottom: 22px;
     color: #c92b55;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 2px;
+    font-size: 16px;
+    font-weight: 600;
 }
 
-.aju-tools-eyebrow::before {
-    content: "";
-    width: 30px;
-    height: 2px;
-    background: #c92b55;
-}
 
 .aju-tools-heading h2 {
     margin: 0 0 18px;
     color: #101c32;
-    font-size: clamp(30px, 4vw, 42px);
+    font-size: clamp(30px, 4vw, 36px);
     font-weight: 800;
     line-height: 1.2;
 }
@@ -41722,7 +41715,7 @@ ul.more-sub-menu.sub-menu {
 ===================================== */
 
 .aju-career-heading {
-    max-width: 720px;
+    max-width: 850px;
     margin: 0 auto 50px;
     text-align: center;
 }

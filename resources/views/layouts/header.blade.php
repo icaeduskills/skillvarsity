@@ -108,7 +108,7 @@
 					<a href="/programs">Programs +</a>
 					<ul class="sub-menu">
 						<li class="menu-item-has-children">
-							<a href="javascript:void(0)">Classroom</a>
+							Classroom1
 							<ul class="sub-menu">
 								<li><a href="/programs/bcom-finance-and-accounts">B.Com Finance & Accounts</a></li>
 								<li><a href="/programs/bba-finance-marketing">BBA - Finance & Marketing</a></li>
@@ -121,7 +121,7 @@
 						</li>
 
 						<li class="menu-item-has-children">
-							<a href="javascript:void(0)">Online</a>
+							Online
 							<ul class="sub-menu">
 								<li><a href="/programs/online-bba-in-accounting-finance">Online BBA in Accounting and Finance</a></li>
 								<li><a href="/programs/mba-digital-finance-accounting-analytics">Online MBA - Elective Digital Finance & Accounting Analytics</a></li>
@@ -135,7 +135,7 @@
 					<a href="/universities">University +</a>
 					<ul class="sub-menu">
 						<li class="menu-item-has-children">
-							<a href="javascript:void(0)">Classroom</a>
+							Classroom
 							<ul class="sub-menu">
 								<li><a href="/universities/arka-jain-university">Arka Jain University</a></li>
 								<li><a href="/universities/royal-global-university">Royal Global University</a></li>
@@ -148,7 +148,7 @@
 						</li>
 
 						<li class="menu-item-has-children">
-							<a href="javascript:void(0)">Online</a>
+							Online
 							<ul class="sub-menu">
 								<li><a href="/universities/shobhit-university">Shobhit University</a></li>
 								<li><a href="/universities/vgu-university">Vivekananda Global University</a></li>

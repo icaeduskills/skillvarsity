@@ -27,7 +27,7 @@
         }
 
         .aj-university-page .aj-section-heading {
-            max-width: 760px;
+            max-width: 860px;
             margin: 0 auto 38px;
             text-align: center;
         }
@@ -38,23 +38,15 @@
             gap: 8px;
             margin-bottom: 12px;
             color: var(--aj-red);
-            font-size: 11px;
-            font-weight: 800;
-            letter-spacing: .14em;
+            font-size: 15px;
+            font-weight: 600;
             line-height: 1.5;
             text-transform: uppercase;
         }
 
-        .aj-university-page .aj-eyebrow::before {
-            width: 22px;
-            height: 2px;
-            background: currentColor;
-            content: "";
-        }
-
         .aj-university-page .aj-section-heading h2 {
             margin: 0 0 12px;
-            font-size: clamp(28px, 3.7vw, 42px);
+            font-size: clamp(28px, 3.7vw, 36px);
             letter-spacing: -.035em;
             line-height: 1.18;
         }
@@ -433,8 +425,8 @@
         .aju-stats li > span {
             margin-top: 7px;
             color: var(--aj-muted);
-            font-size: 10px;
-            font-weight: 700;
+            font-size: 15px;
+            font-weight: 500;
             letter-spacing: .08em;
             line-height: 1.4;
             text-transform: uppercase;
@@ -783,7 +775,7 @@
         }
 
         .aj-program-course {
-            display: grid;
+            /* display: grid; */
             grid-template-columns: 72px minmax(0, 1fr);
             grid-template-areas:
                 "image title"
@@ -1692,9 +1684,9 @@
 
                 <div class="aju-intro">
 
-                    <h3>
+                    <!-- <h3>
                        {{ $contentMain->about_sub_title }}
-                    </h3>
+                    </h3> -->
 
                     {!! $contentMain->description !!}
 
@@ -2365,76 +2357,76 @@
         </section> -->
 
         @if(!empty($galleryImg))
-<section class="gallery-page my-5" id="gallerySection">
-    <div class="container">
+        <section class="gallery-page my-5" id="gallerySection">
+            <div class="container">
 
-        <div class="sec-title sec-title--center">
-            <h3 class="sec-title__title">
-                <span class="sec-title__title__shape">
-                    <span class="sec-title__title__text">Events</span>
-                    <span>and</span>
-                    <span class="sec-title__title__text">Activities</span>
-                </span>
-            </h3>
-        </div>
+                <div class="sec-title sec-title--center">
+                    <h3 class="sec-title__title">
+                        <span class="sec-title__title__shape">
+                            <span class="sec-title__title__text">Events</span>
+                            <span>and</span>
+                            <span class="sec-title__title__text">Activities</span>
+                        </span>
+                    </h3>
+                </div>
 
-        {{-- Gallery Tabs --}}
-        <div class="gallery-filter-wrapper">
-            <button type="button"
-                    class="gallery-filter-btn active"
-                    data-filter="all">
-                All
-            </button>
+                {{-- Gallery Tabs --}}
+                <div class="gallery-filter-wrapper">
+                    <button type="button"
+                            class="gallery-filter-btn active"
+                            data-filter="all">
+                        All
+                    </button>
 
-            @foreach($galleryImg as $key => $gallery)
-                <button type="button"
-                        class="gallery-filter-btn"
-                        data-filter="{{ $key }}">
-                    {{ $gallery['name'] }}
-                </button>
-            @endforeach
-        </div>
+                    @foreach($galleryImg as $key => $gallery)
+                        <button type="button"
+                                class="gallery-filter-btn"
+                                data-filter="{{ $key }}">
+                            {{ $gallery['name'] }}
+                        </button>
+                    @endforeach
+                </div>
 
-        {{-- Gallery Grid --}}
-        <div class="gallery-custom-grid">
+                {{-- Gallery Grid --}}
+                <div class="gallery-custom-grid">
 
-            @foreach($galleryImg as $key => $gallery)
+                    @foreach($galleryImg as $key => $gallery)
 
-                @if(!empty($gallery['images']))
-                    @foreach($gallery['images'] as $img)
+                        @if(!empty($gallery['images']))
+                            @foreach($gallery['images'] as $img)
 
-                        <div class="gallery-custom-item"
-                             data-category="{{ $key }}">
+                                <div class="gallery-custom-item"
+                                    data-category="{{ $key }}">
 
-                            <a href="{{ url('/public/university/'.$img) }}"
-                               class="gallery-image-link"
-                               data-category="{{ $key }}"
-                               title="{{ $gallery['name'] ?? 'Gallery Image' }}">
+                                    <a href="{{ url('/public/university/'.$img) }}"
+                                    class="gallery-image-link"
+                                    data-category="{{ $key }}"
+                                    title="{{ $gallery['name'] ?? 'Gallery Image' }}">
 
-                                <img src="{{ url('/public/university/'.$img) }}"
-                                     alt="{{ $gallery['name'] ?? 'Gallery Image' }}"
-                                     loading="lazy">
+                                        <img src="{{ url('/public/university/'.$img) }}"
+                                            alt="{{ $gallery['name'] ?? 'Gallery Image' }}"
+                                            loading="lazy">
 
-                                <span class="gallery-image-overlay">
-                                    <i class="fa fa-plus"></i>
-                                </span>
+                                        <span class="gallery-image-overlay">
+                                            <i class="fa fa-plus"></i>
+                                        </span>
 
-                                <span class="gallery-image-count"></span>
+                                        <span class="gallery-image-count"></span>
 
-                            </a>
+                                    </a>
 
-                        </div>
+                                </div>
+
+                            @endforeach
+                        @endif
 
                     @endforeach
-                @endif
 
-            @endforeach
+                </div>
 
-        </div>
-
-    </div>
-</section>
-@endif
+            </div>
+        </section>
+        @endif
 
         @include('common.faqs')
 

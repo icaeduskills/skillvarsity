@@ -84,12 +84,12 @@
                     <img src="{{ asset('assets/frontend/img/icon/ab-message.svg') }}" alt="icon">
                   </span>
                   <div class="box-content">
-                    <h3 class="box-title">100% Job guarantee</h3>
+                    <h3 class="box-title">100% Placement Support</h3>
                   </div>
                 </div>
               </div>
               <div class="btn-wrap wow fadeInUp" data-wow-delay=".5s">
-                <a href="about.html" class="th-btn th-icon">Find Courses</a>
+                <a href="/programs" class="th-btn th-icon">Explore Programs</a>
               </div>
             </div>
           </div>
