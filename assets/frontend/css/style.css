@@ -39599,7 +39599,7 @@ ul.more-sub-menu.sub-menu {
 /* SECTION HEADING */
 
 .aju-about-section .aju-about-heading {
-    max-width: 950px;
+    max-width: 100%;
     margin: 0 auto 60px;
     text-align: center;
 }
@@ -39617,7 +39617,7 @@ ul.more-sub-menu.sub-menu {
 
 .aju-about-section .aju-about-heading h2 {
     color: #17172d;
-    font-size: 43px;
+    font-size: 36px;
     font-weight: 700;
     line-height: 1.2;
     margin: 0 0 15px;
@@ -40320,7 +40320,7 @@ ul.more-sub-menu.sub-menu {
 /* SECTION HEADING */
 
 .aju-why-section .aju-why-heading {
-    max-width: 960px;
+    max-width: 100%;
     margin: 0 auto 50px;
     text-align: center;
 }

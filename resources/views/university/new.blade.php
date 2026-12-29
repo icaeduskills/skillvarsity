@@ -775,7 +775,7 @@
         }
 
         .aj-program-course {
-            /* display: grid; */
+            display: grid;
             grid-template-columns: 72px minmax(0, 1fr);
             grid-template-areas:
                 "image title"
@@ -1221,6 +1221,7 @@
             font-size: clamp(28px, 3.5vw, 40px);
             letter-spacing: -.035em;
             line-height: 1.2;
+            text-align: center;
         }
 
         .aj-university-page .gallery-page .sec-title__title__shape {
@@ -1286,6 +1287,10 @@
         .aj-university-page .gallery-custom-item {
             min-width: 0;
             aspect-ratio: 4 / 3;
+        }
+
+        .gallery-page .gallery-custom-item[hidden] {
+            display: none !important;
         }
 
         .aj-university-page .gallery-image-link {
@@ -1790,19 +1795,6 @@
             </div>
 
            {!! $contentMain->more_reasons_to_choose !!}
-
-        </div>
-
-
-        <!-- Campus Facilities -->
-        <div class="aju-campus-facilities">
-
-            <div class="aju-why-subheading">
-                <span>08</span>
-                <h3>Campus facilities</h3>
-            </div>
-
- {!! $contentMain->facilities !!}
 
         </div>
 
@@ -2374,6 +2366,7 @@
                 <div class="gallery-filter-wrapper">
                     <button type="button"
                             class="gallery-filter-btn active"
+                            aria-pressed="true"
                             data-filter="all">
                         All
                     </button>
@@ -2381,6 +2374,7 @@
                     @foreach($galleryImg as $key => $gallery)
                         <button type="button"
                                 class="gallery-filter-btn"
+                                aria-pressed="false"
                                 data-filter="{{ $key }}">
                             {{ $gallery['name'] }}
                         </button>
@@ -2447,6 +2441,31 @@
 
 @section('scripts')
     <script>
+        (function () {
+            const gallerySection = document.getElementById('gallerySection');
+
+            if (gallerySection) {
+                const filterButtons = gallerySection.querySelectorAll('.gallery-filter-btn');
+                const galleryItems = gallerySection.querySelectorAll('.gallery-custom-item');
+
+                filterButtons.forEach(function (button) {
+                    button.addEventListener('click', function () {
+                        const filter = button.dataset.filter;
+
+                        filterButtons.forEach(function (filterButton) {
+                            const isActive = filterButton === button;
+                            filterButton.classList.toggle('active', isActive);
+                            filterButton.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+                        });
+
+                        galleryItems.forEach(function (item) {
+                            item.hidden = filter !== 'all' && item.dataset.category !== filter;
+                        });
+                    });
+                });
+            }
+        }());
+
         $('#gallerySection .gallery-image-link').magnificPopup({
             type: 'image',
             mainClass: 'mfp-zoom-in',
