@@ -15,23 +15,14 @@
 <div class="sidemenu-wrapper ">
 	<div class="sidemenu-content">
 		<button class="closeButton sideMenuCls"><i class="far fa-times"></i></button>
-
 		<div class="widget footer-widget">
-
 			<div class="th-widget-about">
-
 				<div class="about-logo">
-
 					<a href="{{ url('/') }}">
-
 						<img src="{{ url('assets/frontend/img/skill-varsity-logo-white.webp') }}" alt="Skillvarsity">
-
 					</a>
-
 				</div>
-
 			</div>
-
 		</div>
 
 		<!-- <div class="widget footer-widget">

@@ -774,7 +774,7 @@
             width: 22%;
         }
 
-        .aj-program-course {
+        /* .aj-program-course {
             display: grid;
             grid-template-columns: 72px minmax(0, 1fr);
             grid-template-areas:
@@ -783,7 +783,7 @@
             grid-template-rows: auto auto;
             align-items: center;
             gap: 0 12px;
-        }
+        } */
 
         .aj-program-image {
             display: block;
@@ -821,7 +821,7 @@
             grid-area: credential;
             margin: 0;
             color: var(--aj-muted);
-            font-size: 11px;
+            font-size: 14px;
             line-height: 1.5;
         }
 
@@ -837,6 +837,15 @@
             gap: 7px;
             margin: 3px 0;
             line-height: 1.4;
+            font-size: 14px;
+        }
+
+        .aj-program-facts li::before {
+            content: "\eb7b";
+            font-family: "remixicon";
+            flex: 0 0 14px;
+            margin-top: 2px;
+            color: var(--aj-red);
         }
 
         .aj-program-facts i {
