@@ -1700,24 +1700,7 @@
 
                 <!-- STATISTICS -->
                 <div class="aju-stats">
-                    <ul>
-                        <li>
-                            <strong>7,000<span>+</span></strong>
-                            <span>Students</span>
-                        </li>
-                        <li>
-                            <strong>40</strong>
-                            <span>Programmes</span>
-                        </li>
-                        <li>
-                            <strong>7</strong>
-                            <span>Schools</span>
-                        </li>
-                        <li>
-                            <strong>190<span>+</span></strong>
-                            <span>Faculty</span>
-                        </li>
-                    </ul>
+                    {!! $contentMain->university_statistics !!}
                 </div>
 
 
@@ -1931,120 +1914,7 @@
 
     <div class="aju-tools-slider">
 
-        <ul>
-
-            <!-- FIRST SET -->
-            <li>
-                <img src="https://cdn.simpleicons.org/microsoftexcel/217346"
-                     alt="Microsoft Excel">
-                <strong>Microsoft Excel</strong>
-            </li>
-
-            <li>
-                <img src="https://cdn.simpleicons.org/zoho/EA4335"
-                     alt="Zoho">
-                <strong>Zoho Books</strong>
-            </li>
-
-            <li>
-                <img src="https://cdn.simpleicons.org/sap/0FA6D6"
-                     alt="SAP">
-                <strong>SAP</strong>
-            </li>
-
-            <li>
-                <img src="https://cdn.simpleicons.org/powerbi/F2C811"
-                     alt="Power BI">
-                <strong>Power BI</strong>
-            </li>
-
-            <li>
-                <img src="https://cdn.simpleicons.org/tableau/5C6692"
-                     alt="Tableau">
-                <strong>Tableau</strong>
-            </li>
-
-            <li>
-                <img src="https://cdn.simpleicons.org/mysql/4479A1"
-                     alt="MySQL">
-                <strong>MySQL</strong>
-            </li>
-
-            <li>
-                <img src="https://cdn.simpleicons.org/sap/0FA6D6"
-                     alt="SAP FICO">
-                <strong>SAP FICO</strong>
-            </li>
-
-            <li>
-                <strong class="aju-cleartax-mark" aria-hidden="true">●</strong>
-                <strong>ClearTax</strong>
-            </li>
-
-            <li>
-                <img src="https://cdn.simpleicons.org/pandas/150458"
-                     alt="Pandas">
-                <strong>Pandas</strong>
-            </li>
-
-            <li>
-                <strong class="aju-tally-mark" aria-hidden="true">T</strong>
-                <strong>TallyPrime</strong>
-            </li>
-
-
-            <!-- DUPLICATE SET FOR CONTINUOUS SLIDING -->
-            <li aria-hidden="true">
-                <img src="https://cdn.simpleicons.org/microsoftexcel/217346" alt="">
-                <strong>Microsoft Excel</strong>
-            </li>
-
-            <li aria-hidden="true">
-                <img src="https://cdn.simpleicons.org/zoho/EA4335" alt="">
-                <strong>Zoho Books</strong>
-            </li>
-
-            <li aria-hidden="true">
-                <img src="https://cdn.simpleicons.org/sap/0FA6D6" alt="">
-                <strong>SAP</strong>
-            </li>
-
-            <li aria-hidden="true">
-                <img src="https://cdn.simpleicons.org/powerbi/F2C811" alt="">
-                <strong>Power BI</strong>
-            </li>
-
-            <li aria-hidden="true">
-                <img src="https://cdn.simpleicons.org/tableau/5C6692" alt="">
-                <strong>Tableau</strong>
-            </li>
-
-            <li aria-hidden="true">
-                <img src="https://cdn.simpleicons.org/mysql/4479A1" alt="">
-                <strong>MySQL</strong>
-            </li>
-
-            <li aria-hidden="true">
-                <img src="https://cdn.simpleicons.org/sap/0FA6D6" alt="">
-                <strong>SAP FICO</strong>
-            </li>
-
-            <li aria-hidden="true">
-                <strong class="aju-cleartax-mark" aria-hidden="true">●</strong>
-                <strong>ClearTax</strong>
-            </li>
-
-            <li aria-hidden="true">
-                <img src="https://cdn.simpleicons.org/pandas/150458" alt="">
-                <strong>Pandas</strong>
-            </li>
-
-            <li aria-hidden="true">
-                <strong class="aju-tally-mark" aria-hidden="true">T</strong>
-                <strong>TallyPrime</strong>
-            </li>
-
-        </ul>
+        {!! $contentMain->tools_list !!}
 
     </div>
 
@@ -2060,77 +1930,7 @@
         <div class="row g-3">
             <div class="col-12">
                 <article class="aj-program-card">
-                    <table class="aj-program-table">
-                        <caption class="visually-hidden">Programme details for BBA in FinTech and AI</caption>
-                        <thead class="visually-hidden">
-                            <tr>
-                                <th scope="col">Programme</th>
-                                <th scope="col">Duration and internship</th>
-                                <th scope="col">Eligibility and mode</th>
-                                <th scope="col">Actions</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr class="aj-program-main-row border-bottom">
-                                <td class="aj-program-course-cell">
-                                    <header class="aj-program-course">
-                                        <span class="aj-program-image">
-                                            <img src="{{ asset('assets/frontend/img/courses/bba-fintech-and-ai.webp') }}" alt="BBA in FinTech and AI" loading="lazy">
-                                        </span>
-                                        <h3><a href="#lead-generate-popup" class="popup-content">BBA in FinTech &amp; AI</a></h3>
-                                        <p class="aj-program-credential">AJU degree + ICA professional certification</p>
-                                    </header>
-                                </td>
-                                <td class="aj-program-duration-cell">
-                                    <ul class="aj-program-facts">
-                                        <li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>4 years, CBCS</span></li>
-                                        <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>1-yr paid internship</span></li>
-                                    </ul>
-                                </td>
-                                <td class="aj-program-entry-cell">
-                                    <ul class="aj-program-facts">
-                                        <li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Eligibility: 10+2</span></li>
-                                        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Classroom (on-campus)</span></li>
-                                    </ul>
-                                </td>
-                                <td class="aj-program-actions-cell">
-                                    <nav class="aj-program-actions" aria-label="Programme actions">
-                                        <a class="aj-button popup-content" href="#lead-generate-popup"><i class="fa-solid fa-download" aria-hidden="true"></i>Brochure</a>
-                                        <a class="aj-button aj-button-light popup-content" href="#lead-generate-popup">Know More<i class="fa-solid fa-caret-right" aria-hidden="true"></i></a>
-                                    </nav>
-                                </td>
-                            </tr>
-                            <tr class="aj-program-main-row border-bottom">
-                                <td class="aj-program-course-cell">
-                                    <header class="aj-program-course">
-                                        <span class="aj-program-image">
-                                            <img src="{{ asset('assets/frontend/img/courses/bba-fintech-and-ai.webp') }}" alt="BBA in FinTech and AI" loading="lazy">
-                                        </span>
-                                        <h3><a href="#lead-generate-popup" class="popup-content">BBA in FinTech &amp; AI</a></h3>
-                                        <p class="aj-program-credential">AJU degree + ICA professional certification</p>
-                                    </header>
-                                </td>
-                                <td class="aj-program-duration-cell">
-                                    <ul class="aj-program-facts">
-                                        <li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>4 years, CBCS</span></li>
-                                        <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>1-yr paid internship</span></li>
-                                    </ul>
-                                </td>
-                                <td class="aj-program-entry-cell">
-                                    <ul class="aj-program-facts">
-                                        <li><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><span>Eligibility: 10+2</span></li>
-                                        <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>Classroom (on-campus)</span></li>
-                                    </ul>
-                                </td>
-                                <td class="aj-program-actions-cell">
-                                    <nav class="aj-program-actions" aria-label="Programme actions">
-                                        <a class="aj-button popup-content" href="#lead-generate-popup"><i class="fa-solid fa-download" aria-hidden="true"></i>Brochure</a>
-                                        <a class="aj-button aj-button-light popup-content" href="#lead-generate-popup">Know More<i class="fa-solid fa-caret-right" aria-hidden="true"></i></a>
-                                    </nav>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
+                   {!! $contentMain->course_lists !!}
                 </article>
             </div>
         </div>
