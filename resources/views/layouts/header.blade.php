@@ -133,7 +133,7 @@
 								<li><a href="/universities/sharda-university">Sharda University</a></li>
 								<li><a href="/universities/snu-university">Sister Nivedita University</a></li>
 								<li><a href="/universities/srinath-university">Srinath University</a></li>
-								<li><a href="/universities/vihar-university">Suresh Gyan Vihar University</a></li>
+								<li><a href="/universities/suresh-gyan-vihar-university">Suresh Gyan Vihar University</a></li>
 								<li><a href="/universities/techno-india-university">Techno India University</a></li>
 							</ul>
 						</li>

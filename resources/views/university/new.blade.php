@@ -352,6 +352,7 @@
             color: #fff;
             font-size: 12px;
             font-weight: 700;
+            background-color: #d3224d;
             text-decoration: none;
         }
 
@@ -1255,16 +1256,16 @@
             justify-content: center;
             gap: 9px;
             margin: 0 auto 28px;
+            border-bottom: 0;
         }
 
-        .aj-university-page .gallery-filter-btn {
+        .aj-university-page .gallery-filter-wrapper .nav-link {
             min-height: 40px;
             padding: 9px 17px;
             border: 1px solid #e4e9f2;
             border-radius: 999px;
             background: #fff;
             color: #56647a;
-            cursor: pointer;
             font: inherit;
             font-size: 12px;
             font-weight: 700;
@@ -1272,8 +1273,8 @@
             transition: border-color .2s ease, background .2s ease, color .2s ease, box-shadow .2s ease, transform .2s ease;
         }
 
-        .aj-university-page .gallery-filter-btn:hover,
-        .aj-university-page .gallery-filter-btn.active {
+        .aj-university-page .gallery-filter-wrapper .nav-link:hover,
+        .aj-university-page .gallery-filter-wrapper .nav-link.active {
             transform: translateY(-1px);
             border-color: var(--aj-navy);
             background: var(--aj-navy);
@@ -1281,13 +1282,13 @@
             color: #fff;
         }
 
-        .aj-university-page .gallery-filter-btn:focus-visible,
+        .aj-university-page .gallery-filter-wrapper .nav-link:focus-visible,
         .aj-university-page .gallery-image-link:focus-visible {
             outline: 3px solid rgba(213, 31, 76, .45);
             outline-offset: 3px;
         }
 
-        .aj-university-page .gallery-custom-grid {
+        .aj-university-page .gallery-tab-pane .gallery-custom-grid {
             display: grid;
             grid-template-columns: repeat(4, minmax(0, 1fr));
             gap: 16px;
@@ -1371,7 +1372,7 @@
                 padding: 64px 0;
             }
 
-            .aj-university-page .gallery-custom-grid {
+            .aj-university-page .gallery-tab-pane .gallery-custom-grid {
                 grid-template-columns: repeat(3, minmax(0, 1fr));
             }
 
@@ -1431,13 +1432,13 @@
                 scrollbar-width: thin;
             }
 
-            .aj-university-page .gallery-filter-btn {
+            .aj-university-page .gallery-filter-wrapper .nav-link {
                 flex: 0 0 auto;
                 min-height: 38px;
                 padding: 8px 14px;
             }
 
-            .aj-university-page .gallery-custom-grid {
+            .aj-university-page .gallery-tab-pane .gallery-custom-grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
                 gap: 10px;
             }
@@ -2157,7 +2158,16 @@
             </div>
         </section> -->
 
-        @if(!empty($galleryImg))
+        @php
+            $galleryGroups = [];
+            foreach ($galleryImg as $galleryKey => $gallery) {
+                if (!empty($gallery['images'])) {
+                    $galleryGroups[$galleryKey] = $gallery;
+                }
+            }
+        @endphp
+
+        @if(!empty($galleryGroups))
         <section class="gallery-page my-5" id="gallerySection">
             <div class="container">
 
@@ -2172,59 +2182,91 @@
                 </div>
 
                 {{-- Gallery Tabs --}}
-                <div class="gallery-filter-wrapper">
-                    <button type="button"
-                            class="gallery-filter-btn active"
-                            aria-pressed="true"
-                            data-filter="all">
-                        All
-                    </button>
-
-                    @foreach($galleryImg as $key => $gallery)
-                        <button type="button"
-                                class="gallery-filter-btn"
-                                aria-pressed="false"
-                                data-filter="{{ $key }}">
-                            {{ $gallery['name'] }}
+                <ul class="nav nav-tabs gallery-filter-wrapper"
+                    id="galleryTabs"
+                    role="tablist"
+                    aria-label="Gallery categories">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active"
+                                id="gallery-tab-all"
+                                data-bs-toggle="tab"
+                                data-bs-target="#gallery-pane-all"
+                                type="button"
+                                role="tab"
+                                aria-controls="gallery-pane-all"
+                                aria-selected="true">
+                            All
                         </button>
+                    </li>
+
+                    @foreach($galleryGroups as $key => $gallery)
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link"
+                                    id="gallery-tab-{{ $loop->iteration }}"
+                                    data-bs-toggle="tab"
+                                    data-bs-target="#gallery-pane-{{ $loop->iteration }}"
+                                    type="button"
+                                    role="tab"
+                                    aria-controls="gallery-pane-{{ $loop->iteration }}"
+                                    aria-selected="false">
+                                {{ $gallery['name'] }}
+                            </button>
+                        </li>
                     @endforeach
-                </div>
+                </ul>
 
-                {{-- Gallery Grid --}}
-                <div class="gallery-custom-grid">
-
-                    @foreach($galleryImg as $key => $gallery)
-
-                        @if(!empty($gallery['images']))
-                            @foreach($gallery['images'] as $img)
-
-                                <div class="gallery-custom-item"
-                                    data-category="{{ $key }}">
-
-                                    <a href="{{ url('/public/university/'.$img) }}"
-                                    class="gallery-image-link"
-                                    data-category="{{ $key }}"
-                                    title="{{ $gallery['name'] ?? 'Gallery Image' }}">
-
-                                        <img src="{{ url('/public/university/'.$img) }}"
-                                            alt="{{ $gallery['name'] ?? 'Gallery Image' }}"
-                                            loading="lazy">
-
-                                        <span class="gallery-image-overlay">
-                                            <i class="fa fa-plus"></i>
-                                        </span>
-
-                                        <span class="gallery-image-count"></span>
-
-                                    </a>
-
-                                </div>
-
+                <div class="tab-content" id="galleryTabContent">
+                    <div class="tab-pane fade show active gallery-tab-pane"
+                         id="gallery-pane-all"
+                         role="tabpanel"
+                         aria-labelledby="gallery-tab-all"
+                         tabindex="0">
+                        <div class="gallery-custom-grid">
+                            @foreach($galleryGroups as $gallery)
+                                @foreach($gallery['images'] as $img)
+                                    <div class="gallery-custom-item">
+                                        <a href="{{ url('/public/university/'.$img) }}"
+                                           class="gallery-image-link"
+                                           title="{{ $gallery['name'] ?? 'Gallery Image' }}">
+                                            <img src="{{ url('/public/university/'.$img) }}"
+                                                 alt="{{ $gallery['name'] ?? 'Gallery Image' }}"
+                                                 loading="lazy">
+                                            <span class="gallery-image-overlay">
+                                                <i class="fa fa-plus"></i>
+                                            </span>
+                                            <span class="gallery-image-count"></span>
+                                        </a>
+                                    </div>
+                                @endforeach
                             @endforeach
-                        @endif
+                        </div>
+                    </div>
 
+                    @foreach($galleryGroups as $gallery)
+                        <div class="tab-pane fade gallery-tab-pane"
+                             id="gallery-pane-{{ $loop->iteration }}"
+                             role="tabpanel"
+                             aria-labelledby="gallery-tab-{{ $loop->iteration }}"
+                             tabindex="0">
+                            <div class="gallery-custom-grid">
+                                @foreach($gallery['images'] as $img)
+                                    <div class="gallery-custom-item">
+                                        <a href="{{ url('/public/university/'.$img) }}"
+                                           class="gallery-image-link"
+                                           title="{{ $gallery['name'] ?? 'Gallery Image' }}">
+                                            <img src="{{ url('/public/university/'.$img) }}"
+                                                 alt="{{ $gallery['name'] ?? 'Gallery Image' }}"
+                                                 loading="lazy">
+                                            <span class="gallery-image-overlay">
+                                                <i class="fa fa-plus"></i>
+                                            </span>
+                                            <span class="gallery-image-count"></span>
+                                        </a>
+                                    </div>
+                                @endforeach
+                            </div>
+                        </div>
                     @endforeach
-
                 </div>
 
             </div>
@@ -2250,44 +2292,29 @@
 
 @section('scripts')
     <script>
-        (function () {
-            const gallerySection = document.getElementById('gallerySection');
+        $(function () {
+            var $gallery = $('#gallerySection');
 
-            if (gallerySection) {
-                const filterButtons = gallerySection.querySelectorAll('.gallery-filter-btn');
-                const galleryItems = gallerySection.querySelectorAll('.gallery-custom-item');
+            if (!$gallery.length) {
+                return;
+            }
 
-                filterButtons.forEach(function (button) {
-                    button.addEventListener('click', function () {
-                        const filter = button.dataset.filter;
-
-                        filterButtons.forEach(function (filterButton) {
-                            const isActive = filterButton === button;
-                            filterButton.classList.toggle('active', isActive);
-                            filterButton.setAttribute('aria-pressed', isActive ? 'true' : 'false');
-                        });
-
-                        galleryItems.forEach(function (item) {
-                            item.hidden = filter !== 'all' && item.dataset.category !== filter;
-                        });
-                    });
+            $gallery.find('.gallery-tab-pane').each(function () {
+                $(this).find('.gallery-image-link').magnificPopup({
+                    type: 'image',
+                    mainClass: 'mfp-zoom-in',
+                    removalDelay: 260,
+                    gallery: {
+                        enabled: true
+                    },
+                    image: {
+                        tError: '<a href="%url%">The image #%curr%</a> could not be loaded.',
+                        titleSrc: function (item) {
+                            return item.el.attr('title');
+                        }
+                    }
                 });
-            }
-        }());
-
-        $('#gallerySection .gallery-image-link').magnificPopup({
-            type: 'image',
-            mainClass: 'mfp-zoom-in',
-            removalDelay: 260,
-            gallery: {
-                enabled: true
-            },
-            image: {
-                tError: '<a href="%url%">The image #%curr%</a> could not be loaded.',
-                titleSrc: function (item) {
-                    return item.el.attr('title');
-                }
-            }
+            });
         });
     </script>
 @endsection
